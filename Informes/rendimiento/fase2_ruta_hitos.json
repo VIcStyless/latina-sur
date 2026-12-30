@@ -1,0 +1,24 @@
+{
+ "ruta": "ruta_hitos",
+ "completa": true,
+ "metros": 3151,
+ "segundos": 211.4,
+ "velocidad_m_s": 15.0,
+ "fotogramas": 16337,
+ "fps_medio": 78.5,
+ "ms_p50": 12.51,
+ "ms_p95": 15.26,
+ "ms_p99": 16.37,
+ "ms_max": 34.2,
+ "tirones_50ms": 0,
+ "sucesos": [],
+ "tirones": [],
+ "resolucion": "1920x1080",
+ "ordenes": [],
+ "grafica_antes": {
+  "vram_gb": 0.6,
+  "vram_total_gb": 12.0,
+  "uso_gpu_pct": 0.0
+ },
+ "vram_max_gb": 7.2
+}

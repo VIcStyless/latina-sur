@@ -1,0 +1,32 @@
+Un jugador automatico hace las cinco misiones enteras, cada una desde su letrero. Las ayudas que se da salen en el registro.
+0.5 interfaz 1
+0.2 encarna 0
+0.3 lleva taller
+4 foto taller hud
+0.2 juega taller 420
+2 foto taller_fin hud
+4 cuenta
+0.2 encarna 1
+0.3 lleva pumptrack
+4 foto luz hud
+0.2 juega luz 300
+2 foto luz_fin hud
+4 cuenta
+0.2 encarna 0
+0.3 lleva plaza
+4 foto aceite hud
+0.2 juega aceite 600
+2 foto aceite_fin hud
+4 cuenta
+0.2 encarna 2
+0.3 lleva aerodromo
+4 foto mercancia hud
+0.2 juega mercancia 700
+2 foto mercancia_fin hud
+4 cuenta
+0.2 encarna 1
+0.3 lleva intercambiador
+4 foto cornisa hud
+0.2 juega cornisa 500
+2 foto cornisa_fin hud
+4 cuenta

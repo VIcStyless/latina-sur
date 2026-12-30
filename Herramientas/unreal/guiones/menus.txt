@@ -1,0 +1,31 @@
+Portada, pausa, mapa, ajustes, protagonistas, telefono y encargos.
+0.5 pantalla inicio
+9 foto portada hud
+0.2 pantalla protagonistas
+2 foto protagonistas hud
+0.2 pantalla ajustes
+2 foto ajustes hud
+0.2 pantalla controles
+2 foto controles hud
+0.2 pantalla inicio
+6 foto portada2 hud
+0.2 pantalla juego
+0.2 lleva mercado
+4 foto a_pie hud
+0.2 pantalla pausa
+2 foto pausa hud
+0.2 pantalla mapa
+3 foto mapa hud
+0.2 pantalla telefono
+2 foto telefono hud
+0.2 pantalla misiones
+2 foto encargos hud
+0.2 pantalla juego
+1 encarna 1
+0.6 foto cambio hud
+3 foto chispa hud
+1 encarna 2
+4 foto anselmo hud
+1 encarna 0
+3 foto nuria hud
+1 cuenta

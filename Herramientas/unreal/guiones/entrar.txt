@@ -1,0 +1,37 @@
+Entrar andando en la biblioteca, el colegio y el mercado, y el lago.
+8 viaja 4
+0.6 hasta -31565 84390 7395 10
+0 hasta -31520 84560 7395 8
+0 hasta -31380 85300 7395 10
+0 hasta -31370 86260 7395 10
+0 hasta -31060 86580 7395 8
+0 hasta -30506 86738 7395 10
+0 hasta -29907 86149 7317 14
+1.5 foto biblioteca hud
+0 hasta -29995 85731 7317 10
+0 hasta -29803 85542 7395 10
+0 viaja 5
+0 hasta -69080 95170 7880 12
+0 hasta -70250 96700 7890 25
+0 hasta -71279 97431 7900 20
+0 hasta -73580 95666 7900 30
+0 hasta -73860 96031 7903 10
+0 hasta -74067 96301 7903 10
+0.5 foto vestibulo hud
+0 hasta -73860 96031 7903 10
+0 hasta -74590 95471 7903 15
+0.5 foto pasillo hud
+0 hasta -74748 95677 7903 10
+0 hasta -75004 96010 8077 12
+0 hasta -75210 95852 8077 10
+0 hasta -74833 95360 8251 14
+0.5 foto primera hud
+0 viaja 3
+2.5 foto mercado_puerta hud
+0 hasta -22795 103629 7162 12
+0 hasta -22781 103387 7162 12
+0 hasta -22855 102643 7162 12
+2 foto mercado_dentro hud
+0 viaja 2
+3 foto lago hud
+0 apunta

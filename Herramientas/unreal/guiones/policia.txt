@@ -1,0 +1,23 @@
+Policía Vecinal: acude, se baja del coche, persigue y detiene; y si no te ve, lo deja.
+0.2 encarna 0
+0.3 lleva taller
+4 avisa 2
+4 foto aviso hud
+0 cuenta
+6 foto acude hud
+0 cuenta
+6 foto baja hud
+0 cuenta
+8 foto detiene hud
+0 cuenta
+0 avisa 0
+1 lleva mercado_carga
+3 avisa 3
+12 foto tercero hud
+0 cuenta
+0.2 lleva metro_empalme
+5 foto escondido hud
+0 cuenta
+40 foto libre hud
+0 cuenta
+0 avisa 0

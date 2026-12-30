@@ -1,0 +1,12 @@
+Parque de las Cruces: lago, chorro y mirador.
+1 camara 55750 99750 6640 64 -5 72
+8 foto mirador
+0 camara 60400 106500 6560 -118 -4 74
+2.5 foto orilla
+0 camara 53000 97200 7600 52 -24 72
+2.5 foto desde_arriba
+0 camara no
+0.2 va 55502 98380 6467 66 -6
+2.5 foto llegando hud
+1 mide lago 6
+7 apunta

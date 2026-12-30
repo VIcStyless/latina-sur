@@ -1,0 +1,35 @@
+Moto: subirse a una aparcada, callejear, curvas, de noche con luces y casco, y una caída contra un muro.
+0.2 encarna 1
+0.2 hora 17
+0.5 lleva mercado
+5 va -22903 104290 7175 90
+1.2 foto aparcada hud
+0.3 usa
+1 foto subido hud
+0.2 usa 1
+0.3 lleva taxi
+3 moto 38025 19025 5945 0
+0.3 ruta mercado 1500
+5 foto calle hud
+3 foto curva hud
+3 camara no
+1 foto recta hud
+12 apunta
+0.1 cuenta
+0.2 hora 22.3
+4 foto noche hud
+8 apunta
+0.1 suelta
+0.1 usa 1
+0.5 hora 12
+0.2 va -10262 55826 6729 -54
+4 moto -10262 55826 6740 -54
+0.1 pide 0 1 1
+2.2 foto acelera hud
+1.6 apunta
+0.1 foto deprisa hud
+1.5 pide 1 1 1
+2 pide 1 1 1
+1.5 foto golpe hud
+1 cuenta
+0.2 apunta

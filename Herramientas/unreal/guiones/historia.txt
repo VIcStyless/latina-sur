@@ -1,0 +1,87 @@
+Los encargos de la historia, dando por hecho lo que se prueba aparte.
+0.5 encarna 0
+0.5 lleva taller
+1 encargo taller
+2 foto encargo_habla hud
+9 cuenta
+0 encargo salta
+1 lleva mercado
+2 cuenta
+9 cuenta
+0 encargo salta
+1 cuenta
+1 lleva mercado_carga
+1.5 foto encargo_furgoneta hud
+0.5 usa
+2 cuenta
+0.5 foto encargo_puertas hud
+0 encargo salta
+2 encargo salta
+2 encargo salta
+3 foto encargo_cumplido hud
+3 cuenta
+0.5 encarna 1
+3 lleva pumptrack
+1 encargo luz
+1 encargo salta
+1 cuenta
+0.5 foto encargo_bici hud
+0.2 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+2 cuenta
+0.5 foto encargo_matones hud
+0.5 encargo salta
+1 encargo salta
+1 encargo salta
+4 cuenta
+0.5 encarna 0
+2 lleva plaza
+1 encargo aceite
+1 encargo salta
+1 cuenta
+0.2 encargo salta
+3 cuenta
+0.5 foto encargo_persigue hud
+8 cuenta
+0.2 encargo salta
+1 encargo salta
+3 cuenta
+0.5 encarna 2
+2 lleva aerodromo
+1 encargo mercancia
+1 encargo salta
+1 cuenta
+0.2 foto encargo_avion hud
+0.5 encargo salta
+2 cuenta
+0.2 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+2 cuenta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+3 cuenta
+1 encarna 1
+2 lleva intercambiador
+1 encargo cornisa
+1 encargo salta
+1 cuenta
+0.2 encargo salta
+0.5 encargo salta
+2 cuenta
+0.5 foto encargo_nave hud
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+0.5 encargo salta
+4 foto final_historia hud
+1 cuenta

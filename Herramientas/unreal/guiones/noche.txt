@@ -1,0 +1,22 @@
+La calle al anochecer, de noche, con lluvia, y las farolas y ventanas encendidas.
+0.5 hora 20.3
+0.2 lleva taller
+5 foto atardecer hud
+0.2 hora 23
+5 foto noche_finat hud
+0 camara -61400 121000 7560 82 2 72
+4 foto noche_calle
+0 camara 14000 14500 7300 60 -8 72
+4 foto noche_plaza
+0 camara no
+0.2 hora 22.5 1
+4 foto noche_lluvia hud
+0.2 hora 12 1
+4 foto dia_lluvia hud
+0 camara -61400 121000 7560 82 2 72
+4 foto dia_lluvia_finat
+0 camara no
+0.2 hora 7.6
+4 foto amanecer hud
+0.2 hora 15
+3 foto tarde hud

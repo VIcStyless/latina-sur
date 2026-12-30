@@ -1,0 +1,74 @@
+{
+ "ruta": "ruta",
+ "completa": true,
+ "metros": 20235,
+ "segundos": 834.6,
+ "velocidad_m_s": 25.0,
+ "fotogramas": 65473,
+ "fps_medio": 79.0,
+ "ms_p50": 12.12,
+ "ms_p95": 16.14,
+ "ms_p99": 17.84,
+ "ms_max": 148.4,
+ "tirones_50ms": 1,
+ "sucesos": [
+  {
+   "que": "atasco",
+   "donde": [
+    38480,
+    11631,
+    6101
+   ]
+  },
+  {
+   "que": "atasco",
+   "donde": [
+    39646,
+    10784,
+    6306
+   ]
+  },
+  {
+   "que": "atasco",
+   "donde": [
+    39898,
+    -114951,
+    5662
+   ]
+  },
+  {
+   "que": "atasco",
+   "donde": [
+    7669,
+    -57342,
+    6586
+   ]
+  },
+  {
+   "que": "atasco",
+   "donde": [
+    -101268,
+    59306,
+    7677
+   ]
+  }
+ ],
+ "tirones": [
+  {
+   "ms": 148.4,
+   "donde": [
+    45488,
+    -128339,
+    5079
+   ]
+  }
+ ],
+ "resolucion": "1920x1080",
+ "ordenes": [],
+ "grafica_antes": {
+  "vram_gb": 0.8,
+  "vram_total_gb": 12.0,
+  "uso_gpu_pct": 0.0
+ },
+ "vram_max_gb": 7.0
+}

@@ -1,0 +1,2513 @@
+{
+ "ayuntamiento/arbolado/arbolado.zip": {
+  "id": "arbolado",
+  "url": "https://datos.madrid.es/dataset/300761-0-arbolado-especies/resource/300761-7-arbolado-especies/download/arbolado_madrid_7_7_26.zip",
+  "bytes": 48635235,
+  "sha256": "1B96298F864F0FB6F6BD8B69DF59D6C9167C21339B8E65FD6E31C9D276A04895",
+  "modificado_en_origen": "Thu, 09 Jul 2026 11:10:54 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/arbolado/estructura.pdf": {
+  "id": "arbolado-doc",
+  "url": "https://datos.madrid.es/dataset/300761-0-arbolado-especies/resource/300761-5-arbolado-especies/download/estructura_datosarbolado_v5.pdf",
+  "bytes": 80064,
+  "sha256": "EC1601FCF8C68AA8B8C2E05ADE4EA5D07FCB34E6059709E5ED58A65620A3534A",
+  "modificado_en_origen": "Mon, 14 Dec 2026 08:18:50 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/arbolado/zonas_verdes.csv": {
+  "id": "zonas-verdes",
+  "url": "https://datos.madrid.es/dataset/300153-0-zonas-verdes-inventario/resource/300153-18-zonas-verdes-inventario/download/inventario-zonas-verdes.csv",
+  "bytes": 13888465,
+  "sha256": "FE3EE9EAFCF266DE580A76042291FE09DEF8EE5B2FD721800A231EDF1E0944F5",
+  "modificado_en_origen": "Fri, 25 Sep 2026 10:45:33 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/descripcion.pdf": {
+  "id": "callejero-doc",
+  "url": "https://datos.madrid.es/dataset/213605-0-callejero-oficial-madrid/resource/213605-5-callejero-oficial-madrid/download/callejero20oficial20-20descripcic3b3n20de20ficheros.pdf",
+  "bytes": 112306,
+  "sha256": "762B9300C539C03D3FAA0C191A116C46EA5F9C02878325E73F5B0724E3351F18",
+  "modificado_en_origen": "Mon, 16 Feb 2026 02:08:20 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/direcciones_vigentes.csv": {
+  "id": "direcciones",
+  "url": "https://datos.madrid.es/dataset/213605-0-callejero-oficial-madrid/resource/213605-4-callejero-oficial-madrid-csv/download/direccionesvigentes_20261220.csv",
+  "bytes": 34655221,
+  "sha256": "CE5DBA42095100C9271768D4FD7F8CDB83B78A7E3091B45389D41C59F6158AC0",
+  "modificado_en_origen": "Mon, 21 Dec 2026 08:01:08 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/manzanas.zip": {
+  "id": "manzanas",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/MANZANERO/MANZANERO.zip",
+  "bytes": 10146683,
+  "sha256": "3EB7018CC6E79EE63EAB2950D8328928275CED8E58264A980D1C4E658FC987E4",
+  "modificado_en_origen": "Wed, 22 Apr 2026 07:43:44 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/rotulacion.zip": {
+  "id": "ejes",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CALLEJERO/ROTULACION/ROTULACION_SHP.zip",
+  "bytes": 22399316,
+  "sha256": "688E67E9ABF6FD07756784567055DD719BB00E69E89BE352DEA02255974AB043",
+  "modificado_en_origen": "Thu, 24 Dec 2026 03:39:47 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/subviales.zip": {
+  "id": "subviales",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CALLEJERO/SUBVIALES/SUBVIALES_SHP.zip",
+  "bytes": 13171106,
+  "sha256": "92837696261C1686CDA1C2F47B01990952DDC7456E27744ECED8354DF585263C",
+  "modificado_en_origen": "Thu, 24 Dec 2026 03:34:05 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/viales.zip": {
+  "id": "viales-recintos",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CALLEJERO/VIALES/VIALES_SHP.zip",
+  "bytes": 12420141,
+  "sha256": "25C679A63C6F0ECD13B5EBBCA13D33F0F52AA81872E13AE7A5B52DA3970E5D6F",
+  "modificado_en_origen": "Thu, 24 Dec 2026 03:35:17 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/viales_por_barrio.csv": {
+  "id": "viales-barrios",
+  "url": "https://datos.madrid.es/dataset/213605-0-callejero-oficial-madrid/resource/213605-3-callejero-oficial-madrid-csv/download/vialesvigentesdistritosbarrios_20261220.csv",
+  "bytes": 643909,
+  "sha256": "BFFF0D7C0120C24F4FF0F6063FB41E992C7C0891BB1CB5623B03FE04AEC5502D",
+  "modificado_en_origen": "Mon, 21 Dec 2026 08:34:32 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/callejero/viales_vigentes.csv": {
+  "id": "viales",
+  "url": "https://datos.madrid.es/dataset/213605-0-callejero-oficial-madrid/resource/213605-6-callejero-oficial-madrid-csv/download/vialesvigentes_20261220.csv",
+  "bytes": 1265893,
+  "sha256": "FE73BF3B79AE93DB2C209175B134251227C496DC41D5B047CBADBB70DB65B628",
+  "modificado_en_origen": "Mon, 21 Dec 2026 08:14:21 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/cartografia/09.Moncloa.ZIP": {
+  "id": "carto-09",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_3D_DISTRITOS/09.Moncloa%20-%20Aravaca.ZIP",
+  "bytes": 87189069,
+  "sha256": "A03F1C7AD21DBD1306AEBAEDBDEB82B88B4C55F3EEA624507CB685A9BE54428D",
+  "modificado_en_origen": "Tue, 17 Nov 2026 20:30:52 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/cartografia/10.Latina.ZIP": {
+  "id": "carto-10",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_3D_DISTRITOS/10.Latina.ZIP",
+  "bytes": 39277250,
+  "sha256": "04D29794B82FDB56E0F196AAAFBD2AE6E74FEB4AF0CCAD0764437F44C7EB679E",
+  "modificado_en_origen": "Tue, 17 Nov 2026 20:25:35 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/cartografia/11.Carabanchel.ZIP": {
+  "id": "carto-11",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_3D_DISTRITOS/11.Carabanchel.ZIP",
+  "bytes": 40125861,
+  "sha256": "0F01EF27A528D90CA02F928F48C05E641D3EC9B2505A97189EA329D34B9A28EC",
+  "modificado_en_origen": "Tue, 17 Nov 2026 20:21:51 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/cartografia/CARTOGRAFIA_PRECISION_500.zip": {
+  "id": "carto-500",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_TEMAS/CARTOGRAFIA_PRECISION.zip",
+  "bytes": 68957108,
+  "sha256": "EC43CC69856217B49942A6F55FAC19D7CB49339C00E0D136AA266278AC2C6CF8",
+  "modificado_en_origen": "Fri, 13 Nov 2026 21:11:09 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/cartografia/T18_TUNELES.zip": {
+  "id": "tuneles",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_TEMAS/T18_TUNELES.zip",
+  "bytes": 8569055,
+  "sha256": "D4609505D90350293CBD55A0F46992540C849FF42E1C5AFB9C56381B968695B3",
+  "modificado_en_origen": "Fri, 13 Nov 2026 21:16:20 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/09_Moncloa_distrito.zip": {
+  "id": "3d-moncloa",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/DISTRITOS/MULTIPATCH_ACTUALIZADO/09.Moncloa%20-%20Aravaca_3D.ZIP",
+  "bytes": 21751627,
+  "sha256": "6CEB6CBACCFF8F27332EDE2B4B334DB1036DCBEBB8EA295119822ECC3F665660",
+  "modificado_en_origen": "Tue, 13 Oct 2026 15:16:55 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/101_Los_Carmenes.zip": {
+  "id": "3d-carmenes",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/101_Los%20C%C3%A1rmenes.ZIP",
+  "bytes": 7567867,
+  "sha256": "3732018188CF7C46EA6FF25D99DD40806CC8A903C73D3121CDB439AA97B7F179",
+  "modificado_en_origen": "Sun, 08 Nov 2026 07:42:52 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/103_Lucero.zip": {
+  "id": "3d-lucero",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/103_Lucero.ZIP",
+  "bytes": 9852869,
+  "sha256": "2F14D5BBFFAB131C3923E60030283C56BFEB667BA318B3915DE74993C95D3020",
+  "modificado_en_origen": "Sun, 08 Nov 2026 07:43:02 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/104_Aluche.zip": {
+  "id": "3d-aluche",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/104_Aluche.ZIP",
+  "bytes": 19043800,
+  "sha256": "95E9A17D25A488C14D4A6EFA8508EFDE91D6B13A94248043DD211D20C7A6C3B0",
+  "modificado_en_origen": "Sun, 08 Nov 2026 07:43:59 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/105_Campamento.zip": {
+  "id": "3d-campamento",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/105_Campamento.ZIP",
+  "bytes": 51350912,
+  "sha256": "CE4DBFB3F74413F34837CB5A1845DD2556AD3328DB34C67A2CF3874FF99B602F",
+  "modificado_en_origen": "Sun, 08 Nov 2026 07:43:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/106_Cuatro_Vientos.zip": {
+  "id": "3d-cuatro-vientos",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/106_Cuatro_Vientos.ZIP",
+  "bytes": 20333826,
+  "sha256": "18E0F09BBF7A953C957B9073EE28D5CDDAF9F506000A3B9E009DD928DC1F7879",
+  "modificado_en_origen": "Sun, 08 Nov 2026 07:43:13 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/107_Aguilas.zip": {
+  "id": "3d-aguilas",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/107_%C3%81guilas.ZIP",
+  "bytes": 14449281,
+  "sha256": "8C1BEC26EBD864F6A7FD575C3FC71C179C0A2F2782966A2393C57C0D87B8B4EB",
+  "modificado_en_origen": "Sun, 08 Nov 2026 07:43:21 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/113_San_Isidro.zip": {
+  "id": "3d-san-isidro",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/113_San_Isidro.ZIP",
+  "bytes": 14666064,
+  "sha256": "2EEB01C92338E1FDCD998098BD0119FDBBE3E010E9EE17FF513739275AC607D6",
+  "modificado_en_origen": "Sun, 08 Nov 2026 08:38:56 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/114_Vista_Alegre.zip": {
+  "id": "3d-vista-alegre",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/114_Vista_Alegre.ZIP",
+  "bytes": 8364582,
+  "sha256": "C5CFD5CC142378BA98E3FBAF218485D9B11E87FA03679FF61921982FE5E20EEC",
+  "modificado_en_origen": "Sun, 08 Nov 2026 08:39:04 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/116_Buenavista.zip": {
+  "id": "3d-buenavista",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/116_Buenavista.ZIP",
+  "bytes": 42500389,
+  "sha256": "0E4DFF6FFDB8C40E9BE5CCE30BCB718FEDC30BC32A9B70C84DFADAD4CBDF0D02",
+  "modificado_en_origen": "Sun, 08 Nov 2026 08:38:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/edificios_3d/ALTURAS_EDIFICIOS.ZIP": {
+  "id": "alturas",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/ALTURAS_EDIFICIOS/ALTURAS_EDIFICIOS.ZIP",
+  "bytes": 50225954,
+  "sha256": "6059D4E9C5BFE7515EF22DF0095AF4FD3FDC21CFEBE9A9407CC01D2C935169F0",
+  "modificado_en_origen": "Tue, 28 Jul 2026 13:27:03 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/equipamientos/centros_educativos.csv": {
+  "id": "centros-educativos",
+  "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+  "bytes": 1085084,
+  "sha256": "75FAB833D35446CBC32717EA7CB88C8C2E37414BAF85E04A5D92EA84B549C3AC",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:55:46 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/equipamientos/mercados.csv": {
+  "id": "mercados",
+  "url": "https://datos.madrid.es/dataset/200967-0-mercados/resource/200967-4-mercados-csv/download/200967-0-mercados.csv",
+  "bytes": 76056,
+  "sha256": "423CE9E4819F13C7E3D1D53D493AEA8825FDA09E4DD9B59516CD1FC5FEA5A563",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:33:59 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/equipamientos/monumentos.csv": {
+  "id": "monumentos",
+  "url": "https://datos.madrid.es/dataset/300356-0-monumentos-ciudad-madrid/resource/300356-5-monumentos-ciudad-madrid-csv/download/300356-0-monumentos-ciudad-madrid.csv",
+  "bytes": 3180425,
+  "sha256": "6D12E1BA91E2ED625E0C54047490C85948418F3AE3671BE234EF4FE1BF59E986",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:54:28 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/equipamientos/parques.csv": {
+  "id": "parques",
+  "url": "https://datos.madrid.es/dataset/200761-0-parques-jardines/resource/200761-0-parques-jardines-csv/download/200761-0-parques-jardines.csv",
+  "bytes": 504138,
+  "sha256": "A368E5131E9D04B67F5610E2EFC28CD7D3FE144F0B14D40FF309CA25078F1739",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:33:40 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/limites/Barrios.zip": {
+  "id": "barrios",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Barrios/Barrios.zip",
+  "bytes": 159999,
+  "sha256": "97BF4432A49178B01F1B70A0AE12CC69A169E8E7D503BF0543CAE25E58D89E2A",
+  "modificado_en_origen": "Fri, 18 Sep 2026 11:15:21 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/limites/Termino_municipal.zip": {
+  "id": "termino",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Termino_Municipal/Termino_municipal.zip",
+  "bytes": 56805,
+  "sha256": "0B831D326D7A65FA59D79003595B8CFC2B6CE6C2DEAB77078BF2D36EE07CE0FE",
+  "modificado_en_origen": "Mon, 21 Sep 2026 08:15:10 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/432-4470.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/432-4470.zip",
+  "bytes": 201259604,
+  "sha256": "9F310977B1DCA44A57724D69705C6E051FA1B1771B6C1DB50AFE3E1AF69AE1C8",
+  "modificado_en_origen": "Wed, 21 May 2025 06:44:35 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/432-4471.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/432-4471.zip",
+  "bytes": 235911612,
+  "sha256": "1ADFD3E42261B12972FF5225BAD9DDEE6B439AAF48743DE037BA9DF6899DE0A5",
+  "modificado_en_origen": "Wed, 21 May 2025 06:44:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/433-4470.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/433-4470.zip",
+  "bytes": 173207326,
+  "sha256": "865427026617E72963E6A71D8A1E6A994EF7C524252F96E362D60EE11675D6FC",
+  "modificado_en_origen": "Wed, 21 May 2025 06:46:14 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/433-4471.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/433-4471.zip",
+  "bytes": 242636878,
+  "sha256": "8547F65CFBAEDAE84BE4ABCB4951FD52D2BA038F07923A63A9CCD887FA8274A9",
+  "modificado_en_origen": "Wed, 21 May 2025 06:46:28 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/433-4472.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/433-4472.zip",
+  "bytes": 211836377,
+  "sha256": "E7B85593FEE9F797FBEC0776811A74247B050BA8713F6E1E5D2061B38BD71514",
+  "modificado_en_origen": "Wed, 21 May 2025 06:46:40 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/434-4470.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/434-4470.zip",
+  "bytes": 227892475,
+  "sha256": "44443C10DE59DDF427CC02674FED9612E018770C0BC962EFCC4FD1F810378444",
+  "modificado_en_origen": "Wed, 21 May 2025 06:49:26 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/434-4471.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/434-4471.zip",
+  "bytes": 254019794,
+  "sha256": "B014A4B168127F6575954C0D60BF3E17DBC93DAC28B54232A0BC0E47B5A66B39",
+  "modificado_en_origen": "Wed, 21 May 2025 06:49:42 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/434-4472.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/434-4472.zip",
+  "bytes": 255268962,
+  "sha256": "603195079B9F7F8733B6DE24D4BE4420B91B76CC3AB375C7CF85320D0B9DC288",
+  "modificado_en_origen": "Wed, 21 May 2025 06:49:58 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/434-4473.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/434-4473.zip",
+  "bytes": 262772309,
+  "sha256": "5D6FB6B279D28669A39DE4459896BF47FDDA862E62E056D4E344FD06A36AFF43",
+  "modificado_en_origen": "Wed, 21 May 2025 06:50:15 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/435-4470.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/435-4470.zip",
+  "bytes": 257603225,
+  "sha256": "334BA19553CE76C84AEEA4AAAB74C6191DA457062CED61463F9EFFF50586D8F5",
+  "modificado_en_origen": "Wed, 21 May 2025 06:54:15 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/435-4471.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/435-4471.zip",
+  "bytes": 246495063,
+  "sha256": "42C97F4C0F841903C0A9EB56E2464D8CDCD81982B2C2E99A7131B0C555F59328",
+  "modificado_en_origen": "Wed, 21 May 2025 06:54:30 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/435-4472.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/435-4472.zip",
+  "bytes": 271259424,
+  "sha256": "B959E0DE005F8F65F498881AE6F9E01BC4836F347BF3118854888F8372E3EE15",
+  "modificado_en_origen": "Wed, 21 May 2025 06:54:47 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/435-4473.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/435-4473.zip",
+  "bytes": 264220177,
+  "sha256": "3F00002FF9C2F25FFDD706F9CCDF063A3353BCF4B999B13B877391976C697B2E",
+  "modificado_en_origen": "Wed, 21 May 2025 06:55:03 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/435-4474.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/435-4474.zip",
+  "bytes": 275635835,
+  "sha256": "40DEF396DF990C140B25C475F32223047505D85BADAB96BB24E5A25027E96B9B",
+  "modificado_en_origen": "Wed, 21 May 2025 06:55:20 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/436-4470.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/436-4470.zip",
+  "bytes": 274689314,
+  "sha256": "270D11CCE06443B3FC164D9FBB1C8A781B1324C1448830D31F33BEA122739FEF",
+  "modificado_en_origen": "Wed, 21 May 2025 06:59:00 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/436-4471.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/436-4471.zip",
+  "bytes": 270516182,
+  "sha256": "0904F92C698634E7613F638744A33F46B20716E8DC7713AAD1287A385D5F5D74",
+  "modificado_en_origen": "Wed, 21 May 2025 06:59:17 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/436-4472.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/436-4472.zip",
+  "bytes": 263315123,
+  "sha256": "6D2520E8EA8EC12A27166CF21014EFFA4DB910DE2458D204112BD9EE067C2795",
+  "modificado_en_origen": "Wed, 21 May 2025 06:59:33 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/436-4473.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/436-4473.zip",
+  "bytes": 267763654,
+  "sha256": "5D21E3E575005530BAB3CD52D9A25405D70778636BE7D24D92383D478C076894",
+  "modificado_en_origen": "Wed, 21 May 2025 06:59:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/437-4471.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/437-4471.zip",
+  "bytes": 273823068,
+  "sha256": "8CD180D829DD5B27A02A6762D99502BD2C42B14FF975A9560F343651C1C2242A",
+  "modificado_en_origen": "Wed, 21 May 2025 07:03:35 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/437-4472.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/437-4472.zip",
+  "bytes": 277486675,
+  "sha256": "819CC16E0BC4E9A3C963FEF40A02BE3360FA19EC28FDFE24264290F95AEF8022",
+  "modificado_en_origen": "Wed, 21 May 2025 07:03:52 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mds2023/437-4473.zip": {
+  "id": "mds",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDS/COG/437-4473.zip",
+  "bytes": 255225013,
+  "sha256": "9450F8EB42B8DE291FF0AE8ABAE947DA9E014F6409700EE7EE36666BDBA35FC9",
+  "modificado_en_origen": "Wed, 21 May 2025 07:04:07 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/432-4470.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/432-4470.zip",
+  "bytes": 100325943,
+  "sha256": "26015E41790B03800202A490CA1B30DAA381AEAD85A9E7EAE4A0D0659F318699",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:38:00 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/432-4471.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/432-4471.zip",
+  "bytes": 111878438,
+  "sha256": "38BE9C7808C05CE8BDD84682BCC0204BFA76FEBA4F677716652AD4FF036863B5",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:38:10 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/433-4470.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/433-4470.zip",
+  "bytes": 95052741,
+  "sha256": "79B1A82E0682A1EAAC6FE265D67DAF7946F585F720E1C2E8EC8DC65D1BD0A4F8",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:40:15 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/433-4471.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/433-4471.zip",
+  "bytes": 97019096,
+  "sha256": "EC5908C2466200CD0A0D56D3156B2883B3CF71C367AF2FCAC04AB76BACD57291",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:40:23 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/433-4472.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/433-4472.zip",
+  "bytes": 81257080,
+  "sha256": "3D72554A908F0C5089BAE4B60C61BC352DE778EC47CB908957475C1831FD1833",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:40:29 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/434-4470.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/434-4470.zip",
+  "bytes": 93461130,
+  "sha256": "0D62404AC60CCA7B6D03DCF9C6E6239828A6C5DD19C2EB1E550B7C2469996E67",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:42:59 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/434-4471.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/434-4471.zip",
+  "bytes": 93264342,
+  "sha256": "5AB3B8827A2967F4B850EA9F90A47578955BA497EA250FFC6F8A5FABB2C0C12E",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:43:06 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/434-4472.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/434-4472.zip",
+  "bytes": 93339755,
+  "sha256": "62856E6B46C907F3484B3DB35F81C761C92FE2809D5F3BCFD5123C9FB1D6D987",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:43:14 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/434-4473.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/434-4473.zip",
+  "bytes": 123786793,
+  "sha256": "5EA8A96B656FCFA786B93B1B654B6B373897769BF7B687530340C65268D35EC6",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:43:23 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/435-4470.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/435-4470.zip",
+  "bytes": 98968637,
+  "sha256": "89C791E43750F9B3FB320011421AB53E1CA6CEAD50E45DF484733076901C945F",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:46:44 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/435-4471.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/435-4471.zip",
+  "bytes": 103426663,
+  "sha256": "0B9A10ED4A1993E422BF6662E43A3D6D0D0CE76071745E88C3CED8B8435CD6D4",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:46:52 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/435-4472.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/435-4472.zip",
+  "bytes": 103053540,
+  "sha256": "D99F5026FE940200DC0B1E1B9D353A8DB8E9A9239DA855251BC725B66A313FDD",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:47:00 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/435-4473.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/435-4473.zip",
+  "bytes": 125780613,
+  "sha256": "4F9DFFA4D283F6A1E69A269151328D8AD105F7FD41DA7ECE604ABE73E3DAB896",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:47:10 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/435-4474.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/435-4474.zip",
+  "bytes": 155220477,
+  "sha256": "948960CDC3BB9C6BA8496708B090B2EEE644572C55B825B774D8B3E1DE7F588D",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:47:21 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/436-4470.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/436-4470.zip",
+  "bytes": 97377871,
+  "sha256": "4C6F3D3F4E21407AC46139F5BD90AA6E31CA39DF488A33F49F5309F36469E087",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:50:39 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/436-4471.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/436-4471.zip",
+  "bytes": 93560177,
+  "sha256": "7080F2C07473E4482E99FF6F6D5E464B21CBC05E2687F052EA91F71B330522CD",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:50:46 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/436-4472.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/436-4472.zip",
+  "bytes": 103449965,
+  "sha256": "FD8F90363E760D063C9F33C33FCA3B77605208FDA7F9367D998356EDF3089908",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:50:54 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/436-4473.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/436-4473.zip",
+  "bytes": 105853062,
+  "sha256": "273B5106A6C9D0A6876197CFC545B3E8FF1C53AF49ECD7D51B7F0C09C52A2CFD",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:51:02 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/437-4471.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/437-4471.zip",
+  "bytes": 88361394,
+  "sha256": "F63F7DF4E16280CEE617EE92128593EC7B25C4BA71BEA01413F409684E17826F",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:54:25 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/437-4472.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/437-4472.zip",
+  "bytes": 93068231,
+  "sha256": "011AD2BA7E96866BB7C301830FE4674D16B467DAFD271C6858E5AE4B387A3ECD",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:54:32 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt/437-4473.zip": {
+  "id": "mdt",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/COG/437-4473.zip",
+  "bytes": 98211743,
+  "sha256": "18CF1B8E795D2A55609CBC5F7D70C4A44939F05B9D12F3B903E5CED3C830F501",
+  "modificado_en_origen": "Mon, 16 Mar 2026 09:54:39 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/432-4470.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/432-4470.zip",
+  "bytes": 214657550,
+  "sha256": "4F055234D033EEAE4CC96128CC38DBD5919D9A19524E3D5F35D766DCBC35D9AF",
+  "modificado_en_origen": "Wed, 21 May 2025 07:27:22 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/432-4471.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/432-4471.zip",
+  "bytes": 252070254,
+  "sha256": "CBC880CE054B8EBCEC12726AFAF4501541498B54EA850549525A012DA666F1FE",
+  "modificado_en_origen": "Wed, 21 May 2025 07:27:38 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/433-4470.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/433-4470.zip",
+  "bytes": 197399788,
+  "sha256": "0139589729B3677AB223706827F3BE663B580F8AC849668AB1E70D0A9C104832",
+  "modificado_en_origen": "Wed, 21 May 2025 07:29:16 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/433-4471.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/433-4471.zip",
+  "bytes": 29627936,
+  "sha256": "75F8F54CB52C8D74D420A31B7311CA2A9A7A10A32948739ED2CAFCFF3D43087F",
+  "modificado_en_origen": "Wed, 21 May 2025 07:29:18 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/433-4472.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/433-4472.zip",
+  "bytes": 221128563,
+  "sha256": "075C60071B43988AC5D12050844C4F6F5466E981FD4502A1102F3A6304D97B18",
+  "modificado_en_origen": "Wed, 21 May 2025 07:29:31 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/434-4470.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/434-4470.zip",
+  "bytes": 26199395,
+  "sha256": "82B2F68C15B9CD13B9A9BAC79AB7E7061328E3B5A8F702DA63E1F386A846955E",
+  "modificado_en_origen": "Wed, 21 May 2025 07:32:12 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/434-4471.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/434-4471.zip",
+  "bytes": 26551723,
+  "sha256": "6D8C6FBB6A441A03A414F518B2BB2F9337FBBCBA5DCCE5E4C8F4D876263FC887",
+  "modificado_en_origen": "Wed, 21 May 2025 07:32:14 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/434-4472.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/434-4472.zip",
+  "bytes": 233141782,
+  "sha256": "280DC31AEE43A3F8E12BD402EEFC010124750343382621E48D463569F29FEA43",
+  "modificado_en_origen": "Wed, 21 May 2025 07:32:29 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/434-4473.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/434-4473.zip",
+  "bytes": 280324569,
+  "sha256": "3034C0DFC6F6D998C75E64BF018A8E28EF9E88BF1908D3C3412CA5823662D61C",
+  "modificado_en_origen": "Wed, 21 May 2025 07:32:46 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/435-4470.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/435-4470.zip",
+  "bytes": 252288017,
+  "sha256": "A572C79CE0BA5797850C77B1762F9CEEA2446A1B446F3D4DE17E1ED94BF0B857",
+  "modificado_en_origen": "Wed, 21 May 2025 07:37:21 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/435-4471.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/435-4471.zip",
+  "bytes": 254484509,
+  "sha256": "892EE4F95087A39EC814FA92B014DDE6C4356F56DB8CEFB3B9515BE5BEB954CC",
+  "modificado_en_origen": "Wed, 21 May 2025 07:37:37 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/435-4472.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/435-4472.zip",
+  "bytes": 257794584,
+  "sha256": "661AC6136F37D5C786F6C332C578E76C9F678D4872695CD3CFDC2A30A00E5FFC",
+  "modificado_en_origen": "Wed, 21 May 2025 07:37:55 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/435-4473.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/435-4473.zip",
+  "bytes": 300200189,
+  "sha256": "3626F0C097A499AD2E922C774A48392815833686B3BD7119EF42FC54FF593899",
+  "modificado_en_origen": "Wed, 21 May 2025 07:38:14 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/435-4474.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/435-4474.zip",
+  "bytes": 44787775,
+  "sha256": "26790C9D15E30F9637A3C0C0CA0A0491923ABE862F5935C0F62407FF75F128AF",
+  "modificado_en_origen": "Wed, 21 May 2025 07:38:17 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/436-4470.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/436-4470.zip",
+  "bytes": 271470294,
+  "sha256": "46550D7793B3492A1CFE43B9095E1BC85B4FD8D02958F04EE2CB71BF0626A042",
+  "modificado_en_origen": "Wed, 21 May 2025 07:42:24 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/436-4471.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/436-4471.zip",
+  "bytes": 258646952,
+  "sha256": "58ADB13015782971482A91A17325FE6FF134ADD464D3BE9787050B13F755C812",
+  "modificado_en_origen": "Wed, 21 May 2025 07:42:41 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/436-4472.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/436-4472.zip",
+  "bytes": 263316425,
+  "sha256": "F93BF01CCF62908BB3C80666B99D1FA18EE8CD4AAFA873CBAA95C15F77781C5A",
+  "modificado_en_origen": "Wed, 21 May 2025 07:42:57 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/436-4473.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/436-4473.zip",
+  "bytes": 283045424,
+  "sha256": "7725849E81EAC284178946EF4BBB4DE9639F02DB63DE6B665D4BE0AAF45E5C80",
+  "modificado_en_origen": "Wed, 21 May 2025 07:43:14 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/437-4471.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/437-4471.zip",
+  "bytes": 241234566,
+  "sha256": "459252774EE37F37E3DB40C13C7E90DB7215CC896AC51FD2E3CBBA6FFEC8AD95",
+  "modificado_en_origen": "Wed, 21 May 2025 07:46:38 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/437-4472.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/437-4472.zip",
+  "bytes": 254433665,
+  "sha256": "D68549D4E4B751FC67AE6BFE0503A32F5438654657C84EF03675C7C6D13D84E5",
+  "modificado_en_origen": "Wed, 21 May 2025 07:46:55 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt2023/437-4473.zip": {
+  "id": "mdt-2023",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/2023/MDT/COG/437-4473.zip",
+  "bytes": 273531133,
+  "sha256": "DFAF635FC406D33AC18BFEBE3AA94E28F6D8B99F4CCAFBAA7AA51CF5B4DBA35F",
+  "modificado_en_origen": "Wed, 21 May 2025 07:47:12 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/432-4470.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/432-4470.fgb",
+  "bytes": 15944128,
+  "sha256": "918016E467012FA9EFDF6C507A150BBEE4D61C76E719243821FD55B78AD01CD3",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:59:24 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/432-4471.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/432-4471.fgb",
+  "bytes": 27055408,
+  "sha256": "1290B3AB8A1EE73ABAA0D720B5C9CA4577391982739AE65CF3E92BB5C7296938",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:58:59 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/433-4470.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/433-4470.fgb",
+  "bytes": 11704584,
+  "sha256": "1EDAE99DDCC066D592477F0C8B9CA4858A5AA39F2C8651EB50FDDEABDF9A6AF1",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:53:34 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/433-4471.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/433-4471.fgb",
+  "bytes": 18962336,
+  "sha256": "8A4CC399E50775FDEDD800E6078A6899DE7A22C8A0DD85D21E9D90E4F07D1C4B",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:53:29 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/433-4472.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/433-4472.fgb",
+  "bytes": 15185416,
+  "sha256": "A7A151681164CC71F0C39A7E5FA0D607721C05550638D87A57FBD1165D8494BC",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:53:31 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/434-4470.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/434-4470.fgb",
+  "bytes": 15116888,
+  "sha256": "0CA239A66F94EE0450587D01958F8B191F80E48E027405FAD286DDAD3B011B10",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:54:43 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/434-4471.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/434-4471.fgb",
+  "bytes": 13327496,
+  "sha256": "0999E577F39FB231B922ECDFD91959D7F33DCCB038353B2A17730DDED0B1E681",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:54:46 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/434-4472.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/434-4472.fgb",
+  "bytes": 13840240,
+  "sha256": "A8C4B55FE2501BB9FEF87CDE8005B8F1DBC4A9A1CD661FBE96761839E2700F59",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:54:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/434-4473.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/434-4473.fgb",
+  "bytes": 42766432,
+  "sha256": "5EFDAA78E4398EAFBA9953BF329ED8B8A331EE7C075A77CFB91522EBD06BF4EA",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:54:54 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/435-4470.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/435-4470.fgb",
+  "bytes": 19832120,
+  "sha256": "BC529151D4D742A3D67298650FB7CEA3FA545DB4D02AED729EDFB442450A1DD9",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:57:01 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/435-4471.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/435-4471.fgb",
+  "bytes": 20147536,
+  "sha256": "2019E22EC946FFA4E980E53D297B583E775D5A99156D1EFF9384E9F38AF5698F",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:57:06 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/435-4472.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/435-4472.fgb",
+  "bytes": 30057392,
+  "sha256": "8C1F30396A9ECF81A5048EF37CE527636725ADF4E0A8A2A1436C129916234E26",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:57:10 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/435-4473.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/435-4473.fgb",
+  "bytes": 37371024,
+  "sha256": "E20E6B26E4F0E476744442F04BCE69E6042B3796204A75AD37779F8453718D3A",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:57:15 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/435-4474.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/435-4474.fgb",
+  "bytes": 60087536,
+  "sha256": "7328922862055E56051FBF478D5FDF4A008929EAC5BE8C519A02B7AAE34159A6",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:57:27 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/436-4470.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/436-4470.fgb",
+  "bytes": 23640736,
+  "sha256": "45CEC12DEB9652E82B60436ADBA2E7AF31D00176027EFC96C4C8B7370A6F625E",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:59:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/436-4471.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/436-4471.fgb",
+  "bytes": 16301736,
+  "sha256": "E40E6FBB738E06D370534B9C35B4B22785B75DC416F158D8A97AE846F955C9D4",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:59:51 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/436-4472.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/436-4472.fgb",
+  "bytes": 21707632,
+  "sha256": "E0823DFBC8E29EEDC2DD923C68E659B689DE3F848CB9911534A6575AEBDD176C",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:59:55 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/436-4473.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/436-4473.fgb",
+  "bytes": 24276368,
+  "sha256": "811A26CE6959982F130BB0F8799F1BE9FE08A195AC28F791DCA2BA6220702144",
+  "modificado_en_origen": "Thu, 29 Oct 2026 07:59:58 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/437-4471.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/437-4471.fgb",
+  "bytes": 16221168,
+  "sha256": "F0478A7E33B0C49325E29ED6F1E03C82EF1EC81BAAD13F43DE91B26B48D37DCB",
+  "modificado_en_origen": "Thu, 29 Oct 2026 08:01:56 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/437-4472.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/437-4472.fgb",
+  "bytes": 23717808,
+  "sha256": "D382B27ACD7301CBF0165EE70503BBAA87035997D891A146750C84EE9208AC1B",
+  "modificado_en_origen": "Thu, 29 Oct 2026 08:01:59 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/437-4473.fgb": {
+  "id": "mdt-tin",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/437-4473.fgb",
+  "bytes": 18254616,
+  "sha256": "11601613E2B5A7B1DAAE6C9C7362AEC8985BD17A3FD4B4CACC870505B35ECE3D",
+  "modificado_en_origen": "Thu, 29 Oct 2026 08:02:02 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mdt_tin/LINEAS_RUPTURA.zip": {
+  "id": "mdt-ruptura",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ELEVACIONES/ACTUALIZADO/LINEAS_RUPTURA/LINEAS_RUPTURA.zip",
+  "bytes": 45851250,
+  "sha256": "A8B742266965A8FD5D9656F925FC1EA6FD6147D155644AFA2AA4C37F3E66EC6A",
+  "modificado_en_origen": "Sat, 31 Oct 2026 09:12:17 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/areas_infantiles.csv": {
+  "id": "areas-infantiles",
+  "url": "https://datos.madrid.es/dataset/200652-0-areas-infantiles/resource/200652-0-areas-infantiles/download/200652-0-areas-infantiles_7_20261224_064709.csv",
+  "bytes": 553191,
+  "sha256": "7B59F03618D5EE37C09424050CB6007055C11D43CFB18FB8AE74DF073EF7B4E8",
+  "modificado_en_origen": "Thu, 24 Dec 2026 06:47:12 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/aseos.csv": {
+  "id": "aseos",
+  "url": "https://datos.madrid.es/dataset/300103-0-aseos-publicos-operativos/resource/300103-3-aseos-publicos-operativos-csv/download/aseos-nov.csv",
+  "bytes": 19456,
+  "sha256": "00EEC43ED451E570266DF728CA3B5EA73B36D09582107C54A9C8B3D109039B0A",
+  "modificado_en_origen": "Wed, 16 Dec 2026 08:49:12 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/bancos.csv": {
+  "id": "bancos",
+  "url": "https://datos.madrid.es/dataset/300095-0-mobiliario-bancos/resource/300095-0-mobiliario-bancos/download/300095-0-mobiliario-bancos_30_20261224_065951.csv",
+  "bytes": 15837438,
+  "sha256": "A9D43CCD117E65A9FEB76F1A4D8C90D58B7DA96B7A704CCAE74F32D6EB76D416",
+  "modificado_en_origen": "Thu, 24 Dec 2026 07:00:05 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/contenedores.csv": {
+  "id": "contenedores",
+  "url": "https://datos.madrid.es/dataset/300276-0-contenedor-papel-carton-todos/resource/300276-0-contenedor-papel-carton-todos-csv/download/20261016-inventariocontenedores.csv",
+  "bytes": 6573218,
+  "sha256": "DF85D5AC854B38D351060F5D8BFA8718953D2826F2C91B88327B8347E6D545D4",
+  "modificado_en_origen": "Fri, 16 Oct 2026 10:22:45 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/contenedores_ropa.csv": {
+  "id": "contenedores-ropa",
+  "url": "https://datos.madrid.es/dataset/204410-0-contenedores-ropa/resource/204410-0-contenedores-ropa-csv/download/20261204-contenedores-de-ropa-autorizados-por-el-ayuntamiento-de-madrid.csv",
+  "bytes": 172619,
+  "sha256": "9C4C2354B47A39006A9437A3D991EC14C1D8BB4EB672FB47F5DF98946A97DDE5",
+  "modificado_en_origen": "Fri, 04 Dec 2026 09:16:18 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/farolas.csv": {
+  "id": "farolas",
+  "url": "https://datos.madrid.es/dataset/300573-0-unidades-luminosas-farolas/resource/300573-0-unidades-luminosas-farolas-csv/download/300573-0-unidades-luminosas-farolas-csv.csv",
+  "bytes": 23767280,
+  "sha256": "02F6EEA6C6F3FD5E737978261B727C841D905411A9639E34E7F96EEE6DCA5B18",
+  "modificado_en_origen": "Mon, 16 Feb 2026 03:24:52 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/fuentes_beber.csv": {
+  "id": "fuentes-beber",
+  "url": "https://datos.madrid.es/dataset/300051-0-fuentes/resource/300051-26-fuentes/download/300051-0-fuentes_27_20261224_065903.csv",
+  "bytes": 662950,
+  "sha256": "B1D0F955C16D7F44C5523734723CBEF1010EBEB10046EB5ABA66B3EDD38FC736",
+  "modificado_en_origen": "Thu, 24 Dec 2026 06:59:07 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/fuentes_ornamentales.xlsx": {
+  "id": "fuentes-ornamentales",
+  "url": "https://datos.madrid.es/dataset/300159-0-inventario-hidraulicas/resource/300159-11-inventario-hidraulicas-xlsx/download/300159-11-inventario-hidraulicas-xlsx",
+  "bytes": 85436,
+  "sha256": "1D1DF842A027CCD99145DC18BB2F747C85FDF6B1408402D428BE9E6806757450",
+  "modificado_en_origen": "Mon, 16 Feb 2026 02:34:04 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/juegos_deporte.csv": {
+  "id": "juegos-deporte",
+  "url": "https://datos.madrid.es/dataset/300396-0-mobiliario-urbano-deportivos/resource/300396-1-mobiliario-urbano-deportivos/download/300396-0-mobiliario-urbano-deportivos_44_20261224_071527.csv",
+  "bytes": 679569,
+  "sha256": "5BE3042E32AE262877B4B14284232A9DB7DF6D5D5E825B5474BEE3044A13D510",
+  "modificado_en_origen": "Thu, 24 Dec 2026 07:15:30 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/juegos_infantiles.csv": {
+  "id": "juegos-infantiles",
+  "url": "https://datos.madrid.es/dataset/300131-0-mobiliario-juegos-infantiles/resource/300131-0-mobiliario-juegos-infantiles/download/300131-0-mobiliario-juegos-infantiles_34_20261224_070150.csv",
+  "bytes": 2845011,
+  "sha256": "4E0B2D9CE163CDBE4C90E9841B91B891163C1E39109A23B966A47B858DDEC20D",
+  "modificado_en_origen": "Thu, 24 Dec 2026 07:01:54 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/juegos_mayores.csv": {
+  "id": "juegos-mayores",
+  "url": "https://datos.madrid.es/dataset/300395-0-mobiliario-urbano-mayores/resource/300395-1-mobiliario-urbano-mayores/download/300395-0-mobiliario-urbano-mayores_43_20261224_071458.csv",
+  "bytes": 709796,
+  "sha256": "5DA944AE63ADA6BD8DFD820CD3462F587E6B2A9B47FE36AF9B8B0A7D820DFEB3",
+  "modificado_en_origen": "Thu, 24 Dec 2026 07:15:02 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/mesas.csv": {
+  "id": "mesas",
+  "url": "https://datos.madrid.es/dataset/300217-0-mobiliario-mesas/resource/300217-17-mobiliario-mesas/download/300217-0-mobiliario-mesas_35_20261224_070223.csv",
+  "bytes": 509351,
+  "sha256": "5F7E99C066C7BF9193A56880A943F31670487EF29A8DC0D2E3DDCEF4F0AD7152",
+  "modificado_en_origen": "Thu, 24 Dec 2026 07:02:25 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/mupis_columnas.csv": {
+  "id": "mupis",
+  "url": "https://datos.madrid.es/dataset/300391-0-mupi-columnas-informa/resource/300391-0-mupi-columnas-informa-csv/download/columnas_mupis_except_-pilas-nov.csv",
+  "bytes": 177388,
+  "sha256": "F32F149302A52630628FEEAC9236370E2C10FA14227F6D2F1329E9CCD5465B47",
+  "modificado_en_origen": "Wed, 16 Dec 2026 09:09:18 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/mupis_pilas.csv": {
+  "id": "mupis-pilas",
+  "url": "https://datos.madrid.es/dataset/300384-0-mupi-pilas/resource/300384-0-mupi-pilas-csv/download/mpp-nov.csv",
+  "bytes": 54839,
+  "sha256": "F4B57B3FE935312EDE41B97E5009C23887109485A0B2E9CBB408A56B4830DDC9",
+  "modificado_en_origen": "Wed, 16 Dec 2026 08:53:34 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/mobiliario/papeleras.csv": {
+  "id": "papeleras",
+  "url": "https://datos.madrid.es/dataset/300096-0-mobiliario-papeleras/resource/300096-24-mobiliario-papeleras/download/shape-export_pap25_ae21.csv",
+  "bytes": 20262972,
+  "sha256": "727154442A1228F2BC4B17C09B97F9CDF0E07036DAFB3F188546A01E15F232C1",
+  "modificado_en_origen": "Mon, 13 Jul 2026 10:20:15 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/trafico/aparcamiento_movilidad_reducida.csv": {
+  "id": "plazas-pmr",
+  "url": "https://datos.madrid.es/dataset/208083-0-estacionamiento-pmr/resource/208083-1-estacionamiento-pmr-csv/download/pmr-04-09-2026.csv",
+  "bytes": 2047427,
+  "sha256": "861E2AB39E579028FF90332190BF0C029B21BDA65184ADD1C7261E46080C1B79",
+  "modificado_en_origen": "Mon, 07 Sep 2026 11:29:33 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/trafico/cruces_semaforizados.csv": {
+  "id": "cruces",
+  "url": "https://datos.madrid.es/dataset/300275-0-cruces-semaforizados/resource/300275-0-cruces-semaforizados-csv/download/cruces_11-2026.csv",
+  "bytes": 319635,
+  "sha256": "8D90B80C6621F8A66421240E1A8F79DCDEFC19DB5F3B7BE37242108748457508",
+  "modificado_en_origen": "Thu, 10 Dec 2026 08:27:19 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/trafico/infraestructura_ciclista.zip": {
+  "id": "bici",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/OBRAS/BICI/Infraestructura_Ciclista.zip",
+  "bytes": 837579,
+  "sha256": "D6CFC5177DF8CD0F1296D8794FCE0B0A89BB3E2083130F3DC372BE9BF4064F18",
+  "modificado_en_origen": "Wed, 23 Dec 2026 21:15:19 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/trafico/numero_carriles.zip": {
+  "id": "carriles",
+  "url": "https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/MOVILIDAD/CARRILES/numero_carriles_calle.zip",
+  "bytes": 1917619,
+  "sha256": "BC02D1C2CE6B46D6E51BE6FF1880A852E7CB4C99AD43035D8FC4CAFAF4F23602",
+  "modificado_en_origen": "Wed, 12 May 2021 07:40:23 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ayuntamiento/trafico/semaforos.csv": {
+  "id": "semaforos",
+  "url": "https://datos.madrid.es/dataset/207240-0-trafico-cabezas-semaforos/resource/207240-0-trafico-cabezas-semaforos-csv/download/cabezas_semaforo_11-2026.csv",
+  "bytes": 6849780,
+  "sha256": "C08007D89C2AEF79C25CB76153CB4852083E8B7C5B2290501A461A217EFEE38A",
+  "modificado_en_origen": "Thu, 10 Dec 2026 08:18:59 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "catastro/A.ES.SDGC.BU.28007.zip": {
+  "id": "catastro-28007",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28007-ALCORCON/A.ES.SDGC.BU.28007.zip",
+  "bytes": 4272228,
+  "sha256": "FB91B2D56C6ABCC0E188D7E95B703A8135707C233F0F5DE3DF4EE3A7CEACD71E",
+  "modificado_en_origen": "Fri, 21 Aug 2026 15:17:36 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "catastro"
+ },
+ "catastro/A.ES.SDGC.BU.28022.zip": {
+  "id": "catastro-28022",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28022-BOADILLA%20DEL%20MONTE/A.ES.SDGC.BU.28022.zip",
+  "bytes": 8307176,
+  "sha256": "EA076724BD7FFFEBB85343F1F6DAEE804F485F3FC09EC8DF9E19F27A3670D1CF",
+  "modificado_en_origen": "Fri, 21 Aug 2026 15:47:26 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "catastro"
+ },
+ "catastro/A.ES.SDGC.BU.28065.zip": {
+  "id": "catastro-28065",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28065-GETAFE/A.ES.SDGC.BU.28065.zip",
+  "bytes": 9878708,
+  "sha256": "EA960F1BE188AE4EAD79B8A8612604C8D079F06C56EBE7D9D434AB22733ECAA8",
+  "modificado_en_origen": "Fri, 21 Aug 2026 16:54:47 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "catastro"
+ },
+ "catastro/A.ES.SDGC.BU.28074.zip": {
+  "id": "catastro-28074",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28074-LEGANES/A.ES.SDGC.BU.28074.zip",
+  "bytes": 6897859,
+  "sha256": "ABB6C1CB19A32D3F924A83C5DF1BDEC30EAF5662943F2B25E0B372D844C44CD3",
+  "modificado_en_origen": "Fri, 21 Aug 2026 17:18:05 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "catastro"
+ },
+ "catastro/A.ES.SDGC.BU.28092.zip": {
+  "id": "catastro-28092",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28092-MOSTOLES/A.ES.SDGC.BU.28092.zip",
+  "bytes": 6309790,
+  "sha256": "A4C4A0F7630E43FD9D93835F7D3E34726E941700358572A7BAD355674577AE37",
+  "modificado_en_origen": "Fri, 21 Aug 2026 19:04:25 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "catastro"
+ },
+ "catastro/A.ES.SDGC.BU.28115.zip": {
+  "id": "catastro-28115",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28115-POZUELO%20DE%20ALARCON/A.ES.SDGC.BU.28115.zip",
+  "bytes": 10632266,
+  "sha256": "69B8ED7C241CDF74FEFB388C93AE689BED8CFFEA274A959C71B037DFA5658A7B",
+  "modificado_en_origen": "Fri, 21 Aug 2026 19:22:14 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "catastro"
+ },
+ "catastro/A.ES.SDGC.BU.28900.zip": {
+  "id": "catastro",
+  "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28900-MADRID/A.ES.SDGC.BU.28900.zip",
+  "bytes": 116809103,
+  "sha256": "7C6551BB1F7A3FAA925AF387F31DCC82F39AC9E08A9261140B9659FCC5CFE348",
+  "modificado_en_origen": "Fri, 21 Aug 2026 18:47:44 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "catastro"
+ },
+ "horizonte/mdt25.tif": {
+  "id": "horizonte-mdt",
+  "url": "https://servicios.idee.es/wcs-inspire/mdt?COVERAGEID=Elevacion25830_25",
+  "bytes": 3280672,
+  "sha256": "6D9CCD16383C774A8A0B11A0478A2395935208FFDF6409B791793F38571F5D10",
+  "modificado_en_origen": "",
+  "descargado": "2026-12-25",
+  "licencia": "ign"
+ },
+ "horizonte/orto_cerca.tif": {
+  "id": "horizonte-orto-cerca",
+  "url": "https://www.ign.es/wms-inspire/pnoa-ma?LAYERS=OI.OrthoimageCoverage",
+  "bytes": 23425290,
+  "sha256": "FECFA7C3F04643B4E2A8CBCB88625212211398737222589B2CC939BEB3EBFECE",
+  "modificado_en_origen": "",
+  "descargado": "2026-12-25",
+  "licencia": "ign"
+ },
+ "horizonte/orto_lejos.tif": {
+  "id": "horizonte-orto-lejos",
+  "url": "https://www.ign.es/wms-inspire/pnoa-ma?LAYERS=OI.OrthoimageCoverage",
+  "bytes": 22506979,
+  "sha256": "0EDA684057FDFDE0FF38AA79A06AC216BBFC0522E47B3587C4A34D5E3F913C3F",
+  "modificado_en_origen": "",
+  "descargado": "2026-12-25",
+  "licencia": "ign"
+ },
+ "makehuman/bodyparts05_cc0.zip": {
+  "id": "mh-bodyparts05",
+  "url": "https://files.makehumancommunity.org/asset_packs/bodyparts05/bodyparts05_cc0.zip",
+  "bytes": 6616507,
+  "sha256": "262BBA42246F85B2A91F493DD920296B258A3B4544EB495C91C4D08E57C528FD",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:29:16 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/dress01_cc0.zip": {
+  "id": "mh-dress01",
+  "url": "https://files.makehumancommunity.org/asset_packs/dress01/dress01_cc0.zip",
+  "bytes": 46598791,
+  "sha256": "F49BA54A3C93ACD3C3307CC5A96CFC65DAF8ABFED9212A7E580791D821C9E93A",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:28:55 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/glasses01_cc0.zip": {
+  "id": "mh-glasses01",
+  "url": "https://files.makehumancommunity.org/asset_packs/glasses01/glasses01_cc0.zip",
+  "bytes": 5782729,
+  "sha256": "F215C58E09E31B7EE568C814067CB47704CEE6DA1F6FC01CFFB8E9FCA37BAFDD",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:28:23 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/hair01_cc0.zip": {
+  "id": "mh-hair01",
+  "url": "https://files.makehumancommunity.org/asset_packs/hair01/hair01_cc0.zip",
+  "bytes": 227775853,
+  "sha256": "49445D69848A313EC41A9970F6A0FE4BCF925C9F1C6EF40A76F119C2E07940C9",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:27:48 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/hats01_cc0.zip": {
+  "id": "mh-hats01",
+  "url": "https://files.makehumancommunity.org/asset_packs/hats01/hats01_cc0.zip",
+  "bytes": 6636192,
+  "sha256": "97B70D7BD90E74EE87A49FAEB7C4A1B2762B311902974DB575851DAAAE05B50E",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:27:41 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/makehuman_system_assets_cc0.zip": {
+  "id": "mh-makehuman-system-assets",
+  "url": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+  "bytes": 280737770,
+  "sha256": "B542127A8E25547C7C29C19F2D1D2ADB9A664C80396ECD694095DBC8028A0107",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:28:46 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/pants01_cc0.zip": {
+  "id": "mh-pants01",
+  "url": "https://files.makehumancommunity.org/asset_packs/pants01/pants01_cc0.zip",
+  "bytes": 21908723,
+  "sha256": "E4E0EC60DB34F279BE291A83CFD7B342A7C5CF09BB7676682A5F39F4F6AC4AD9",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:27:39 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/shirts01_cc0.zip": {
+  "id": "mh-shirts01",
+  "url": "https://files.makehumancommunity.org/asset_packs/shirts01/shirts01_cc0.zip",
+  "bytes": 24479483,
+  "sha256": "A5A723B0E84A109BB190FCFEAC7F1DE4138D875DA3E30FE5B3340EAC9F38BCD3",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:28:49 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/shoes01_cc0.zip": {
+  "id": "mh-shoes01",
+  "url": "https://files.makehumancommunity.org/asset_packs/shoes01/shoes01_cc0.zip",
+  "bytes": 82953569,
+  "sha256": "DED3F70428505EABBF1F6D7B5F61196A7366EF20757103D276AD0ED336C35ADA",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:28:02 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/skins01_cc0.zip": {
+  "id": "mh-skins01",
+  "url": "https://files.makehumancommunity.org/asset_packs/skins01/skins01_cc0.zip",
+  "bytes": 104227958,
+  "sha256": "7495AB99287053BD19FF1636114E64B608994D9F7437FEA6CC75EA387F96DBA9",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:29:36 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/skins02_cc0.zip": {
+  "id": "mh-skins02",
+  "url": "https://files.makehumancommunity.org/asset_packs/skins02/skins02_cc0.zip",
+  "bytes": 76112708,
+  "sha256": "1613F1EF3AFCA53094511D26620ED7CF1D2DEDC29ED3D384D60BDEBE250698AE",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:27:57 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/skirts01_cc0.zip": {
+  "id": "mh-skirts01",
+  "url": "https://files.makehumancommunity.org/asset_packs/skirts01/skirts01_cc0.zip",
+  "bytes": 29554534,
+  "sha256": "293FA0C15E28E8DCEA8DFFF20CAE31AA4B0D1268A6E6BA0A53A92EBB0F36C882",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:29:47 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "makehuman/suits01_cc0.zip": {
+  "id": "mh-suits01",
+  "url": "https://files.makehumancommunity.org/asset_packs/suits01/suits01_cc0.zip",
+  "bytes": 42624017,
+  "sha256": "2B1D8676F3863B188E9EEA98C1D8F234543D54C440E791D92B819F8EE1861F19",
+  "modificado_en_origen": "Sun, 14 Apr 2024 13:29:44 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "makehuman"
+ },
+ "ortofoto/madrid_2023_25cm.tif": {
+  "id": "ortofoto-madrid",
+  "url": "https://servpub.madrid.es/georaster/ORTOFOTOS/ORTOFOTO_MADRID/ows?LAYERS=ORTOFOTO_MADRID",
+  "bytes": 98698491,
+  "sha256": "F084C2BFB63ABFB278974223C70765FD6CF4258D89446186DA00C1B809FC20B7",
+  "modificado_en_origen": "vuelo 2023-05",
+  "descargado": "2026-12-24",
+  "licencia": "madrid"
+ },
+ "ortofoto/pnoa_2023_25cm.tif": {
+  "id": "ortofoto-pnoa",
+  "url": "https://www.ign.es/wms-inspire/pnoa-ma?LAYERS=OI.OrthoimageCoverage",
+  "bytes": 111849603,
+  "sha256": "715C749C66AB4D081C21444E3B017A03AD2A1DD81FDF9C8FDB815440F6E84C3E",
+  "modificado_en_origen": "vuelo 2023-07",
+  "descargado": "2026-12-24",
+  "licencia": "ign"
+ },
+ "osm/madrid-latest.osm.pbf": {
+  "id": "osm",
+  "url": "https://download.geofabrik.de/europe/spain/madrid-latest.osm.pbf",
+  "bytes": 86338237,
+  "sha256": "6DD207AAC2C10C2B3E516BDC88CF1873580243B17CB8F2550A446441F4634012",
+  "modificado_en_origen": "Thu, 24 Dec 2026 00:30:10 GMT",
+  "descargado": "2026-12-24",
+  "licencia": "osm"
+ },
+ "polyhaven/asphalt_02/ao.jpg": {
+  "id": "ph-asphalt_02-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_ao_2k.jpg",
+  "bytes": 2039487,
+  "sha256": "5FE1737CBBCD55F2FEC3632D6170762E5733F24BBC7A7816AFB22A23C710B11F",
+  "modificado_en_origen": "Fri, 25 Dec 2026 11:13:17 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_02/diff.jpg": {
+  "id": "ph-asphalt_02-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+  "bytes": 3075676,
+  "sha256": "28F5BA8690553F192C0E5E1A5FF40F34765B4B93F4CC7059B1A3E9C795B6C28C",
+  "modificado_en_origen": "Fri, 04 Dec 2026 12:35:07 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_02/disp.jpg": {
+  "id": "ph-asphalt_02-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_disp_2k.jpg",
+  "bytes": 1131595,
+  "sha256": "943F254ED5E1504131547B35AFE3798771CDDA33842B7FDC6C0288B8312A44B0",
+  "modificado_en_origen": "Fri, 04 Dec 2026 08:25:15 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_02/nor_dx.jpg": {
+  "id": "ph-asphalt_02-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_dx_2k.jpg",
+  "bytes": 5052243,
+  "sha256": "64DC04B1FC4288E1CEEA00202AD581EF6E1715B12FD7A3E30C9D8B325772FA80",
+  "modificado_en_origen": "Mon, 21 Dec 2026 10:57:05 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_02/rough.jpg": {
+  "id": "ph-asphalt_02-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_rough_2k.jpg",
+  "bytes": 2230457,
+  "sha256": "B9A516B61B7040A9245AC206642D5F767AD9589A0169C4A1668221429E8A998C",
+  "modificado_en_origen": "Fri, 04 Dec 2026 11:33:32 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_04/ao.jpg": {
+  "id": "ph-asphalt_04-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_ao_2k.jpg",
+  "bytes": 2143804,
+  "sha256": "BA98B9EC276E8EEE68A5B01B411207F386471AC898BAC641380F4F5A5AE7B6CE",
+  "modificado_en_origen": "Mon, 30 Nov 2026 16:22:35 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_04/diff.jpg": {
+  "id": "ph-asphalt_04-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+  "bytes": 3999385,
+  "sha256": "E02AC16D23EA97008C2507CF58BFAD7C18A3B5933B5BDEA14F7F90F33A784976",
+  "modificado_en_origen": "Wed, 25 Nov 2026 19:13:06 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_04/disp.jpg": {
+  "id": "ph-asphalt_04-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_disp_2k.jpg",
+  "bytes": 1812846,
+  "sha256": "8CD3DB77F2D618CB0C6ED46F043355541CC9E2B725FA335D10E0D2B0511F0AEA",
+  "modificado_en_origen": "Fri, 18 Dec 2026 22:44:35 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_04/nor_dx.jpg": {
+  "id": "ph-asphalt_04-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_nor_dx_2k.jpg",
+  "bytes": 4577649,
+  "sha256": "2F93F842F2B346A8E3488B3674F5E1A271C898CF9341C044C164841B87060037",
+  "modificado_en_origen": "Fri, 04 Dec 2026 20:01:04 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_04/rough.jpg": {
+  "id": "ph-asphalt_04-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_rough_2k.jpg",
+  "bytes": 2281861,
+  "sha256": "4A5090564B400E481AF564F97E2F8BA0DB820A61F6B2D50D0CFE92160A7161AB",
+  "modificado_en_origen": "Wed, 25 Nov 2026 21:07:11 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_pit_lane/ao.jpg": {
+  "id": "ph-asphalt_pit_lane-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_pit_lane/asphalt_pit_lane_ao_2k.jpg",
+  "bytes": 2804038,
+  "sha256": "970E4CAAB74698CDA10CE7CD44A71FE65E27C57812B6CF2CF0689EBDAEF70A9B",
+  "modificado_en_origen": "Thu, 03 Dec 2026 11:35:01 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_pit_lane/diff.jpg": {
+  "id": "ph-asphalt_pit_lane-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_pit_lane/asphalt_pit_lane_diff_2k.jpg",
+  "bytes": 4187951,
+  "sha256": "35F41F618A4342454B9A46D136B5086E8F1872A866AA1A7DB2F813BE3C6059D3",
+  "modificado_en_origen": "Fri, 27 Nov 2026 14:23:39 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_pit_lane/disp.jpg": {
+  "id": "ph-asphalt_pit_lane-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_pit_lane/asphalt_pit_lane_disp_2k.jpg",
+  "bytes": 1019156,
+  "sha256": "48E0A29F7DD2735F89D89334C0AE46D1EADCFC89A96554A87FE8EC921BA7666B",
+  "modificado_en_origen": "Tue, 01 Dec 2026 21:37:56 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_pit_lane/nor_dx.jpg": {
+  "id": "ph-asphalt_pit_lane-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_pit_lane/asphalt_pit_lane_nor_dx_2k.jpg",
+  "bytes": 4352860,
+  "sha256": "192EEBE5109AD1C08DE1F5F0CBB42D4EC59B1CF1F47E06AB200C68B28817AA95",
+  "modificado_en_origen": "Wed, 09 Dec 2026 18:32:30 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/asphalt_pit_lane/rough.jpg": {
+  "id": "ph-asphalt_pit_lane-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_pit_lane/asphalt_pit_lane_rough_2k.jpg",
+  "bytes": 1971034,
+  "sha256": "CF54B6AD76BD641CC5E9FC2FA0378899839C1E2A95630F844E6ED825510D0644",
+  "modificado_en_origen": "Wed, 02 Dec 2026 17:45:03 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bark_platanus/ao.jpg": {
+  "id": "ph-bark_platanus-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_ao_2k.jpg",
+  "bytes": 2371483,
+  "sha256": "760FCFEF4D61793F7110099AC036FD0B0E93610A25103CFAD852CE628E3FEDA7",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:21:42 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bark_platanus/diff.jpg": {
+  "id": "ph-bark_platanus-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_diff_2k.jpg",
+  "bytes": 3471181,
+  "sha256": "68B2A75C71674DCE0A1139AA0602DF7B7E6D26CC0B3286F6E1E6BF33965CFD17",
+  "modificado_en_origen": "Thu, 26 Nov 2026 10:06:11 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bark_platanus/disp.jpg": {
+  "id": "ph-bark_platanus-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_disp_2k.jpg",
+  "bytes": 483869,
+  "sha256": "FDADBF8C51CC8660FA585B525A135113F7155B31810940877EF7BF28C10C001A",
+  "modificado_en_origen": "Mon, 30 Nov 2026 05:43:12 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bark_platanus/nor_dx.jpg": {
+  "id": "ph-bark_platanus-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_nor_dx_2k.jpg",
+  "bytes": 5043657,
+  "sha256": "B9E6B3F5740A80F88832429A167C6F1A2690B686802FFE0975CB5341888B6546",
+  "modificado_en_origen": "Thu, 10 Dec 2026 12:30:20 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bark_platanus/rough.jpg": {
+  "id": "ph-bark_platanus-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_rough_2k.jpg",
+  "bytes": 1434087,
+  "sha256": "97C3971C17F696CEA09A6A5C12AE6A83B35080262F6D38024EAB99F72B20A617",
+  "modificado_en_origen": "Fri, 04 Dec 2026 19:43:47 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bicolour_gravel/ao.jpg": {
+  "id": "ph-bicolour_gravel-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bicolour_gravel/bicolour_gravel_ao_2k.jpg",
+  "bytes": 4465277,
+  "sha256": "3A6A84A3554A299929731361A5ABDEDF611479215C3CD2316264D0B9170ED2BA",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:22:08 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bicolour_gravel/diff.jpg": {
+  "id": "ph-bicolour_gravel-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bicolour_gravel/bicolour_gravel_diff_2k.jpg",
+  "bytes": 4732852,
+  "sha256": "F3D82B56B34CFBFE5C5093893B17DAAF46B5863091283D78A7620B65B10B1D0F",
+  "modificado_en_origen": "Thu, 26 Nov 2026 10:06:13 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bicolour_gravel/disp.jpg": {
+  "id": "ph-bicolour_gravel-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bicolour_gravel/bicolour_gravel_disp_2k.jpg",
+  "bytes": 2165541,
+  "sha256": "695812B1620B197C94B72B01A3F178A4DEAC8CBEB6E4C39F896C85570FC986D2",
+  "modificado_en_origen": "Sun, 20 Dec 2026 18:00:54 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bicolour_gravel/nor_dx.jpg": {
+  "id": "ph-bicolour_gravel-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bicolour_gravel/bicolour_gravel_nor_dx_2k.jpg",
+  "bytes": 6003076,
+  "sha256": "CDF6A4C18ECED81777B6053281FE0282466D5EE92A6AC8B6E7023AFC5598A39D",
+  "modificado_en_origen": "Thu, 10 Dec 2026 12:32:12 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/bicolour_gravel/rough.jpg": {
+  "id": "ph-bicolour_gravel-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bicolour_gravel/bicolour_gravel_rough_2k.jpg",
+  "bytes": 3229468,
+  "sha256": "D07330B1BF0C0FA776071E483A9A83D1DD3D336BC325119F8BEE3876193D24D1",
+  "modificado_en_origen": "Fri, 04 Dec 2026 14:18:37 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/box_profile_metal_sheet/ao.jpg": {
+  "id": "ph-box_profile_metal_sheet-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_ao_2k.jpg",
+  "bytes": 1277422,
+  "sha256": "7415F2643AF0A286FC6CEA75EBC48BD0B98C102C1978AAFA374BD5F790048688",
+  "modificado_en_origen": "Fri, 04 Dec 2026 07:47:35 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/box_profile_metal_sheet/diff.jpg": {
+  "id": "ph-box_profile_metal_sheet-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_diff_2k.jpg",
+  "bytes": 1473974,
+  "sha256": "AC6136F370A9EC7370E2BAC2E5467CABD92857693033E1A49FA67A5CAFA1303B",
+  "modificado_en_origen": "Tue, 24 Nov 2026 18:12:46 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/box_profile_metal_sheet/disp.jpg": {
+  "id": "ph-box_profile_metal_sheet-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_disp_2k.jpg",
+  "bytes": 588975,
+  "sha256": "5292E099B62519BC032AE6BFDB0DC40FE60BEA2D7AEAE9DD59C5ADC00F5DBBE2",
+  "modificado_en_origen": "Mon, 30 Nov 2026 10:34:54 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/box_profile_metal_sheet/nor_dx.jpg": {
+  "id": "ph-box_profile_metal_sheet-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_nor_dx_2k.jpg",
+  "bytes": 2490418,
+  "sha256": "A0751FE888AEFDD11043B89A2B8A57966C5BE3F31FBB47274572728FB2DCD3FB",
+  "modificado_en_origen": "Thu, 03 Dec 2026 08:22:30 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/box_profile_metal_sheet/rough.jpg": {
+  "id": "ph-box_profile_metal_sheet-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_rough_2k.jpg",
+  "bytes": 2560698,
+  "sha256": "90A1325E7C6D5025609ACC487301E64705FD3CBFA5E0622E595C194DE25F5B42",
+  "modificado_en_origen": "Sat, 28 Nov 2026 04:12:25 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/brick_wall_11/ao.jpg": {
+  "id": "ph-brick_wall_11-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_11/brick_wall_11_ao_2k.jpg",
+  "bytes": 1412639,
+  "sha256": "9DDDEA045651202DF0C9142AC8D8048FAEBE51AFD4A0DFD6FA25911555508086",
+  "modificado_en_origen": "Wed, 16 Dec 2026 14:06:06 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/brick_wall_11/diff.jpg": {
+  "id": "ph-brick_wall_11-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_11/brick_wall_11_diff_2k.jpg",
+  "bytes": 3308435,
+  "sha256": "FFF777F2C557FD67B8D0F32534B649B93DB22E1575FA9C8E4D2B7965B83D7165",
+  "modificado_en_origen": "Fri, 18 Dec 2026 16:03:50 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/brick_wall_11/disp.jpg": {
+  "id": "ph-brick_wall_11-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_11/brick_wall_11_disp_2k.jpg",
+  "bytes": 659765,
+  "sha256": "A94F15C592AD7A67D20BE76F497275080BF5E37D148631F7F12E2AE75D7D7A5D",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:24:24 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/brick_wall_11/nor_dx.jpg": {
+  "id": "ph-brick_wall_11-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_11/brick_wall_11_nor_dx_2k.jpg",
+  "bytes": 3772781,
+  "sha256": "A5C817792175E00BDEF00E593FDC1F8BDF4BE079CE9EA15A66649A7EFECE5709",
+  "modificado_en_origen": "Sat, 05 Dec 2026 02:06:38 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/brick_wall_11/rough.jpg": {
+  "id": "ph-brick_wall_11-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_11/brick_wall_11_rough_2k.jpg",
+  "bytes": 1403702,
+  "sha256": "FB840076CE9D25F38550DC9E8B41D5562CB2D0C8D739F46AF69E903451A71932",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:24:23 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_floor_worn_001/ao.jpg": {
+  "id": "ph-concrete_floor_worn_001-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_ao_2k.jpg",
+  "bytes": 689586,
+  "sha256": "94AC734A35DF1D1CA15BBB4970F4BF56F9F827930B5532D8A5B971DE63EC58B5",
+  "modificado_en_origen": "Tue, 24 Nov 2026 22:35:36 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_floor_worn_001/diff.jpg": {
+  "id": "ph-concrete_floor_worn_001-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_diff_2k.jpg",
+  "bytes": 482906,
+  "sha256": "E29B45CDCD6D02FAE3C087C456196FFA750779A9B62E7071AA3831DC322A0CC4",
+  "modificado_en_origen": "Wed, 25 Nov 2026 16:14:24 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_floor_worn_001/disp.jpg": {
+  "id": "ph-concrete_floor_worn_001-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_disp_2k.jpg",
+  "bytes": 666150,
+  "sha256": "793A833047C28B17344CA7543C32DE39FB5D86D17E33AB380CF8639040D3A637",
+  "modificado_en_origen": "Thu, 26 Nov 2026 00:55:16 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_floor_worn_001/nor_dx.jpg": {
+  "id": "ph-concrete_floor_worn_001-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_nor_dx_2k.jpg",
+  "bytes": 864456,
+  "sha256": "B2C2DFB210C08B3308EB03549F6C0CDB2D34523C2F1D384BAA4CDB688222A219",
+  "modificado_en_origen": "Wed, 02 Dec 2026 01:06:11 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_floor_worn_001/rough.jpg": {
+  "id": "ph-concrete_floor_worn_001-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_rough_2k.jpg",
+  "bytes": 735249,
+  "sha256": "B904992F0D75DA2C41EDF832BBB838622CCA076F48F7913065A152C3B640690E",
+  "modificado_en_origen": "Sun, 06 Dec 2026 12:38:21 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_wall_008/ao.jpg": {
+  "id": "ph-concrete_wall_008-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_ao_2k.jpg",
+  "bytes": 2733036,
+  "sha256": "19CC50A0C3D375AE3D85C57FCE63F22886DAED4CBB6FEDC46D034AF0132C3EE4",
+  "modificado_en_origen": "Fri, 04 Dec 2026 11:31:16 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_wall_008/diff.jpg": {
+  "id": "ph-concrete_wall_008-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_diff_2k.jpg",
+  "bytes": 2666189,
+  "sha256": "A3EB7B24C5CF6F113EC9B3BE8AB1715360EF3CBF4B1699979414E44341F54846",
+  "modificado_en_origen": "Fri, 04 Dec 2026 10:40:52 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_wall_008/disp.jpg": {
+  "id": "ph-concrete_wall_008-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_disp_2k.jpg",
+  "bytes": 777437,
+  "sha256": "95D38F253BDD8767A2B4B2CE9DCF832355C71FD03627A42A24F8373DF801465A",
+  "modificado_en_origen": "Mon, 21 Dec 2026 12:30:49 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_wall_008/nor_dx.jpg": {
+  "id": "ph-concrete_wall_008-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_nor_dx_2k.jpg",
+  "bytes": 2347487,
+  "sha256": "A91E0B5C24B6E2B72F4134619CF6E650364E5176F074454017FABD710AB43D20",
+  "modificado_en_origen": "Mon, 14 Dec 2026 15:10:10 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/concrete_wall_008/rough.jpg": {
+  "id": "ph-concrete_wall_008-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_rough_2k.jpg",
+  "bytes": 1458273,
+  "sha256": "F88AAB6F11E0CBE3D366A2BEB4EA1E50468E8E31DA32BF1EA4A098B3BE2F984E",
+  "modificado_en_origen": "Fri, 04 Dec 2026 10:40:55 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_03/ao.jpg": {
+  "id": "ph-granite_tile_03-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_ao_2k.jpg",
+  "bytes": 2068206,
+  "sha256": "33F97DAD5EF91B0B8584FB3EDA7772265B4417D8B0A78C2E72B3E684873619C0",
+  "modificado_en_origen": "Mon, 14 Dec 2026 21:56:22 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_03/diff.jpg": {
+  "id": "ph-granite_tile_03-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_diff_2k.jpg",
+  "bytes": 4086873,
+  "sha256": "AFB8A91D3F8D9A091698285025B50DFA46E4DD27C4F55645ED458DBF68AC302C",
+  "modificado_en_origen": "Sat, 05 Dec 2026 21:36:34 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_03/disp.jpg": {
+  "id": "ph-granite_tile_03-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_disp_2k.jpg",
+  "bytes": 1030413,
+  "sha256": "EA38503D9EE64AF1ED4EF561AFE650A521BD73FA8070B558A97D6FCCE078D1BC",
+  "modificado_en_origen": "Mon, 21 Dec 2026 23:46:35 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_03/nor_dx.jpg": {
+  "id": "ph-granite_tile_03-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_nor_dx_2k.jpg",
+  "bytes": 3183576,
+  "sha256": "BE1CAA102E2187549415AB71F7614751D082375B32B7B441EB2DDB895122C96A",
+  "modificado_en_origen": "Sat, 05 Dec 2026 02:08:54 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_03/rough.jpg": {
+  "id": "ph-granite_tile_03-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_rough_2k.jpg",
+  "bytes": 1572000,
+  "sha256": "A96689E55C4E08B8A610CD8181134E9F357CC1AC5DB62C72D501545A25EF7622",
+  "modificado_en_origen": "Mon, 30 Nov 2026 13:53:23 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_04/ao.jpg": {
+  "id": "ph-granite_tile_04-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_ao_2k.jpg",
+  "bytes": 1185041,
+  "sha256": "6120E29D1A53BC05B3EA76C71627EAA13AFD0C693E1D0A8B148245E5CF706A9B",
+  "modificado_en_origen": "Tue, 08 Dec 2026 07:24:16 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_04/diff.jpg": {
+  "id": "ph-granite_tile_04-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_diff_2k.jpg",
+  "bytes": 3909445,
+  "sha256": "E8FB34E086E1D2C2128DD4A8FBE38E1FFDB1658175DE2E48CD6BBAC7A0DE362E",
+  "modificado_en_origen": "Fri, 04 Dec 2026 15:34:06 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_04/disp.jpg": {
+  "id": "ph-granite_tile_04-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_disp_2k.jpg",
+  "bytes": 1027880,
+  "sha256": "F82B4DB188F18334B5E8E16543EC28E01FB2580062A57C247DD153171397B0B2",
+  "modificado_en_origen": "Wed, 23 Dec 2026 19:38:13 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_04/nor_dx.jpg": {
+  "id": "ph-granite_tile_04-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_nor_dx_2k.jpg",
+  "bytes": 2889587,
+  "sha256": "4E030CDB81836FB13466773399B7C270BC45E8D18BB5279CCC9C31770BA30C41",
+  "modificado_en_origen": "Fri, 25 Dec 2026 02:17:01 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/granite_tile_04/rough.jpg": {
+  "id": "ph-granite_tile_04-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_rough_2k.jpg",
+  "bytes": 3496072,
+  "sha256": "8A9DE6FB7F1D91D7C2498814EA690B8C3685507CB18EB6C9029131C79FDD46C2",
+  "modificado_en_origen": "Thu, 03 Dec 2026 15:44:37 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/grass_ground/ao.jpg": {
+  "id": "ph-grass_ground-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_ao_2k.jpg",
+  "bytes": 4064520,
+  "sha256": "AE4739457175AB2ADD4421A8AE803C7EF5005C946F942828D2ADF7ABE9843850",
+  "modificado_en_origen": "Sun, 20 Dec 2026 20:19:13 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/grass_ground/diff.jpg": {
+  "id": "ph-grass_ground-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+  "bytes": 3787330,
+  "sha256": "4272BDDC71A7FA659D1DEEB13A9DF8C42E68A5AC8CDE7523187E4A081E028258",
+  "modificado_en_origen": "Wed, 25 Nov 2026 10:00:31 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/grass_ground/disp.jpg": {
+  "id": "ph-grass_ground-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_disp_2k.jpg",
+  "bytes": 2667246,
+  "sha256": "7871DD774DF740647F16341196F60B6680C69F8073046AE9129F4A319685F2DB",
+  "modificado_en_origen": "Mon, 21 Dec 2026 16:22:38 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/grass_ground/nor_dx.jpg": {
+  "id": "ph-grass_ground-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_dx_2k.jpg",
+  "bytes": 5976142,
+  "sha256": "53F05A571694D521031F36EDDBB405771252A0EEFFC772AD7B6F4086B9F9CF43",
+  "modificado_en_origen": "Wed, 25 Nov 2026 14:44:08 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/grass_ground/rough.jpg": {
+  "id": "ph-grass_ground-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_rough_2k.jpg",
+  "bytes": 1525000,
+  "sha256": "AFAED95537E894B8054DB38C81712A6D9504B05B560274526621D91D5A95FBE7",
+  "modificado_en_origen": "Mon, 14 Dec 2026 17:53:39 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_concrete/ao.jpg": {
+  "id": "ph-gravel_concrete-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete/gravel_concrete_ao_2k.jpg",
+  "bytes": 4022441,
+  "sha256": "F506351BEDB352FAD7EA0A37C9A13062E525850BEB7FC2CF61A7FF78056775FD",
+  "modificado_en_origen": "Wed, 23 Dec 2026 15:45:26 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_concrete/diff.jpg": {
+  "id": "ph-gravel_concrete-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete/gravel_concrete_diff_2k.jpg",
+  "bytes": 4413260,
+  "sha256": "02CAF4F47D98901A54CAEFAACDAEE3AFA939444DC53C1C6AFE95F9BE3B161F5C",
+  "modificado_en_origen": "Mon, 30 Nov 2026 03:40:58 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_concrete/disp.jpg": {
+  "id": "ph-gravel_concrete-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete/gravel_concrete_disp_2k.jpg",
+  "bytes": 1710362,
+  "sha256": "FA62C1AE1D96E3F4603BDA473967CF93FBB77A5C6F54CD15C185985DCE979A5F",
+  "modificado_en_origen": "Fri, 04 Dec 2026 11:20:06 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_concrete/nor_dx.jpg": {
+  "id": "ph-gravel_concrete-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete/gravel_concrete_nor_dx_2k.jpg",
+  "bytes": 4891269,
+  "sha256": "3EAF10C65EBF3C6AAD78B7519BA1D3164FB08B9605A2811530432DE8C3AA1BD9",
+  "modificado_en_origen": "Thu, 10 Dec 2026 13:38:17 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_concrete/rough.jpg": {
+  "id": "ph-gravel_concrete-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_concrete/gravel_concrete_rough_2k.jpg",
+  "bytes": 2024336,
+  "sha256": "8C677B0FE7C7A1329FB6F0B9A777A19A3E6830A1BED72BA7A6A54107CE55E160",
+  "modificado_en_origen": "Fri, 04 Dec 2026 09:10:00 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_stones/ao.jpg": {
+  "id": "ph-gravel_stones-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_stones/gravel_stones_ao_2k.jpg",
+  "bytes": 3595217,
+  "sha256": "CD978D0E44037CA4B09E4B6FBAC01BF17DDC71F994A8E891CA28B7F6DBD49D66",
+  "modificado_en_origen": "Thu, 03 Dec 2026 19:28:43 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_stones/diff.jpg": {
+  "id": "ph-gravel_stones-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_stones/gravel_stones_diff_2k.jpg",
+  "bytes": 3220057,
+  "sha256": "CACAD132D39976F66451271B4EEB1E6EE11ECBFF2CD3160F2B9D4323AA2B0136",
+  "modificado_en_origen": "Wed, 25 Nov 2026 18:45:19 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_stones/disp.jpg": {
+  "id": "ph-gravel_stones-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_stones/gravel_stones_disp_2k.jpg",
+  "bytes": 1861900,
+  "sha256": "05E5CED91F3F3785E79AE825916C26EF4597A6C8B4D47A1E23F8EB212A2A174B",
+  "modificado_en_origen": "Tue, 01 Dec 2026 16:47:06 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_stones/nor_dx.jpg": {
+  "id": "ph-gravel_stones-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_stones/gravel_stones_nor_dx_2k.jpg",
+  "bytes": 5468461,
+  "sha256": "BAA2ED0239ABE43A92DE148732076A54C9256CC1975B32C637638BFEE69B5278",
+  "modificado_en_origen": "Sat, 05 Dec 2026 02:09:09 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravel_stones/rough.jpg": {
+  "id": "ph-gravel_stones-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_stones/gravel_stones_rough_2k.jpg",
+  "bytes": 2476477,
+  "sha256": "90C46BD7875F71C264E418A9DCB12EA0EA871586307D116CC35695FFC28CD55C",
+  "modificado_en_origen": "Fri, 04 Dec 2026 15:30:24 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravelly_sand/ao.jpg": {
+  "id": "ph-gravelly_sand-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravelly_sand/gravelly_sand_ao_2k.jpg",
+  "bytes": 3569842,
+  "sha256": "E98B986061C0919CB09CF7494CF142094C602690E496752CC2A876B3F0A32A71",
+  "modificado_en_origen": "Sun, 06 Dec 2026 08:50:28 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravelly_sand/diff.jpg": {
+  "id": "ph-gravelly_sand-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravelly_sand/gravelly_sand_diff_2k.jpg",
+  "bytes": 4402825,
+  "sha256": "CDAB7130A67BC70F8C241B9AB2CD41B731D2BAF1EC533939A333573B80070DD6",
+  "modificado_en_origen": "Thu, 03 Dec 2026 12:56:08 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravelly_sand/disp.jpg": {
+  "id": "ph-gravelly_sand-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravelly_sand/gravelly_sand_disp_2k.jpg",
+  "bytes": 1266994,
+  "sha256": "1708DB581F6A915B25AF3711A923E4B7E7DA79BA0828F113797E42D4BD308A08",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:44:35 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravelly_sand/nor_dx.jpg": {
+  "id": "ph-gravelly_sand-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravelly_sand/gravelly_sand_nor_dx_2k.jpg",
+  "bytes": 5951981,
+  "sha256": "7A22FF779DDE2E5BA912434C4FED91E4CD97B500BE0CD69C6C2E9A6A8D012E3D",
+  "modificado_en_origen": "Tue, 22 Dec 2026 12:37:47 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/gravelly_sand/rough.jpg": {
+  "id": "ph-gravelly_sand-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravelly_sand/gravelly_sand_rough_2k.jpg",
+  "bytes": 1825952,
+  "sha256": "DA39087ED3BECED52F7CA68F77610ECAA048113C33E49A47CB6E7D930733FCAA",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:44:33 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/japanese_zelkova_bark/ao.jpg": {
+  "id": "ph-japanese_zelkova_bark-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_ao_2k.jpg",
+  "bytes": 2435312,
+  "sha256": "16A999DD8D99E0922A176E432C67ACD38206A347F05155EC475938EDF8AE7D82",
+  "modificado_en_origen": "Wed, 16 Dec 2026 14:07:58 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/japanese_zelkova_bark/diff.jpg": {
+  "id": "ph-japanese_zelkova_bark-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_diff_2k.jpg",
+  "bytes": 4182698,
+  "sha256": "143408857BE7C593583E9A382988DCA59B4043AB137B2444750FCB6F3EC0EA16",
+  "modificado_en_origen": "Sun, 06 Dec 2026 16:45:57 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/japanese_zelkova_bark/disp.jpg": {
+  "id": "ph-japanese_zelkova_bark-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_disp_2k.jpg",
+  "bytes": 1600921,
+  "sha256": "8B4755199C5C169ACDC7C187F4B875FF405624CBD30D86CE98666753BE82F00C",
+  "modificado_en_origen": "Wed, 02 Dec 2026 10:18:07 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/japanese_zelkova_bark/nor_dx.jpg": {
+  "id": "ph-japanese_zelkova_bark-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_nor_dx_2k.jpg",
+  "bytes": 4494760,
+  "sha256": "99CEF73E8C8CAA28532AE910E674DD9B15A3B91CC2FDFC5286D684F11AB1E2E5",
+  "modificado_en_origen": "Sat, 19 Dec 2026 09:11:28 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/japanese_zelkova_bark/rough.jpg": {
+  "id": "ph-japanese_zelkova_bark-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_rough_2k.jpg",
+  "bytes": 2124979,
+  "sha256": "D848753C89FC45DEA7FD9CC8D02773643103DC4851ED1335DDF7CE416E70AEE9",
+  "modificado_en_origen": "Tue, 15 Dec 2026 11:12:33 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/leafy_grass/ao.jpg": {
+  "id": "ph-leafy_grass-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_ao_2k.jpg",
+  "bytes": 4175463,
+  "sha256": "BCCE4368F6A1AFFE11B4A643E14CFED7DFB46ABF6BB9E6A28A3B87C2DE2DDB11",
+  "modificado_en_origen": "Wed, 25 Nov 2026 21:17:37 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/leafy_grass/diff.jpg": {
+  "id": "ph-leafy_grass-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+  "bytes": 4766204,
+  "sha256": "8E1C6D21365D4B89BC5A35AB664DA98A78DBC3AB9BA6100474881C8619A5B113",
+  "modificado_en_origen": "Sat, 05 Dec 2026 10:41:54 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/leafy_grass/disp.jpg": {
+  "id": "ph-leafy_grass-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_disp_2k.jpg",
+  "bytes": 2545281,
+  "sha256": "DE34BE0F135A3C92FE6E55CCA9501A4CC40E02E84DE9CC4C7FEFDED1DA5BD3F3",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:35:17 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/leafy_grass/nor_dx.jpg": {
+  "id": "ph-leafy_grass-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_dx_2k.jpg",
+  "bytes": 6049495,
+  "sha256": "6AD4B29842CB68DD4CCADEAA14F76CC52E7717EDED3BAC41E537A166BE07356B",
+  "modificado_en_origen": "Sat, 19 Dec 2026 20:12:46 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/leafy_grass/rough.jpg": {
+  "id": "ph-leafy_grass-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_rough_2k.jpg",
+  "bytes": 2274652,
+  "sha256": "34E1733BF4064B6950A575FF57E78C8B7FF71B63749EB48A49221BD65DE6FB4F",
+  "modificado_en_origen": "Sat, 05 Dec 2026 15:59:56 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_metal_shutter/ao.jpg": {
+  "id": "ph-painted_metal_shutter-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_ao_2k.jpg",
+  "bytes": 1084235,
+  "sha256": "7A4B761FB1E2ADAD899695D49CBB4BD7A9BC2D4A3F29B44CD9FF29B325B22EE7",
+  "modificado_en_origen": "Fri, 11 Dec 2026 11:06:43 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_metal_shutter/diff.jpg": {
+  "id": "ph-painted_metal_shutter-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_diff_2k.jpg",
+  "bytes": 2474114,
+  "sha256": "0AA6835B7DA52960DD371897F1777166210CA07386A2872EB162AB8398595997",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:25:41 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_metal_shutter/disp.jpg": {
+  "id": "ph-painted_metal_shutter-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_disp_2k.jpg",
+  "bytes": 1080331,
+  "sha256": "6094C08F55F24D954C8D46D80B1FDF2C5C9D012A153BE0294F88DE8747D1116C",
+  "modificado_en_origen": "Sun, 13 Dec 2026 10:00:33 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_metal_shutter/nor_dx.jpg": {
+  "id": "ph-painted_metal_shutter-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_nor_dx_2k.jpg",
+  "bytes": 3064129,
+  "sha256": "A4E352ABD53F381BA729503F671972BFEB1EF84E05E6052CADD79AABCF112089",
+  "modificado_en_origen": "Sun, 06 Dec 2026 11:34:34 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_metal_shutter/rough.jpg": {
+  "id": "ph-painted_metal_shutter-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_rough_2k.jpg",
+  "bytes": 2304207,
+  "sha256": "69BAAF22E4BE633912567D8518A607B5BCFDCA68F5CB049D3C956E81700B8008",
+  "modificado_en_origen": "Mon, 07 Dec 2026 22:57:26 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_plaster_wall/ao.jpg": {
+  "id": "ph-painted_plaster_wall-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_ao_2k.jpg",
+  "bytes": 2176195,
+  "sha256": "3D89B5EA1F9D93D611AB0015D887B620EC9C6623E19EFFADBA84EE9345C4C6FC",
+  "modificado_en_origen": "Mon, 21 Dec 2026 10:00:32 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_plaster_wall/diff.jpg": {
+  "id": "ph-painted_plaster_wall-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+  "bytes": 3132937,
+  "sha256": "6FD812ED8DD5BE1873C29AEEF38CE9BF1FB30A22C6D4B3A12DB725E98C26A1BE",
+  "modificado_en_origen": "Wed, 25 Nov 2026 07:21:38 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_plaster_wall/disp.jpg": {
+  "id": "ph-painted_plaster_wall-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_disp_2k.jpg",
+  "bytes": 1565195,
+  "sha256": "80859875E00FDE2C883D37A4EB47728BECE60F9EB7C8A907CE40B20D8FAF5ED1",
+  "modificado_en_origen": "Mon, 21 Dec 2026 10:00:34 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_plaster_wall/nor_dx.jpg": {
+  "id": "ph-painted_plaster_wall-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_nor_dx_2k.jpg",
+  "bytes": 4057940,
+  "sha256": "258ED862E80C033B52171786483CB4BE7BF9D6E3E1CB8FC3B8ED15A18D3C58C8",
+  "modificado_en_origen": "Sat, 05 Dec 2026 02:10:50 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/painted_plaster_wall/rough.jpg": {
+  "id": "ph-painted_plaster_wall-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.jpg",
+  "bytes": 1595466,
+  "sha256": "35AAD595469533CC3B7CC209CC6C7E065D660211F02C867F4492D3B371B1FEE1",
+  "modificado_en_origen": "Sun, 29 Nov 2026 11:56:18 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/pine_bark/ao.jpg": {
+  "id": "ph-pine_bark-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_ao_2k.jpg",
+  "bytes": 2874296,
+  "sha256": "C76F03E24DE9F5BB826676B0C34BFA49E5D1CA240166A2811D2D3874D47D21BD",
+  "modificado_en_origen": "Sat, 28 Nov 2026 22:09:00 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/pine_bark/diff.jpg": {
+  "id": "ph-pine_bark-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+  "bytes": 3167561,
+  "sha256": "741F333AB9F8A0996D8A53905B5AC792FAB77D7CCB8CAC5FBAED8C99B9F6ABD5",
+  "modificado_en_origen": "Fri, 04 Dec 2026 11:41:06 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/pine_bark/disp.jpg": {
+  "id": "ph-pine_bark-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_disp_2k.jpg",
+  "bytes": 1259109,
+  "sha256": "066B021E6192EB49019BDE474BF55323D7F0F13706F32C308D96AC1DBCBA7C3C",
+  "modificado_en_origen": "Wed, 25 Nov 2026 13:08:53 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/pine_bark/nor_dx.jpg": {
+  "id": "ph-pine_bark-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_dx_2k.jpg",
+  "bytes": 4526173,
+  "sha256": "FD470B8C5FB438AECB5AF277F9C34E564076AD642A1484175798F833AD8EC970",
+  "modificado_en_origen": "Tue, 22 Dec 2026 10:29:38 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/pine_bark/rough.jpg": {
+  "id": "ph-pine_bark-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_rough_2k.jpg",
+  "bytes": 2085022,
+  "sha256": "A86618F6358A97410B15D226D0B3D52BB203AED8D9A29CFA355769B95DF94D03",
+  "modificado_en_origen": "Wed, 25 Nov 2026 13:08:51 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/red_brick/ao.jpg": {
+  "id": "ph-red_brick-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_ao_2k.jpg",
+  "bytes": 2989135,
+  "sha256": "5527FB221BF4506A2C5EB78D0B94E442EA4EC91CFA2AE17AE93BC78E88BD05ED",
+  "modificado_en_origen": "Thu, 26 Nov 2026 01:21:38 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/red_brick/diff.jpg": {
+  "id": "ph-red_brick-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_diff_2k.jpg",
+  "bytes": 3169072,
+  "sha256": "A1AE5BA7E63026971CEAF68EBBCF8982D9C2DADDE1C99996C49B8AC1160AF995",
+  "modificado_en_origen": "Sun, 13 Dec 2026 15:05:34 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/red_brick/disp.jpg": {
+  "id": "ph-red_brick-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_disp_2k.jpg",
+  "bytes": 1005806,
+  "sha256": "6FBE5A45FB9FB303D66C2A9B9AC8C93B3246A7484AB3BABACA493D35F22D8BD4",
+  "modificado_en_origen": "Sat, 05 Dec 2026 14:35:25 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/red_brick/nor_dx.jpg": {
+  "id": "ph-red_brick-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_nor_dx_2k.jpg",
+  "bytes": 4326408,
+  "sha256": "98F8B3D6BC57154D8AF15113A2F0C8AE85EA913C4E05A6EA2D615F0832CE0EBE",
+  "modificado_en_origen": "Wed, 02 Dec 2026 01:06:21 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/red_brick/rough.jpg": {
+  "id": "ph-red_brick-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_rough_2k.jpg",
+  "bytes": 552848,
+  "sha256": "B8B6B882B467647162433914B3E4DB16E91852A0BDF866E6BCEA4A76683EA00D",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:23:01 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/roof_09/ao.jpg": {
+  "id": "ph-roof_09-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_ao_2k.jpg",
+  "bytes": 599507,
+  "sha256": "67C37836DB4B7AB2B1DC8E0D374DA3F2E31F4CB7936B57CACAEC50B12BCD18A9",
+  "modificado_en_origen": "Sun, 20 Dec 2026 18:10:52 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/roof_09/diff.jpg": {
+  "id": "ph-roof_09-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_diff_2k.jpg",
+  "bytes": 2059711,
+  "sha256": "09C72186E2787DC4B77C21386EB2E2BF0349354AF4747C6343C5AA344451601D",
+  "modificado_en_origen": "Wed, 16 Dec 2026 20:03:27 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/roof_09/disp.jpg": {
+  "id": "ph-roof_09-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_disp_2k.jpg",
+  "bytes": 340947,
+  "sha256": "C7B77A316FAB3DF1593B83A66F7F4AD00C4BBDDB632965C2651B7BFC0743B838",
+  "modificado_en_origen": "Fri, 18 Dec 2026 20:36:48 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/roof_09/nor_dx.jpg": {
+  "id": "ph-roof_09-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_nor_dx_2k.jpg",
+  "bytes": 1012312,
+  "sha256": "4FE95D8B16160752DF65596AA2E860649A3AEA8F37B7A3539526A12B4B3008DC",
+  "modificado_en_origen": "Wed, 09 Dec 2026 11:11:27 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/roof_09/rough.jpg": {
+  "id": "ph-roof_09-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_09/roof_09_rough_2k.jpg",
+  "bytes": 1889815,
+  "sha256": "2AF588B0BA770FEBDA87538881254E0B7A83710A46A168F53130DE8ADE93C330",
+  "modificado_en_origen": "Sat, 05 Dec 2026 02:12:38 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/withered_grass/ao.jpg": {
+  "id": "ph-withered_grass-ao",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_ao_2k.jpg",
+  "bytes": 4031915,
+  "sha256": "B91EC4CAB6FDD8034C928647A4AD9A09A5B99744DB8D18C0743EAD407C8D1B93",
+  "modificado_en_origen": "Thu, 26 Nov 2026 18:30:03 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/withered_grass/diff.jpg": {
+  "id": "ph-withered_grass-diff",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_diff_2k.jpg",
+  "bytes": 4632786,
+  "sha256": "0CF0FCA68CBF4277199A2B9B7B3A8013357E4087247B1367F86D4A53B4FAFA7E",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:34:15 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/withered_grass/disp.jpg": {
+  "id": "ph-withered_grass-disp",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_disp_2k.jpg",
+  "bytes": 2432965,
+  "sha256": "2E9ADE0A66C6D6B9990CE19EAD20B155E1AED7969E4E86F8210FC7595DD2983D",
+  "modificado_en_origen": "Wed, 25 Nov 2026 09:01:05 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/withered_grass/nor_dx.jpg": {
+  "id": "ph-withered_grass-nor_dx",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_nor_dx_2k.jpg",
+  "bytes": 6200213,
+  "sha256": "CE7ACF1B8436562D8EDAA06BD79B56C724632A755041C414CE40093303753951",
+  "modificado_en_origen": "Tue, 08 Dec 2026 16:30:11 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ },
+ "polyhaven/withered_grass/rough.jpg": {
+  "id": "ph-withered_grass-rough",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_rough_2k.jpg",
+  "bytes": 3666367,
+  "sha256": "86ADB8D6F24D0A38EB96C6B625F2DD027B805F59AF46FE2A05FFE29F633E33C8",
+  "modificado_en_origen": "Wed, 25 Nov 2026 20:37:50 GMT",
+  "descargado": "2026-12-25",
+  "licencia": "polyhaven"
+ }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latina Sur · Las Águilas y Aluche en un juego de mundo abierto</title>
+<meta name="description" content="Las Águilas y Aluche, calle a calle y a escala real, en un juego gratuito de mundo abierto. Para Windows, para Android y para el navegador.">
+<meta name="theme-color" content="#14202B">
+<meta property="og:title" content="Latina Sur"><meta property="og:description" content="Las Águilas y Aluche, calle a calle y a escala real."><meta property="og:type" content="website"><meta property="og:image" content="img/portada.jpg"><meta property="og:locale" content="es_ES">
+<link rel="icon" href="img/icono-32.png" sizes="32x32"><link rel="icon" href="img/icono-192.png" sizes="192x192"><link rel="apple-touch-icon" href="img/icono-apple.png">
+<link rel="preload" href="fuentes/BarlowCondensed-ExtraBold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<a class="salto" href="#juego">Saltar al contenido</a>
+<header class="portada">
+  <picture><source media="(max-width: 720px)" srcset="img/portada-movil.webp"><img class="fondo" src="img/portada.webp" alt="" width="1920" height="1080" fetchpriority="high"></picture>
+  <div class="dentro">
+    <h1><img src="img/rotulo.webp" alt="Latina Sur. Las Águilas, Aluche, Madrid" width="750" height="320"></h1>
+    <p class="entrada">Las Águilas y Aluche, calle a calle y a escala real, en un juego de mundo abierto. Gratis.</p>
+    <p class="botones"><a class="boton primero" href="juego/">Jugar en el navegador</a><a class="boton" href="#descargas">Descargar</a></p>
+  </div>
+</header>
+
+<main id="juego">
+  <section class="trailer" aria-labelledby="t-trailer">
+    <h2 id="t-trailer">Un día en el barrio</h2>
+    <video controls preload="none" poster="img/trailer.webp" width="1920" height="804" playsinline><source src="video/latina-sur.mp4" type="video/mp4"><track kind="captions" src="video/latina-sur.vtt" srclang="es" label="Español"></video>
+    <p>Las escenas se han rodado dentro del juego y se han retocado después para que parezcan de cine. Jugando se ve menos real: las fotos de más abajo son del juego tal cual.</p>
+  </section>
+
+  <section class="barrio" aria-labelledby="t-barrio">
+    <h2 id="t-barrio">Los sitios que conoces, donde están</h2>
+    <p class="ancho">Cada calle, cada edificio y cada cuesta sale de los planos públicos de Madrid. Si vives aquí, llegas a tu portal sin mirar el mapa.</p>
+    <ul class="fotos">
+      <li class="grande"><img src="img/finat.webp" alt="Calle Rafael Finat con sus edificios de ladrillo y toldos verdes" width="1280" height="720" loading="lazy"><h3>Rafael Finat</h3><p>La calle entera, portal a portal, con su cuesta y sus plátanos.</p></li>
+      <li><img src="img/mercado.webp" alt="Pasillo del Mercado de Las Águilas, con puestos de embutidos y de fruta" width="1280" height="720" loading="lazy"><h3>El mercado</h3><p>Entra, da una vuelta por los puestos y échale una mano a Loli.</p></li>
+      <li><img src="img/biblioteca.webp" alt="Fachada curva de ladrillo de la biblioteca" width="1280" height="720" loading="lazy"><h3>La biblioteca</h3><p>Con su fachada roja y azul y sala de lectura.</p></li>
+      <li><img src="img/pumptrack.webp" alt="Bici saltando en el pumptrack del parque de las Cruces" width="1280" height="720" loading="lazy"><h3>El pumptrack</h3><p>Coge una bici y mejora tu marca en el parque de las Cruces.</p></li>
+      <li><img src="img/lago.webp" alt="El lago del parque por la mañana, con su chorro de agua" width="1280" height="720" loading="lazy"><h3>El lago</h3><p>Para correr alrededor o para tirarte de cabeza.</p></li>
+      <li class="grande"><img src="img/avion.webp" alt="Avioneta despegando de Cuatro Vientos al atardecer" width="1280" height="720" loading="lazy"><h3>Cuatro Vientos</h3><p>Tres avionetas, un paracaídas y todo el barrio debajo.</p></li>
+    </ul>
+  </section>
+
+  <section class="historia" aria-labelledby="t-historia">
+    <h2 id="t-historia">Alguien quiere tirar el mercado</h2>
+    <div class="columnas">
+      <p>Nuria arregla coches en el taller de su padre. Chispa es electricista y no se baja de la bici. Anselmo reparaba aviones y dice que está jubilado. Entre los tres tendrán que averiguar por qué, de repente, al Mercado de Las Águilas se le rompe todo.</p>
+      <dl><div><dt>5</dt><dd>misiones de la historia</dd></div><div><dt>9</dt><dd>trabajos sueltos: taxi, autobús, reparto, acrobacias…</dd></div><div><dt>12</dt><dd>azulejos escondidos</dd></div><div><dt>7</dt><dd>coches, además de motos, bicis y avionetas</dd></div></dl>
+    </div>
+  </section>
+
+  <section class="descargas" id="descargas" aria-labelledby="t-descargas">
+    <h2 id="t-descargas">Elige dónde jugar</h2>
+    <div class="fichas">
+      <article><h3>Navegador</h3><p>Sin instalar nada. El barrio entero a pie, en coche, en moto, en bici y en avioneta, con cuatro de las cinco misiones.</p><p class="pide">Chrome, Edge, Firefox o Safari recientes. Descarga unos 40 MB para empezar y más según te mueves.</p><a class="boton primero" href="juego/">Jugar ahora</a></article>
+      <article><h3>Windows</h3><p>El juego completo y con la mejor imagen. También lleva combate, policía, trenes a los que subir y el final de la historia.</p><p class="pide" id="pide-windows">ZIP de 2,1 GB. Windows 10 u 11 de 64 bits, y una gráfica con DirectX 12. Probado con 32 GB de memoria y una RTX 3060.</p><a class="boton" id="baja-windows" href="https://github.com/VIcStyless/latina-sur/releases/latest/download/LatinaSur-Windows-0.1.0.zip">Descargar para Windows</a></article>
+      <article><h3>Android</h3><p>La misma versión ligera del navegador, con botones en la pantalla y sin gastar datos.</p><p class="pide" id="pide-android">APK de 116 MB. Android 8 o posterior: el teléfono te pedirá permiso para instalarlo.</p><a class="boton" id="baja-android" href="https://github.com/VIcStyless/latina-sur/releases/latest/download/LatinaSur-Android-0.1.0.apk">Descargar para Android</a></article>
+    </div>
+  </section>
+
+  <section class="datos" aria-labelledby="t-datos">
+    <h2 id="t-datos">De dónde sale el barrio</h2>
+    <div class="columnas">
+      <div><p>Los edificios, las calles, los árboles y las farolas vienen de los datos abiertos del Ayuntamiento de Madrid. El relieve y la foto aérea, del Instituto Geográfico Nacional (PNOA, CC BY 4.0 scne.es). Los años y las plantas de cada edificio, de la Dirección General del Catastro. Los carriles, los sentidos y los semáforos, de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (© sus colaboradores, licencia ODbL).</p></div>
+      <div><p>Las tiendas, los rótulos, los personajes y la historia son inventados. Los interiores son una interpretación, no un plano. No sale ninguna persona real, y al colegio solo se entra fuera de horario y sin armas.</p><p>La música, los sonidos y los coches están hechos para el juego. Motor web: three.js (MIT). Personas: MakeHuman (CC0). Texturas: Poly Haven (CC0). Letra: Barlow Condensed (OFL).</p></div>
+    </div>
+  </section>
+</main>
+<footer><p>Latina Sur es un juego gratuito hecho por aficionados. No tiene relación con el Ayuntamiento de Madrid, Metro, Renfe ni ninguna de las empresas del barrio. La versión de Windows usa Unreal® Engine. Unreal® es una marca o marca registrada de Epic Games, Inc. en Estados Unidos y en otros países. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. Todos los derechos reservados.</p><p><a href="https://github.com/VIcStyless/latina-sur">Código en GitHub</a></p></footer>
+</body>
+</html>

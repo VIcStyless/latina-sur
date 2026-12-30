@@ -1,0 +1,3 @@
+Para jugar: empieza en la explanada del pumptrack, junto a las bicis, y no hace nada mas.
+0.3 va 22700 153330 7330 0 -8
+999999 espera

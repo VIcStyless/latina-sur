@@ -1,0 +1,28 @@
+Bici por el pumptrack del Parque de las Cruces: montar, dar vueltas, saltar y bajarse.
+1 va 22700 153330 7330 0 -8
+7 foto explanada hud
+0 camara 22480 153350 7640 0 -13 82
+1.5 foto pumptrack
+0 camara no
+0.5 va 22830 153050 7330 -20 -8
+1.5 foto junto_a_la_bici hud
+0.2 usa
+1 foto montado hud
+1 usa
+1 foto bajado
+0.5 bici 23519 152106 7233 -25
+0.5 sigue pump_norte 560
+3.5 foto rodando1 hud
+2.5 foto rodando2
+2.5 foto rodando3
+3 foto rodando4
+2 mide pumptrack 6
+7 apunta
+0.2 suelta
+0.1 pide 0 1 1
+1.2 salta
+0.25 foto salto
+2 apunta
+0.2 pide 0 -1
+2.5 usa
+1 foto fin

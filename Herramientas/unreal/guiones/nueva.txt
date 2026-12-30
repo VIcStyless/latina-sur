@@ -1,0 +1,25 @@
+«Nueva partida» de verdad: se hace el primer encargo, se guarda, se vuelve a la portada y se empieza de cero.
+0.5 encarna 0
+0.5 lleva taller
+1 encargo taller
+9 encargo salta
+1 lleva mercado
+3 encargo salta
+2 encargo salta
+2 encargo salta
+2 encargo salta
+2 encargo salta
+4 cuenta
+0.2 pantalla misiones
+1.5 foto hecho hud
+0.2 cuenta
+0.2 pantalla pausa
+0.3 elige 7
+1.5 pantalla inicio
+4 foto con_partida hud
+0.2 elige 2
+3 foto empieza hud
+3 cuenta
+0.2 pantalla misiones
+1.5 foto de_cero hud
+0.2 pantalla juego

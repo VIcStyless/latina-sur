@@ -1,0 +1,39 @@
+Las mismas vistas a distintas horas, para comparar la luz, los materiales y el fondo antes y despues de cada cambio.
+0.5 interfaz 0
+0.5 hora 17
+0 camara -10262 55826 6930 -54 2 74
+9 foto a_finat
+0 camara -30590 89070 7540 -125 4 74
+6 foto b_biblioteca
+0 camara 20500 21000 6900 -150 4 74
+6 foto c_plaza
+0 camara 31800 146200 7330 -52 -1 66
+6 foto d_cruces
+0 camara 55680 98790 6640 66 -4 74
+6 foto e_lago
+0 camara 53200 103600 6480 70 -6 70
+7 foto f_cesped
+0 camara 0 60000 19000 -50 -11 70
+6 foto g_aerea
+0 camara 30000 -20000 9500 160 -4 60
+5 foto h_a5
+0 hora 12.5
+0 camara -10262 55826 6930 -54 2 74
+6 foto i_finat_mediodia
+0 hora 20.4
+0 camara 31800 146200 7330 -52 -1 66
+8 foto j_cruces_ocaso
+0 camara 20500 21000 6900 -150 4 74
+6 foto k_plaza_ocaso
+0 hora 23
+0 camara -10262 55826 6930 -54 2 74
+9 foto l_finat_noche
+0 camara 0 60000 19000 -50 -11 70
+6 foto m_aerea_noche
+0 camara 20500 21000 6900 -150 4 74
+6 foto n_plaza_noche
+0 hora 11
+0 camara -30590 89070 7540 -125 4 74
+5 hora 11 1
+12 foto o_biblioteca_lluvia
+1 mide real 5

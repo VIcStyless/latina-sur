@@ -1,0 +1,52 @@
+La estacion de Cercanias de Aluche: bajar desde la plaza, vestibulo, tornos, los dos andenes, tren hasta la estacion siguiente y billete de vuelta.
+8 va 39370 16248 5945 -127 -4
+0 hora 17
+0.6 foto plaza hud
+0 hasta 38888 15610 5730 10
+0 hasta 37951 14651 5730 12
+0.4 foto puerta hud
+0 hasta 37852 14337 5730 8
+0 hasta 37605 14010 5662 8
+0.6 foto vestibulo hud
+0 camara 37809 14081 5840 -170 -6 80
+0.8 foto tornos
+0 tren 3 -40
+0 camara 36850 14504 5850 143 -16 78
+2.2 foto mirador
+0 camara 34814 16686 5403 137 -1 78
+0.8 foto anden1
+0 camara 30121 18603 5403 -43 -1 78
+0.8 foto anden2
+0 camara 32672 18330 5393 -127 -2 72
+0.8 foto tren_enfrente
+0 camara no
+0 hasta 37203 13960 5662 8
+0 hasta 36812 14255 5662 8
+0 hasta 37308 14911 5662 10
+0.3 foto escalera hud
+0 hasta 36478 15538 5233 14
+0 hasta 35582 16044 5233 10
+0 hasta 33305 17509 5233 20
+0 tren 2 0
+1.2 foto tren_parado hud
+0 hasta 33185 17350 5233 6
+0.8 foto tren_dentro hud
+0 cuenta
+23 foto viaje hud
+0 cuenta
+14 hasta 37339 13609 5662 6
+1.5 foto laguna_fuera hud
+0 cuenta
+0.5 usa
+1.2 foto taquilla hud
+0 elige 2
+3 hasta -123725 64325 7772 6
+1 foto aguilas hud
+0 va 32396 17235 5233 -127 -4
+0 tren 3 0
+1 cuenta
+0 hasta 32523 17402 5233 6
+26 cuenta
+12 hasta -23925 37525 7130 6
+1.5 foto freire hud
+0 apunta

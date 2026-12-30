@@ -1,0 +1,54 @@
+Los siete modelos, conducir por las calles solo, el trafico y los choques.
+0.5 lleva taller
+3 cuenta
+0.2 coche utilitario -38475 86075 7404 0 carril
+4 foto utilitario hud
+0 conduce 1 0
+4 foto acelera hud
+0 cuenta
+0 conduce 0 0 1
+2.5 cuenta
+0.2 usa
+2 foto fuera_del_coche hud
+0.2 usa
+1 ruta mercado_carga 1000
+14 foto ruta1 hud
+0 cuenta
+12 foto ruta2 hud
+0 cuenta
+12 cuenta
+0.2 usa 1
+0.3 lleva plaza
+2 coche berlina 14575 18675 6664 0 carril
+3 foto berlina hud
+0.2 ruta intercambiador 1200
+12 foto berlina_ruta hud
+0 cuenta
+0.2 usa 1
+0.3 coche autobus 45525 24875 5855 0 carril
+3 foto autobus hud
+0.2 ruta plaza_coche 900
+12 foto autobus_ruta hud
+0 cuenta
+0.2 usa 1
+0.3 coche furgoneta -34475 84075 7407 0 carril
+3 foto furgoneta hud
+0.2 usa 1
+0.3 coche taxi 38025 19025 5938 0 carril
+3 foto taxi hud
+0 conduce 1 0.9
+5 foto choque hud
+0 cuenta
+0.2 conduce -1 -0.5
+3 cuenta
+0.2 usa 1
+0.3 coche todocamino 73325 -18075 6520 0 carril
+3 foto todocamino hud
+0.2 usa 1
+0.5 camara 13000 17500 8800 40 -30 75
+10 foto trafico_plaza
+0 cuenta
+0 camara -36500 95000 8800 100 -30 75
+10 foto trafico_finat
+0 cuenta
+0 camara no

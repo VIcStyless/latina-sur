@@ -1,0 +1,13 @@
+{
+ "nivel": "/Temp/Untitled_1",
+ "resolucion": "1014x550",
+ "gpu_ms_mediana": 6.98,
+ "segundos": 10.0,
+ "frames": 1198,
+ "fps_medio": 119.9,
+ "frame_ms_mediana": 8.35,
+ "frame_ms_p99": 9.71,
+ "cpu_ms_mediana": 5.87,
+ "cpu_ms_p99": 7.95,
+ "traza": "Saved/Trazas/fase1_openworld.utrace"
+}

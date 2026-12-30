@@ -1,0 +1,47 @@
+La estacion de Aluche: entrar, tornos, escaleras, anden, tren hasta la estacion siguiente y billete de metro.
+8 va 44550 15030 5947 143 -4
+0 hora 17
+0 camara 47456 14840 6167 177 4 70
+3 foto fuera_noreste
+0 camara 37104 17396 6247 -19 3 70
+2 foto fuera_suroeste
+0 camara 49391 19394 7347 -149 -6 70
+2 foto alto
+0 camara 36449 12878 6447 1 5 75
+2 foto torre
+0 camara no
+0.5 foto puerta hud
+0 hasta 43640 15717 5947 12
+1.5 foto vestibulo hud
+0 hasta 43158 15215 5947 12
+0 hasta 42902 15407 5947 12
+0 hasta 42332 14976 5947 12
+0.5 foto escalera hud
+0 hasta 42798 15601 6307 12
+0 hasta 43124 16032 6544 14
+1 foto anden hud
+0 tren 1 -150
+0 camara 44319 16708 6714 -122 -1 70
+5.5 foto tren_llega
+0 camara no
+0 va 43902 16121 6544 53 -4
+0 tren 1 0
+1.2 foto tren_parado hud
+0 hasta 44101 15971 6544 8
+1 foto tren_dentro hud
+0 cuenta
+12 cuenta
+10 foto viaje hud
+0 cuenta
+15 foto viaje2 hud
+0 cuenta
+26 hasta 129375 26575 5570 4
+2 foto eugenia hud
+0 cuenta
+0 va 43825 16075 5945 0 -4
+3 usa
+1.5 foto taquilla hud
+0 elige 1
+4 hasta -275 -41625 6568 4
+2 foto empalme hud
+0 apunta

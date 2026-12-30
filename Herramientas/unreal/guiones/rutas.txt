@@ -1,0 +1,29 @@
+Rutas desde las vías aisladas de dos sentidos: antes, el GPS se llamaba a sí mismo sin fin
+1 orden LS.Trafico 0
+0.3 coche berlina 44364 22342 5970 -43
+0.3 ruta mercado_carga 900
+0.3 usa 1
+0.3 coche berlina 48660 18290 6010 144
+0.3 ruta mercado_carga 900
+0.3 usa 1
+0.3 coche berlina 46971 20956 5960 137
+0.3 ruta mercado_carga 900
+0.3 usa 1
+0.3 coche berlina 101120 2198 6880 -64
+0.3 ruta plaza_coche 900
+0.3 usa 1
+0.3 coche berlina 101943 1345 6870 176
+0.3 ruta plaza_coche 900
+0.3 usa 1
+0.3 coche berlina -26492 91706 7410 -21
+0.3 ruta plaza_coche 900
+0.3 usa 1
+0.3 coche berlina -26815 88757 7410 159
+0.3 ruta plaza_coche 900
+0.3 usa 1
+0.3 coche berlina 80316 -170345 3820 153
+0.3 ruta plaza_coche 900
+0.3 usa 1
+0.3 coche berlina 78993 -169740 3920 156
+0.3 ruta plaza_coche 900
+1 cuenta

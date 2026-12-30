@@ -1,0 +1,59 @@
+Las tres avionetas: rodar, despegar, volar y aterrizar.
+0.5 lleva aerodromo
+4 foto aerodromo hud
+0 camara -150500 141500 8950 -140 -8 70
+4 foto aparcadas
+0 camara -156500 134000 8900 40 -6 60
+3 foto cierzo_cerca
+0 camara -147500 136000 8780 45 -6 60
+3 foto alcotan_cerca
+0 camara -139500 138000 8680 45 -6 60
+3 foto vencejo_cerca
+0 camara no
+0.2 avion 0 -230000 175425 9054 4.4
+3 foto cabecera hud
+0 cuenta
+0 vuela 1 4.4 0
+9 foto carrera hud
+0 cuenta
+4 vuela 1 4.4 8
+6 foto despega hud
+0 cuenta
+5 cuenta
+0 vuela 1 -60 6
+9 foto vira hud
+0 cuenta
+8 vuela .9 -90 2
+9 foto sobre_el_barrio hud
+0 cuenta
+0 vuela .9 20 0
+9 foto sobre_el_barrio2 hud
+0 cuenta
+0.2 usa 1
+1 foto salto hud
+2 cuenta
+0.2 avion 1 -20000 90000 32000 -10 6500
+4 foto alcotan_vuela hud
+0 cuenta
+0 vuela 1 170 20
+4 foto alcotan_tuerce hud
+0 cuenta
+0.2 usa 1
+0.2 avion 2 30000 60000 26000 160 4200
+4 foto vencejo_vuela hud
+0 cuenta
+0.2 usa 1
+0.2 avion 0 -40000 189932 15500 184.4 3600
+0 vuela .12 184.4 -11
+8 foto final hud
+0 cuenta
+12 cuenta
+0 vuela 0 184.4 -6 1
+2 foto toma hud
+6 cuenta
+0.3 usa 1
+0.3 avion 0 57000 97000 14500 66 3000
+0.6 usa
+2.5 foto paracaidas hud
+16 foto en_tierra hud
+0 cuenta

@@ -1,0 +1,47 @@
+Punos, pistola, fusil, matones, policia, detencion y trepar.
+0.5 lleva nave_fuera
+0.2 mira 0 -5
+2 maton 3
+1 foto maton hud
+0 ataca 1
+0.4 ataca 0
+0.5 ataca 1
+0.4 ataca 0
+0.2 foto punos hud
+0.5 ataca 1
+0.4 ataca 0
+2 cuenta
+0.2 arma 1 60
+0.2 maton 14 1
+0.5 apuntando 1
+1.2 foto apunta_pistola hud
+0 ataca 1
+0.2 ataca 0
+0.4 ataca 1
+0.2 ataca 0
+0.4 ataca 1
+0.1 foto dispara_pistola hud
+0.2 ataca 0
+2 cuenta
+0.2 arma 2 120
+0.2 maton 16 1
+0.8 foto apunta_fusil hud
+0 ataca 1
+0.7 foto dispara_fusil hud
+0.6 ataca 0
+2 foto caido hud
+0 cuenta
+0 apuntando 0
+0.5 avisa 3
+18 foto policia hud
+0 cuenta
+0 camara no
+12 foto policia2 hud
+0 cuenta
+0 avisa 0
+1 lleva taller
+1 avisa 1
+25 foto patrulla hud
+0 cuenta
+0 avisa 0
+2 cuenta

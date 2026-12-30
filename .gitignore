@@ -1,0 +1,54 @@
+# --- Unreal Engine (se regenera) ---
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.slnx
+*.suo
+*.xcodeproj
+*.xcworkspace
+.vs/
+.vsconfig
+.idea/
+
+# --- Datos geograficos: se descargan con Herramientas/, no se versionan ---
+/Datos/brutos/
+/Datos/procesados/
+
+# --- Fotos propias: pueden contener caras o matriculas, no se versionan ---
+/Referencias/**
+!/Referencias/**/
+!/Referencias/LEEME.md
+
+# --- Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Sistema ---
+Thumbs.db
+desktop.ini
+
+# --- Mapa generado: lo rehacen los scripts ---
+/Content/LatinaSur/Generado/**
+/Content/__ExternalActors__/LatinaSur/Generado/
+/Content/__ExternalObjects__/LatinaSur/Generado/
+
+# --- Clave con la que se firma la aplicacion de Android: guardar copia aparte ---
+/Android/firma/
+
+# --- Version web: los datos del barrio los rehace Herramientas/web/exporta.py ---
+/Web/juego/datos/
+/Web/video/
+
+# --- Ajustes locales de la aplicacion ---
+/.claude/

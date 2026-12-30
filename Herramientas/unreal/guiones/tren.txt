@@ -1,0 +1,18 @@
+Subir al tren en Aluche, salir en la estacion siguiente y sacar un billete.
+8 va 43925 16111 6560 -35 -4
+0 tren 1 0
+1.5 foto tren_parado hud
+0 hasta 44080 16001 6558 8
+1 foto tren_dentro hud
+0 cuenta
+26 foto viaje hud
+0 cuenta
+46 foto eugenia hud
+0 cuenta
+0 hasta 129375 26575 5570 4
+0 va 43825 16075 5945 0 -4
+3 usa
+1.5 foto taquilla hud
+0 elige 1
+4 hasta -275 -41625 6568 4
+1 foto empalme hud

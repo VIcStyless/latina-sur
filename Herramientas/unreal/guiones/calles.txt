@@ -1,0 +1,25 @@
+A pie por la calle: seis aceras, con la gente andando alrededor.
+1 va -51160 100510 7694 38 -4
+9 foto rafael_finat_1 hud
+0.5 mide rafael_finat_1 5
+5.5 apunta
+0.5 va -43991 121052 7259 -120 -4
+6 foto rafael_finat_2 hud
+0.5 mide rafael_finat_2 5
+5.5 apunta
+0.5 va -10262 55826 6729 -54 -4
+6 foto rafael_finat_3 hud
+0.5 mide rafael_finat_3 5
+5.5 apunta
+0.5 va -30590 89070 7359 -125 -4
+6 foto biblioteca hud
+0.5 mide biblioteca 5
+5.5 apunta
+0.5 va 14725 15925 6735 156 -4
+6 foto plaza_aluche hud
+0.5 mide plaza_aluche 5
+5.5 apunta
+0.5 va 43862 20475 5942 -168 -4
+6 foto intercambiador hud
+0.5 mide intercambiador 5
+5.5 apunta

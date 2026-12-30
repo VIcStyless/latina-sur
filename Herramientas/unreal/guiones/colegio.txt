@@ -1,0 +1,32 @@
+Colegio Valdelarca (nombre inventado): porton, patio, vestibulo, pasillo, aula y primera planta.
+1 camara -66500 93900 8080 137.5 5.6 74
+7 foto testero
+0 camara -68500 93600 8080 141.5 5.5 82
+2.5 foto fachada
+0 camara no
+0.2 viaja 5
+2 foto porton hud
+0 hasta -69080 95170 7880 12
+0 hasta -70250 96700 7890 25
+0 hasta -71279 97431 7900 20
+0 hasta -73580 95666 7900 30
+0.5 foto puerta hud
+0 hasta -73860 96031 7903 10
+0 hasta -74067 96301 7903 10
+0.5 foto vestibulo hud
+0 hasta -73860 96031 7903 10
+0 hasta -74590 95471 7903 15
+0.5 foto pasillo hud
+0 hasta -74748 95677 7903 10
+0 hasta -75004 96010 8077 12
+0 hasta -75210 95852 8077 10
+0 hasta -74833 95360 8251 14
+0.5 foto primera hud
+0 camara -72987 96701 8070 -142.5 -1.1 84
+3 foto pasillo_largo
+0 camara -73211 97386 8070 -119.7 -5.3 90
+2.5 foto aula
+0 camara -71831 98445 8070 -119.4 -5.4 90
+2.5 foto aula_informatica
+1 mide colegio 6
+7 apunta

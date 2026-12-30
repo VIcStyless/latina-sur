@@ -1,0 +1,13 @@
+{
+ "nivel": "/Engine/Maps/Entry",
+ "resolucion": "1014x550",
+ "gpu_ms_mediana": 3.21,
+ "segundos": 10.0,
+ "frames": 1199,
+ "fps_medio": 119.9,
+ "frame_ms_mediana": 8.31,
+ "frame_ms_p99": 9.91,
+ "cpu_ms_mediana": 6.03,
+ "cpu_ms_p99": 7.8,
+ "traza": "Saved/Trazas/fase2_insights.utrace"
+}

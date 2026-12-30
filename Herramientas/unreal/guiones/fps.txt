@@ -1,0 +1,22 @@
+Imágenes por segundo en los sitios que más cargan, de día y de noche. Va con --orden "t.MaxFPS 0" --alto 1080.
+2 hora 18
+0 lleva plaza
+9 mide plaza 6
+7 lleva metro_aluche
+7 mide estacion 6
+7 va -51160 100510 7694 38 -4
+8 mide finat 6
+7 lleva mercado
+7 mide mercado 6
+7 va 55680 98790 6438 66 -4
+7 mide lago 6
+7 lleva cerca_aluche
+7 mide cercanias 6
+7 hora 23
+0 va -51160 100510 7694 38 -4
+9 mide finat_noche 6
+7 lleva plaza
+8 mide plaza_noche 6
+7 hora 23.2 1
+4 mide lluvia 6
+7 cuenta

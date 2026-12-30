@@ -1,0 +1,2340 @@
+{
+ "aviso": "Generado por Herramientas/mapa/hitos.py. No editar a mano.",
+ "fuente": "Ayuntamiento de Madrid (Geoportal y datos.madrid.es). EPSG:25830, altitud del MDT 2023.",
+ "hitos": [
+  {
+   "id": "intercambiador_aluche",
+   "nombre": "Intercambiador de Aluche",
+   "elemento_oficial": [
+    "Estación de Cercanías  Aluche (31001872)"
+   ],
+   "direccion": null,
+   "centro_utm": [
+    435438.9,
+    4470827.4,
+    665.96
+   ],
+   "centro_unreal_cm": [
+    43887,
+    17260,
+    6596
+   ],
+   "caja_utm": [
+    435369,
+    4470735,
+    435516,
+    4470908
+   ],
+   "recinto_m2": 13648,
+   "suelo_min_max": [
+    658.0,
+    666.0
+   ],
+   "celdas": [
+    "E01_S00",
+    "E01_S01",
+    "E02_S00"
+   ],
+   "edificios": [
+    {
+     "id_3d": "12019629",
+     "tipo": "marquesina",
+     "m2": 720,
+     "altura": 20.2,
+     "dif_2023": -3.0
+    },
+    {
+     "id_3d": "12019630",
+     "tipo": "marquesina",
+     "m2": 657,
+     "altura": 5.6,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "12019628",
+     "tipo": "marquesina",
+     "m2": 613,
+     "altura": 8.8,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10000337",
+     "tipo": "edificio",
+     "m2": 222,
+     "altura": 4.9,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10000336",
+     "tipo": "edificio",
+     "m2": 154,
+     "altura": 7.8,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "15000519",
+     "tipo": "quiosco_obra",
+     "m2": 11,
+     "altura": 3.0,
+     "dif_2023": 11.5
+    },
+    {
+     "id_3d": "15000520",
+     "tipo": "quiosco_obra",
+     "m2": 6,
+     "altura": 3.5,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "14000139",
+     "tipo": "construccion_permanente_via",
+     "m2": 4,
+     "altura": 2.7,
+     "dif_2023": 11.2
+    },
+    {
+     "id_3d": "14000138",
+     "tipo": "construccion_permanente_via",
+     "m2": 2,
+     "altura": 0.1,
+     "dif_2023": 6.5
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 41,
+    "farolas": 55,
+    "bancos": 38,
+    "papeleras": 23,
+    "contenedores": 2,
+    "semaforos": 17,
+    "plazas_pmr": 0,
+    "areas_infantiles": 0,
+    "laminas_de_agua": 2
+   },
+   "laminas_de_agua_m2": 174,
+   "sendas_m": 0,
+   "bordillos_m": 48,
+   "zona_ajardinada_m2": 0,
+   "notas": [
+    "El recinto oficial que se llama «Intercambiador Aluche» (31001373) es la franja de la avenida de los Poblados, no la estación: se usa el de «Estación de Cercanías Aluche», que rodea todo el conjunto, sin el hueco que deja sobre los andenes.",
+    "Metro va en superficie bajo las tres marquesinas y Cercanías cruza por debajo, en túnel: los andenes de Cercanías no están en los datos municipales.",
+    "La marquesina central (12019629) viene mal en el modelo municipal: el tejado engancha dos vértices de la torre, 13 m más arriba. Se rehace a mano.",
+    "Interior (vestíbulo, pasillos y andenes) PENDIENTE DE FOTO."
+   ]
+  },
+  {
+   "id": "plaza_aluche",
+   "nombre": "Centro comercial Plaza Aluche",
+   "elemento_oficial": [
+    "edificio 10013586"
+   ],
+   "direccion": {
+    "via": "Avenida de los Poblados",
+    "numero": 58,
+    "cod_via": 600400,
+    "cp": "28044",
+    "portal_utm": [
+     435272.0,
+     4470872.0
+    ]
+   },
+   "centro_utm": [
+    435162.4,
+    4470904.5,
+    666.85
+   ],
+   "centro_unreal_cm": [
+    16240,
+    9545,
+    6685
+   ],
+   "caja_utm": [
+    435068,
+    4470821,
+    435264,
+    4470988
+   ],
+   "recinto_m2": 19166,
+   "suelo_min_max": [
+    663.2,
+    673.9
+   ],
+   "celdas": [
+    "E00_S00",
+    "E01_S00"
+   ],
+   "edificios": [
+    {
+     "id_3d": "10013586",
+     "tipo": "edificio",
+     "m2": 19166,
+     "altura": 22.7,
+     "dif_2023": 0.5
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 0,
+    "farolas": 0,
+    "bancos": 0,
+    "papeleras": 0,
+    "contenedores": 0,
+    "semaforos": 0,
+    "plazas_pmr": 0,
+    "areas_infantiles": 0,
+    "laminas_de_agua": 0
+   },
+   "laminas_de_agua_m2": 0,
+   "sendas_m": 0,
+   "bordillos_m": 0,
+   "zona_ajardinada_m2": 0,
+   "notas": [
+    "El callejero no lo recoge como topónimo: se identifica por el edificio y su portal. La dirección coincide con la que publica esMadrid.",
+    "Galerías interiores PENDIENTE DE FOTO. En el juego, nombre y tiendas ficticios."
+   ]
+  },
+  {
+   "id": "mercado_las_aguilas",
+   "nombre": "Mercado de Las Águilas",
+   "elemento_oficial": [
+    "Mercado de las Águilas (1234)"
+   ],
+   "direccion": {
+    "via": "Calle de Blas Cabrera",
+    "numero": 125,
+    "cod_via": 333000,
+    "cp": "28044",
+    "portal_utm": [
+     434772.1,
+     4469960.1
+    ]
+   },
+   "centro_utm": [
+    434787.0,
+    4469980.0,
+    671.65
+   ],
+   "centro_unreal_cm": [
+    -21299,
+    102001,
+    7165
+   ],
+   "caja_utm": [
+    434756,
+    4469955,
+    434817,
+    4470006
+   ],
+   "recinto_m2": 2022,
+   "suelo_min_max": [
+    671.0,
+    672.4
+   ],
+   "celdas": [
+    "O01_S03",
+    "O01_S04"
+   ],
+   "edificios": [
+    {
+     "id_3d": "10007113",
+     "tipo": "edificio",
+     "m2": 2022,
+     "altura": 10.6,
+     "dif_2023": -0.4
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 0,
+    "farolas": 0,
+    "bancos": 0,
+    "papeleras": 0,
+    "contenedores": 0,
+    "semaforos": 0,
+    "plazas_pmr": 0,
+    "areas_infantiles": 0,
+    "laminas_de_agua": 0
+   },
+   "laminas_de_agua_m2": 0,
+   "sendas_m": 0,
+   "bordillos_m": 0,
+   "zona_ajardinada_m2": 0,
+   "notas": [
+    "Interior PENDIENTE DE FOTO. En el juego, puestos y comerciantes ficticios."
+   ]
+  },
+  {
+   "id": "rafael_finat",
+   "nombre": "Calle de Rafael Finat",
+   "elemento_oficial": [
+    "Calle de Rafael Finat (625300)"
+   ],
+   "direccion": null,
+   "centro_utm": [
+    434501.1,
+    4469991.5,
+    677.3
+   ],
+   "centro_unreal_cm": [
+    -49888,
+    100845,
+    7730
+   ],
+   "caja_utm": [
+    434313,
+    4469595,
+    435192,
+    4470701
+   ],
+   "recinto_m2": 38046,
+   "suelo_min_max": [
+    664.7,
+    678.4
+   ],
+   "celdas": [
+    "E00_S01",
+    "O01_S01",
+    "O01_S02",
+    "O02_S02",
+    "O02_S03",
+    "O02_S04",
+    "O03_S03",
+    "O03_S04",
+    "O03_S05"
+   ],
+   "edificios": [
+    {
+     "id_3d": "10007625",
+     "tipo": "edificio",
+     "m2": 1231,
+     "altura": 10.4,
+     "dif_2023": 0.4
+    },
+    {
+     "id_3d": "10007754",
+     "tipo": "edificio",
+     "m2": 1214,
+     "altura": 14.5,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10006769",
+     "tipo": "edificio",
+     "m2": 1201,
+     "altura": 24.8,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "10007749",
+     "tipo": "edificio",
+     "m2": 1172,
+     "altura": 12.7,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007092",
+     "tipo": "edificio",
+     "m2": 734,
+     "altura": 5.1,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10010818",
+     "tipo": "edificio",
+     "m2": 694,
+     "altura": 5.1,
+     "dif_2023": -0.7
+    },
+    {
+     "id_3d": "10006745",
+     "tipo": "edificio",
+     "m2": 602,
+     "altura": 30.8,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10006744",
+     "tipo": "edificio",
+     "m2": 541,
+     "altura": 30.1,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10006746",
+     "tipo": "edificio",
+     "m2": 518,
+     "altura": 31.2,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10007234",
+     "tipo": "edificio",
+     "m2": 505,
+     "altura": 4.8,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "10008952",
+     "tipo": "edificio",
+     "m2": 453,
+     "altura": 50.2,
+     "dif_2023": -0.6
+    },
+    {
+     "id_3d": "10007297",
+     "tipo": "edificio",
+     "m2": 438,
+     "altura": 29.4,
+     "dif_2023": -0.5
+    },
+    {
+     "id_3d": "10007111",
+     "tipo": "edificio",
+     "m2": 425,
+     "altura": 11.4,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10009109",
+     "tipo": "edificio",
+     "m2": 356,
+     "altura": 27.4,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10008294",
+     "tipo": "edificio",
+     "m2": 355,
+     "altura": 19.5,
+     "dif_2023": -0.5
+    },
+    {
+     "id_3d": "10009586",
+     "tipo": "edificio",
+     "m2": 351,
+     "altura": 28.8,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10009321",
+     "tipo": "edificio",
+     "m2": 351,
+     "altura": 28.7,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010929",
+     "tipo": "edificio",
+     "m2": 337,
+     "altura": 27.3,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10006111",
+     "tipo": "edificio",
+     "m2": 337,
+     "altura": 17.9,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10006203",
+     "tipo": "edificio",
+     "m2": 322,
+     "altura": 18.0,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10006187",
+     "tipo": "edificio",
+     "m2": 317,
+     "altura": 27.7,
+     "dif_2023": -0.5
+    },
+    {
+     "id_3d": "10006188",
+     "tipo": "edificio",
+     "m2": 316,
+     "altura": 27.3,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10006186",
+     "tipo": "edificio",
+     "m2": 315,
+     "altura": 27.3,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10006046",
+     "tipo": "edificio",
+     "m2": 311,
+     "altura": 19.1,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10005977",
+     "tipo": "edificio",
+     "m2": 310,
+     "altura": 18.7,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10009525",
+     "tipo": "edificio",
+     "m2": 291,
+     "altura": 27.3,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "10009701",
+     "tipo": "edificio",
+     "m2": 291,
+     "altura": 30.5,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10007260",
+     "tipo": "edificio",
+     "m2": 261,
+     "altura": 14.9,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007301",
+     "tipo": "edificio",
+     "m2": 259,
+     "altura": 15.3,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007299",
+     "tipo": "edificio",
+     "m2": 259,
+     "altura": 16.0,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10007300",
+     "tipo": "edificio",
+     "m2": 258,
+     "altura": 15.3,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10007114",
+     "tipo": "edificio",
+     "m2": 258,
+     "altura": 14.9,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "10007194",
+     "tipo": "edificio",
+     "m2": 258,
+     "altura": 15.2,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007365",
+     "tipo": "edificio",
+     "m2": 257,
+     "altura": 15.7,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10008611",
+     "tipo": "edificio",
+     "m2": 207,
+     "altura": 27.4,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10008612",
+     "tipo": "edificio",
+     "m2": 205,
+     "altura": 28.4,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10007463",
+     "tipo": "edificio",
+     "m2": 197,
+     "altura": 15.2,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007285",
+     "tipo": "edificio",
+     "m2": 196,
+     "altura": 15.0,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007286",
+     "tipo": "edificio",
+     "m2": 192,
+     "altura": 15.1,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "10007464",
+     "tipo": "edificio",
+     "m2": 192,
+     "altura": 14.9,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "10008993",
+     "tipo": "edificio",
+     "m2": 184,
+     "altura": 15.7,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10006035",
+     "tipo": "edificio",
+     "m2": 172,
+     "altura": 26.5,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10010141",
+     "tipo": "edificio",
+     "m2": 169,
+     "altura": 16.5,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10010142",
+     "tipo": "edificio",
+     "m2": 168,
+     "altura": 16.4,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "10009271",
+     "tipo": "edificio",
+     "m2": 167,
+     "altura": 27.6,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10009233",
+     "tipo": "edificio",
+     "m2": 164,
+     "altura": 16.6,
+     "dif_2023": 0.4
+    },
+    {
+     "id_3d": "10009515",
+     "tipo": "edificio",
+     "m2": 163,
+     "altura": 17.1,
+     "dif_2023": -0.5
+    },
+    {
+     "id_3d": "10006579",
+     "tipo": "edificio",
+     "m2": 162,
+     "altura": 16.9,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10006036",
+     "tipo": "edificio",
+     "m2": 160,
+     "altura": 18.6,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10008817",
+     "tipo": "edificio",
+     "m2": 159,
+     "altura": 16.6,
+     "dif_2023": -0.6
+    },
+    {
+     "id_3d": "10009270",
+     "tipo": "edificio",
+     "m2": 159,
+     "altura": 28.1,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10006039",
+     "tipo": "edificio",
+     "m2": 157,
+     "altura": 26.6,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10006037",
+     "tipo": "edificio",
+     "m2": 157,
+     "altura": 18.6,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10006040",
+     "tipo": "edificio",
+     "m2": 156,
+     "altura": 26.9,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10006574",
+     "tipo": "edificio",
+     "m2": 156,
+     "altura": 17.8,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10006034",
+     "tipo": "edificio",
+     "m2": 156,
+     "altura": 26.9,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10010486",
+     "tipo": "edificio",
+     "m2": 149,
+     "altura": 27.9,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10010324",
+     "tipo": "edificio",
+     "m2": 148,
+     "altura": 27.5,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010485",
+     "tipo": "edificio",
+     "m2": 147,
+     "altura": 28.1,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10010655",
+     "tipo": "edificio",
+     "m2": 145,
+     "altura": 27.7,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10010325",
+     "tipo": "edificio",
+     "m2": 145,
+     "altura": 26.6,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10010656",
+     "tipo": "edificio",
+     "m2": 145,
+     "altura": 27.4,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "10010701",
+     "tipo": "edificio",
+     "m2": 144,
+     "altura": 28.5,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10010702",
+     "tipo": "edificio",
+     "m2": 144,
+     "altura": 29.5,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10008871",
+     "tipo": "edificio",
+     "m2": 142,
+     "altura": 27.9,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10008992",
+     "tipo": "edificio",
+     "m2": 138,
+     "altura": 27.6,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10008990",
+     "tipo": "edificio",
+     "m2": 138,
+     "altura": 28.2,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10006937",
+     "tipo": "edificio",
+     "m2": 132,
+     "altura": 15.0,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "10008873",
+     "tipo": "edificio",
+     "m2": 131,
+     "altura": 27.5,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10010718",
+     "tipo": "edificio",
+     "m2": 131,
+     "altura": 18.7,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10010457",
+     "tipo": "edificio",
+     "m2": 128,
+     "altura": 17.8,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010454",
+     "tipo": "edificio",
+     "m2": 128,
+     "altura": 17.4,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10010456",
+     "tipo": "edificio",
+     "m2": 128,
+     "altura": 17.0,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010455",
+     "tipo": "edificio",
+     "m2": 128,
+     "altura": 17.3,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10008872",
+     "tipo": "edificio",
+     "m2": 127,
+     "altura": 27.7,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10010657",
+     "tipo": "edificio",
+     "m2": 127,
+     "altura": 18.1,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010717",
+     "tipo": "edificio",
+     "m2": 127,
+     "altura": 18.9,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010487",
+     "tipo": "edificio",
+     "m2": 126,
+     "altura": 17.7,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "10008991",
+     "tipo": "edificio",
+     "m2": 123,
+     "altura": 27.9,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "10008994",
+     "tipo": "edificio",
+     "m2": 35,
+     "altura": 5.7,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10010262",
+     "tipo": "edificio",
+     "m2": 32,
+     "altura": 7.5,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10005978",
+     "tipo": "edificio",
+     "m2": 10,
+     "altura": 2.0,
+     "dif_2023": 1.1
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 228,
+    "farolas": 100,
+    "bancos": 49,
+    "papeleras": 69,
+    "contenedores": 59,
+    "semaforos": 87,
+    "plazas_pmr": 17,
+    "areas_infantiles": 0,
+    "laminas_de_agua": 0
+   },
+   "laminas_de_agua_m2": 0,
+   "sendas_m": 0,
+   "bordillos_m": 314,
+   "zona_ajardinada_m2": 764,
+   "eje_m": 1444,
+   "portales": [
+    {
+     "numero": "1nan",
+     "tipo": "Portal",
+     "utm": [
+      435128.4,
+      4470628.2
+     ]
+    },
+    {
+     "numero": "2B",
+     "tipo": "Portal",
+     "utm": [
+      435016.7,
+      4470632.6
+     ]
+    },
+    {
+     "numero": "2nan",
+     "tipo": "Portal",
+     "utm": [
+      435041.8,
+      4470644.0
+     ]
+    },
+    {
+     "numero": "3nan",
+     "tipo": "Portal",
+     "utm": [
+      435117.0,
+      4470618.2
+     ]
+    },
+    {
+     "numero": "4nan",
+     "tipo": "Portal",
+     "utm": [
+      435029.0,
+      4470613.7
+     ]
+    },
+    {
+     "numero": "5nan",
+     "tipo": "Portal",
+     "utm": [
+      435097.5,
+      4470626.4
+     ]
+    },
+    {
+     "numero": "6nan",
+     "tipo": "Portal",
+     "utm": [
+      435013.4,
+      4470609.7
+     ]
+    },
+    {
+     "numero": "7nan",
+     "tipo": "Portal",
+     "utm": [
+      435085.1,
+      4470615.7
+     ]
+    },
+    {
+     "numero": "8nan",
+     "tipo": "Portal",
+     "utm": [
+      435005.6,
+      4470601.9
+     ]
+    },
+    {
+     "numero": "10nan",
+     "tipo": "Portal",
+     "utm": [
+      434983.6,
+      4470574.6
+     ]
+    },
+    {
+     "numero": "12nan",
+     "tipo": "Portal",
+     "utm": [
+      434968.2,
+      4470570.5
+     ]
+    },
+    {
+     "numero": "13nan",
+     "tipo": "Portal",
+     "utm": [
+      434915.3,
+      4470458.6
+     ]
+    },
+    {
+     "numero": "14nan",
+     "tipo": "Portal",
+     "utm": [
+      434960.6,
+      4470562.7
+     ]
+    },
+    {
+     "numero": "15nan",
+     "tipo": "Portal",
+     "utm": [
+      434932.3,
+      4470415.1
+     ]
+    },
+    {
+     "numero": "16nan",
+     "tipo": "Portal",
+     "utm": [
+      434927.3,
+      4470573.6
+     ]
+    },
+    {
+     "numero": "17nan",
+     "tipo": "Portal",
+     "utm": [
+      434892.5,
+      4470428.3
+     ]
+    },
+    {
+     "numero": "18nan",
+     "tipo": "Portal",
+     "utm": [
+      434914.6,
+      4470570.3
+     ]
+    },
+    {
+     "numero": "19nan",
+     "tipo": "Portal",
+     "utm": [
+      434910.3,
+      4470384.2
+     ]
+    },
+    {
+     "numero": "20nan",
+     "tipo": "Portal",
+     "utm": [
+      434907.5,
+      4470562.5
+     ]
+    },
+    {
+     "numero": "21nan",
+     "tipo": "Portal",
+     "utm": [
+      434894.7,
+      4470395.2
+     ]
+    },
+    {
+     "numero": "22nan",
+     "tipo": "Portal",
+     "utm": [
+      434911.1,
+      4470548.5
+     ]
+    },
+    {
+     "numero": "23nan",
+     "tipo": "Portal",
+     "utm": [
+      434877.8,
+      4470397.6
+     ]
+    },
+    {
+     "numero": "24nan",
+     "tipo": "Portal",
+     "utm": [
+      434938.1,
+      4470535.3
+     ]
+    },
+    {
+     "numero": "25B",
+     "tipo": "Portal",
+     "utm": [
+      434892.5,
+      4470344.2
+     ]
+    },
+    {
+     "numero": "25nan",
+     "tipo": "Portal",
+     "utm": [
+      434894.3,
+      4470356.1
+     ]
+    },
+    {
+     "numero": "26B",
+     "tipo": "Portal",
+     "utm": [
+      434910.6,
+      4470527.9
+     ]
+    },
+    {
+     "numero": "26nan",
+     "tipo": "Portal",
+     "utm": [
+      434922.7,
+      4470531.2
+     ]
+    },
+    {
+     "numero": "27nan",
+     "tipo": "Portal",
+     "utm": [
+      434877.7,
+      4470362.6
+     ]
+    },
+    {
+     "numero": "28nan",
+     "tipo": "Portal",
+     "utm": [
+      434906.8,
+      4470509.4
+     ]
+    },
+    {
+     "numero": "29nan",
+     "tipo": "Portal",
+     "utm": [
+      434866.0,
+      4470364.2
+     ]
+    },
+    {
+     "numero": "30nan",
+     "tipo": "Portal",
+     "utm": [
+      434892.1,
+      4470497.0
+     ]
+    },
+    {
+     "numero": "31nan",
+     "tipo": "Portal",
+     "utm": [
+      434852.6,
+      4470366.1
+     ]
+    },
+    {
+     "numero": "33nan",
+     "tipo": "Portal",
+     "utm": [
+      434879.2,
+      4470322.1
+     ]
+    },
+    {
+     "numero": "34nan",
+     "tipo": "Portal",
+     "utm": [
+      434835.9,
+      4470428.9
+     ]
+    },
+    {
+     "numero": "35nan",
+     "tipo": "Portal",
+     "utm": [
+      434859.1,
+      4470333.6
+     ]
+    },
+    {
+     "numero": "36nan",
+     "tipo": "Portal",
+     "utm": [
+      434830.0,
+      4470392.6
+     ]
+    },
+    {
+     "numero": "37nan",
+     "tipo": "Portal",
+     "utm": [
+      434845.2,
+      4470335.6
+     ]
+    },
+    {
+     "numero": "38nan",
+     "tipo": "Portal",
+     "utm": [
+      434815.5,
+      4470373.6
+     ]
+    },
+    {
+     "numero": "39nan",
+     "tipo": "Portal",
+     "utm": [
+      434833.0,
+      4470337.2
+     ]
+    },
+    {
+     "numero": "40nan",
+     "tipo": "Portal",
+     "utm": [
+      434786.8,
+      4470336.0
+     ]
+    },
+    {
+     "numero": "41nan",
+     "tipo": "Portal",
+     "utm": [
+      434834.2,
+      4470302.3
+     ]
+    },
+    {
+     "numero": "42nan",
+     "tipo": "Garaje",
+     "utm": [
+      434688.4,
+      4470207.1
+     ]
+    },
+    {
+     "numero": "43nan",
+     "tipo": "Portal",
+     "utm": [
+      434812.2,
+      4470305.4
+     ]
+    },
+    {
+     "numero": "44nan",
+     "tipo": "Garaje",
+     "utm": [
+      434583.7,
+      4470122.7
+     ]
+    },
+    {
+     "numero": "45B",
+     "tipo": "Jardín/Parque",
+     "utm": [
+      434733.3,
+      4470219.5
+     ]
+    },
+    {
+     "numero": "45nan",
+     "tipo": "Portal",
+     "utm": [
+      434757.0,
+      4470250.5
+     ]
+    },
+    {
+     "numero": "46B",
+     "tipo": "Portal",
+     "utm": [
+      434522.2,
+      4470152.5
+     ]
+    },
+    {
+     "numero": "46nan",
+     "tipo": "Portal",
+     "utm": [
+      434544.5,
+      4470071.2
+     ]
+    },
+    {
+     "numero": "47nan",
+     "tipo": "Portal",
+     "utm": [
+      434711.8,
+      4470191.3
+     ]
+    },
+    {
+     "numero": "48nan",
+     "tipo": "Portal",
+     "utm": [
+      434508.5,
+      4470024.6
+     ]
+    },
+    {
+     "numero": "50nan",
+     "tipo": "Frente Fachada",
+     "utm": [
+      434487.4,
+      4470001.3
+     ]
+    },
+    {
+     "numero": "51nan",
+     "tipo": "Portal",
+     "utm": [
+      434685.6,
+      4470157.1
+     ]
+    },
+    {
+     "numero": "54nan",
+     "tipo": "Parcela",
+     "utm": [
+      434419.5,
+      4469900.3
+     ]
+    },
+    {
+     "numero": "56nan",
+     "tipo": "Frente Fachada",
+     "utm": [
+      434399.9,
+      4469857.8
+     ]
+    },
+    {
+     "numero": "58nan",
+     "tipo": "Portal",
+     "utm": [
+      434358.3,
+      4469763.7
+     ]
+    },
+    {
+     "numero": "60nan",
+     "tipo": "Portal",
+     "utm": [
+      434353.3,
+      4469738.4
+     ]
+    },
+    {
+     "numero": "62nan",
+     "tipo": "Portal",
+     "utm": [
+      434355.9,
+      4469705.0
+     ]
+    },
+    {
+     "numero": "64nan",
+     "tipo": "Portal",
+     "utm": [
+      434339.1,
+      4469708.6
+     ]
+    },
+    {
+     "numero": "66nan",
+     "tipo": "Portal",
+     "utm": [
+      434334.6,
+      4469684.9
+     ]
+    },
+    {
+     "numero": "67nan",
+     "tipo": "Portal",
+     "utm": [
+      434589.9,
+      4470082.5
+     ]
+    },
+    {
+     "numero": "68nan",
+     "tipo": "Portal",
+     "utm": [
+      434351.3,
+      4469681.4
+     ]
+    },
+    {
+     "numero": "69nan",
+     "tipo": "Portal",
+     "utm": [
+      434578.1,
+      4470063.8
+     ]
+    },
+    {
+     "numero": "71nan",
+     "tipo": "Portal",
+     "utm": [
+      434562.1,
+      4470040.8
+     ]
+    },
+    {
+     "numero": "73nan",
+     "tipo": "Portal",
+     "utm": [
+      434547.3,
+      4470024.8
+     ]
+    },
+    {
+     "numero": "75nan",
+     "tipo": "Portal",
+     "utm": [
+      434551.6,
+      4469994.2
+     ]
+    },
+    {
+     "numero": "77nan",
+     "tipo": "Portal",
+     "utm": [
+      434573.4,
+      4469992.7
+     ]
+    },
+    {
+     "numero": "79nan",
+     "tipo": "Portal",
+     "utm": [
+      434589.5,
+      4470013.7
+     ]
+    },
+    {
+     "numero": "81nan",
+     "tipo": "Portal",
+     "utm": [
+      434605.7,
+      4470036.0
+     ]
+    },
+    {
+     "numero": "83nan",
+     "tipo": "Portal",
+     "utm": [
+      434628.7,
+      4470065.2
+     ]
+    },
+    {
+     "numero": "85nan",
+     "tipo": "Portal",
+     "utm": [
+      434645.5,
+      4470039.0
+     ]
+    },
+    {
+     "numero": "87nan",
+     "tipo": "Portal",
+     "utm": [
+      434645.9,
+      4470024.7
+     ]
+    },
+    {
+     "numero": "89B",
+     "tipo": "Portal",
+     "utm": [
+      434611.5,
+      4469994.5
+     ]
+    },
+    {
+     "numero": "89nan",
+     "tipo": "Portal",
+     "utm": [
+      434625.0,
+      4470015.8
+     ]
+    },
+    {
+     "numero": "91nan",
+     "tipo": "Portal",
+     "utm": [
+      434501.0,
+      4469960.0
+     ]
+    },
+    {
+     "numero": "93nan",
+     "tipo": "Portal",
+     "utm": [
+      434469.3,
+      4469907.5
+     ]
+    },
+    {
+     "numero": "95nan",
+     "tipo": "Portal",
+     "utm": [
+      434490.3,
+      4469876.8
+     ]
+    },
+    {
+     "numero": "97nan",
+     "tipo": "Portal",
+     "utm": [
+      434508.6,
+      4469845.2
+     ]
+    },
+    {
+     "numero": "99nan",
+     "tipo": "Portal",
+     "utm": [
+      434456.0,
+      4469864.7
+     ]
+    },
+    {
+     "numero": "103A",
+     "tipo": "Portal",
+     "utm": [
+      434421.9,
+      4469758.9
+     ]
+    },
+    {
+     "numero": "103B",
+     "tipo": "Portal",
+     "utm": [
+      434445.9,
+      4469761.3
+     ]
+    },
+    {
+     "numero": "103C",
+     "tipo": "Portal",
+     "utm": [
+      434436.3,
+      4469745.4
+     ]
+    },
+    {
+     "numero": "103D",
+     "tipo": "Garaje",
+     "utm": [
+      434405.7,
+      4469743.6
+     ]
+    },
+    {
+     "numero": "105nan",
+     "tipo": "Portal",
+     "utm": [
+      434473.0,
+      4469673.2
+     ]
+    },
+    {
+     "numero": "107nan",
+     "tipo": "Portal",
+     "utm": [
+      434476.7,
+      4469690.8
+     ]
+    },
+    {
+     "numero": "109nan",
+     "tipo": "Portal",
+     "utm": [
+      434466.7,
+      4469702.2
+     ]
+    },
+    {
+     "numero": "111nan",
+     "tipo": "Portal",
+     "utm": [
+      434443.8,
+      4469708.2
+     ]
+    },
+    {
+     "numero": "113nan",
+     "tipo": "Portal",
+     "utm": [
+      434422.6,
+      4469708.7
+     ]
+    },
+    {
+     "numero": "115nan",
+     "tipo": "Portal",
+     "utm": [
+      434404.3,
+      4469711.5
+     ]
+    },
+    {
+     "numero": "117nan",
+     "tipo": "Portal",
+     "utm": [
+      434396.7,
+      4469685.2
+     ]
+    },
+    {
+     "numero": "119nan",
+     "tipo": "Parcela",
+     "utm": [
+      434384.7,
+      4469645.7
+     ]
+    }
+   ],
+   "lineas_de_aparcamiento": 51,
+   "notas": [
+    "Fachadas PENDIENTE DE FOTO, portal a portal."
+   ]
+  },
+  {
+   "id": "colegio",
+   "nombre": "Colegio La Salle Institución",
+   "elemento_oficial": [
+    "Edificio  Institución la Salle (1609)"
+   ],
+   "direccion": {
+    "via": "Calle de Blas Cabrera",
+    "numero": 50,
+    "cod_via": 333000,
+    "cp": "28044",
+    "portal_utm": [
+     434311.0,
+     4470049.0
+    ]
+   },
+   "centro_utm": [
+    434229.7,
+    4469992.4,
+    680.66
+   ],
+   "centro_unreal_cm": [
+    -77031,
+    100760,
+    8066
+   ],
+   "caja_utm": [
+    434150,
+    4469869,
+    434326,
+    4470120
+   ],
+   "recinto_m2": 23905,
+   "suelo_min_max": [
+    677.3,
+    681.6
+   ],
+   "celdas": [
+    "O03_S03",
+    "O03_S04",
+    "O04_S03",
+    "O04_S04"
+   ],
+   "edificios": [
+    {
+     "id_3d": "10007544",
+     "tipo": "edificio",
+     "m2": 4767,
+     "altura": 19.0,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "12019988",
+     "tipo": "marquesina",
+     "m2": 453,
+     "altura": 2.8,
+     "dif_2023": -2.5
+    },
+    {
+     "id_3d": "10153372",
+     "tipo": "edificio",
+     "m2": 439,
+     "altura": 4.0,
+     "dif_2023": -3.6
+    },
+    {
+     "id_3d": "11018016",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 417,
+     "altura": 6.1,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10153373",
+     "tipo": "edificio",
+     "m2": 369,
+     "altura": 5.8,
+     "dif_2023": -3.6
+    },
+    {
+     "id_3d": "10007233",
+     "tipo": "edificio",
+     "m2": 358,
+     "altura": 4.2,
+     "dif_2023": -0.8
+    },
+    {
+     "id_3d": "10153374",
+     "tipo": "edificio",
+     "m2": 288,
+     "altura": 4.0,
+     "dif_2023": -3.8
+    },
+    {
+     "id_3d": "10153376",
+     "tipo": "edificio",
+     "m2": 221,
+     "altura": 4.6,
+     "dif_2023": -4.0
+    },
+    {
+     "id_3d": "11018036",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 145,
+     "altura": 4.5,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "10006683",
+     "tipo": "edificio",
+     "m2": 128,
+     "altura": 4.3,
+     "dif_2023": -0.6
+    },
+    {
+     "id_3d": "12019987",
+     "tipo": "marquesina",
+     "m2": 101,
+     "altura": 2.5,
+     "dif_2023": -2.3
+    },
+    {
+     "id_3d": "10007610",
+     "tipo": "edificio",
+     "m2": 96,
+     "altura": 3.3,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10153375",
+     "tipo": "edificio",
+     "m2": 92,
+     "altura": 5.6,
+     "dif_2023": -5.7
+    },
+    {
+     "id_3d": "11018040",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 43,
+     "altura": 5.5,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "12019996",
+     "tipo": "marquesina",
+     "m2": 38,
+     "altura": 3.0,
+     "dif_2023": 6.7
+    },
+    {
+     "id_3d": "12007160",
+     "tipo": "marquesina",
+     "m2": 30,
+     "altura": 2.6,
+     "dif_2023": 0.4
+    },
+    {
+     "id_3d": "12019986",
+     "tipo": "marquesina",
+     "m2": 22,
+     "altura": 2.8,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "11054166",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 17,
+     "altura": 2.3,
+     "dif_2023": -3.1
+    },
+    {
+     "id_3d": "10007334",
+     "tipo": "edificio",
+     "m2": 16,
+     "altura": 3.5,
+     "dif_2023": -0.0
+    },
+    {
+     "id_3d": "11018043",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 10,
+     "altura": 3.7,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "11018577",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 9,
+     "altura": 2.4,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "11018039",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 5,
+     "altura": 2.8,
+     "dif_2023": 1.3
+    },
+    {
+     "id_3d": "11018026",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 2,
+     "altura": 2.5,
+     "dif_2023": 0.8
+    },
+    {
+     "id_3d": "18000429",
+     "tipo": "lucernario",
+     "m2": 2,
+     "altura": 3.7,
+     "dif_2023": -3.8
+    },
+    {
+     "id_3d": "18000428",
+     "tipo": "lucernario",
+     "m2": 1,
+     "altura": 3.6,
+     "dif_2023": -3.8
+    },
+    {
+     "id_3d": "18000430",
+     "tipo": "lucernario",
+     "m2": 1,
+     "altura": 3.6,
+     "dif_2023": -3.8
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 0,
+    "farolas": 0,
+    "bancos": 0,
+    "papeleras": 1,
+    "contenedores": 0,
+    "semaforos": 0,
+    "plazas_pmr": 0,
+    "areas_infantiles": 0,
+    "laminas_de_agua": 0
+   },
+   "laminas_de_agua_m2": 0,
+   "sendas_m": 0,
+   "bordillos_m": 622,
+   "zona_ajardinada_m2": 1368,
+   "notas": [
+    "Dirección vigente: calle de Blas Cabrera, 50. General Romero Basart es el nombre anterior de la misma calle, con el mismo código de vial (333000): acuerdo del Pleno del 21/12/2017, BOCM núm. 308 del 28/12/2017, pág. 958.",
+    "El directorio municipal de centros educativos sigue publicando el nombre antiguo.",
+    "En el juego, nombre y escudo ficticios; zona sin violencia, sin menores y fuera del horario lectivo.",
+    "El interior será una interpretación, no un plano real."
+   ]
+  },
+  {
+   "id": "parque_aluche",
+   "nombre": "Parque Aluche",
+   "elemento_oficial": [
+    "Parque de Aluche (900191)"
+   ],
+   "direccion": {
+    "via": "Calle de Tembleque",
+    "numero": 45,
+    "cod_via": 738500,
+    "cp": "28024",
+    "portal_utm": [
+     435562.9,
+     4471802.1
+    ]
+   },
+   "centro_utm": [
+    435565.3,
+    4471540.4,
+    653.06
+   ],
+   "centro_unreal_cm": [
+    56532,
+    -54039,
+    5306
+   ],
+   "caja_utm": [
+    435390,
+    4470946,
+    435740,
+    4472156
+   ],
+   "recinto_m2": 140923,
+   "suelo_min_max": [
+    639.2,
+    661.0
+   ],
+   "celdas": [
+    "E01_N01",
+    "E01_N02",
+    "E01_N03",
+    "E01_S00",
+    "E02_N01",
+    "E02_N02",
+    "E02_N03",
+    "E02_N04",
+    "E02_N05",
+    "E02_S00"
+   ],
+   "edificios": [
+    {
+     "id_3d": "12006761",
+     "tipo": "marquesina",
+     "m2": 602,
+     "altura": 13.9,
+     "dif_2023": -1.5
+    },
+    {
+     "id_3d": "10019350",
+     "tipo": "edificio",
+     "m2": 241,
+     "altura": 6.6,
+     "dif_2023": -0.5
+    },
+    {
+     "id_3d": "10013887",
+     "tipo": "edificio",
+     "m2": 124,
+     "altura": 3.4,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "12015469",
+     "tipo": "marquesina",
+     "m2": 124,
+     "altura": 4.2,
+     "dif_2023": -3.6
+    },
+    {
+     "id_3d": "10015916",
+     "tipo": "edificio",
+     "m2": 90,
+     "altura": 4.8,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "10015246",
+     "tipo": "edificio",
+     "m2": 85,
+     "altura": 6.1,
+     "dif_2023": 0.0
+    },
+    {
+     "id_3d": "10015126",
+     "tipo": "edificio",
+     "m2": 34,
+     "altura": 4.2,
+     "dif_2023": -0.2
+    },
+    {
+     "id_3d": "10022060",
+     "tipo": "edificio",
+     "m2": 32,
+     "altura": 4.2,
+     "dif_2023": -0.1
+    },
+    {
+     "id_3d": "10013881",
+     "tipo": "edificio",
+     "m2": 7,
+     "altura": 4.1,
+     "dif_2023": -0.6
+    },
+    {
+     "id_3d": "14000134",
+     "tipo": "construccion_permanente_via",
+     "m2": 6,
+     "altura": 2.9,
+     "dif_2023": -0.3
+    },
+    {
+     "id_3d": "11017329",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 6,
+     "altura": 3.0,
+     "dif_2023": -0.6
+    },
+    {
+     "id_3d": "11016220",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 4,
+     "altura": 5.8,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "11017319",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 4,
+     "altura": 3.2,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "11016214",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 3,
+     "altura": 5.8,
+     "dif_2023": -0.4
+    },
+    {
+     "id_3d": "11016221",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 3,
+     "altura": 6.0,
+     "dif_2023": -0.8
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 1196,
+    "farolas": 193,
+    "bancos": 327,
+    "papeleras": 142,
+    "contenedores": 0,
+    "semaforos": 6,
+    "plazas_pmr": 0,
+    "areas_infantiles": 8,
+    "laminas_de_agua": 4
+   },
+   "laminas_de_agua_m2": 6092,
+   "sendas_m": 34,
+   "bordillos_m": 11279,
+   "zona_ajardinada_m2": 43446,
+   "notas": []
+  },
+  {
+   "id": "parque_las_cruces",
+   "nombre": "Parque de las Cruces",
+   "elemento_oficial": [
+    "Parque de las Cruces (1219)"
+   ],
+   "direccion": {
+    "via": "Avenida de los Poblados",
+    "numero": 74,
+    "cod_via": 600400,
+    "cp": "28044",
+    "portal_utm": [
+     435855.2,
+     4469959.9
+    ]
+   },
+   "centro_utm": [
+    435560.2,
+    4469838.9,
+    666.32
+   ],
+   "centro_unreal_cm": [
+    56019,
+    116109,
+    6632
+   ],
+   "caja_utm": [
+    435133,
+    4469382,
+    436046,
+    4470214
+   ],
+   "recinto_m2": 361154,
+   "suelo_min_max": [
+    659.9,
+    673.3
+   ],
+   "celdas": [
+    "E00_S03",
+    "E00_S04",
+    "E01_S03",
+    "E01_S04",
+    "E01_S05",
+    "E01_S06",
+    "E02_S03",
+    "E02_S04",
+    "E02_S05",
+    "E03_S03",
+    "E03_S04",
+    "E03_S05",
+    "E04_S04"
+   ],
+   "edificios": [
+    {
+     "id_3d": "16000355",
+     "tipo": "gradas",
+     "m2": 819,
+     "altura": 3.3,
+     "dif_2023": -1.1
+    },
+    {
+     "id_3d": "16000341",
+     "tipo": "gradas",
+     "m2": 427,
+     "altura": 0.7,
+     "dif_2023": 1.1
+    },
+    {
+     "id_3d": "15000214",
+     "tipo": "quiosco_obra",
+     "m2": 210,
+     "altura": 6.4,
+     "dif_2023": 0.4
+    },
+    {
+     "id_3d": "10006310",
+     "tipo": "edificio",
+     "m2": 174,
+     "altura": 4.6,
+     "dif_2023": 0.6
+    },
+    {
+     "id_3d": "10006737",
+     "tipo": "edificio",
+     "m2": 151,
+     "altura": 3.3,
+     "dif_2023": 1.1
+    },
+    {
+     "id_3d": "10006245",
+     "tipo": "edificio",
+     "m2": 142,
+     "altura": 5.8,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "12002025",
+     "tipo": "marquesina",
+     "m2": 93,
+     "altura": 3.2,
+     "dif_2023": 0.1
+    },
+    {
+     "id_3d": "12002280",
+     "tipo": "marquesina",
+     "m2": 66,
+     "altura": 4.8,
+     "dif_2023": -1.2
+    },
+    {
+     "id_3d": "12002013",
+     "tipo": "marquesina",
+     "m2": 36,
+     "altura": 2.7,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "15000212",
+     "tipo": "quiosco_obra",
+     "m2": 26,
+     "altura": 2.1,
+     "dif_2023": 0.4
+    },
+    {
+     "id_3d": "11005415",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 25,
+     "altura": 1.0,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "11005413",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 17,
+     "altura": 3.4,
+     "dif_2023": 0.3
+    },
+    {
+     "id_3d": "12002026",
+     "tipo": "marquesina",
+     "m2": 13,
+     "altura": 2.0,
+     "dif_2023": -1.2
+    },
+    {
+     "id_3d": "12002027",
+     "tipo": "marquesina",
+     "m2": 9,
+     "altura": 1.6,
+     "dif_2023": -1.4
+    },
+    {
+     "id_3d": "11005414",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 9,
+     "altura": 2.2,
+     "dif_2023": 1.5
+    },
+    {
+     "id_3d": "12002024",
+     "tipo": "marquesina",
+     "m2": 8,
+     "altura": 2.1,
+     "dif_2023": 0.2
+    },
+    {
+     "id_3d": "10007112",
+     "tipo": "edificio",
+     "m2": 7,
+     "altura": 4.3,
+     "dif_2023": -0.5
+    },
+    {
+     "id_3d": "11005990",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 5,
+     "altura": 1.8,
+     "dif_2023": 0.2
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 2182,
+    "farolas": 338,
+    "bancos": 412,
+    "papeleras": 215,
+    "contenedores": 0,
+    "semaforos": 4,
+    "plazas_pmr": 0,
+    "areas_infantiles": 9,
+    "laminas_de_agua": 7
+   },
+   "laminas_de_agua_m2": 8612,
+   "sendas_m": 8442,
+   "bordillos_m": 22870,
+   "zona_ajardinada_m2": 225969,
+   "notas": []
+  },
+  {
+   "id": "a5",
+   "nombre": "Entorno de la A-5",
+   "elemento_oficial": [
+    "Paseo de Extremadura (285200)",
+    "Autovía A-5 (31001340)"
+   ],
+   "direccion": null,
+   "centro_utm": [
+    434784.4,
+    4472014.5,
+    666.92
+   ],
+   "centro_unreal_cm": [
+    -21563,
+    -101447,
+    6692
+   ],
+   "caja_utm": [
+    432908,
+    4470191,
+    435767,
+    4472793
+   ],
+   "recinto_m2": 148279,
+   "suelo_min_max": [
+    643.9,
+    693.0
+   ],
+   "celdas": [
+    "E00_N05",
+    "E00_N06",
+    "E01_N06",
+    "E01_N07",
+    "E02_N07",
+    "E02_N08",
+    "O01_N04",
+    "O01_N05",
+    "O01_N06",
+    "O02_N03",
+    "O02_N04",
+    "O03_N02",
+    "O03_N03",
+    "O04_N01",
+    "O04_N02",
+    "O05_N01",
+    "O05_S00",
+    "O06_N01",
+    "O06_S00",
+    "O06_S01",
+    "O07_S00",
+    "O07_S01",
+    "O07_S02",
+    "O08_S01",
+    "O08_S02",
+    "O08_S03",
+    "O09_S02",
+    "O09_S03"
+   ],
+   "edificios": [
+    {
+     "id_3d": "12006974",
+     "tipo": "marquesina",
+     "m2": 45,
+     "altura": 3.0,
+     "dif_2023": 0.5
+    },
+    {
+     "id_3d": "11018245",
+     "tipo": "porche_caseta_cobertizo",
+     "m2": 3,
+     "altura": 3.5,
+     "dif_2023": 5.3
+    }
+   ],
+   "dentro_hay": {
+    "arbolado": 21,
+    "farolas": 369,
+    "bancos": 1,
+    "papeleras": 15,
+    "contenedores": 6,
+    "semaforos": 27,
+    "plazas_pmr": 0,
+    "areas_infantiles": 0,
+    "laminas_de_agua": 0
+   },
+   "laminas_de_agua_m2": 0,
+   "sendas_m": 131,
+   "bordillos_m": 1668,
+   "zona_ajardinada_m2": 2314,
+   "eje_m": 9489,
+   "portales": 82,
+   "lineas_de_aparcamiento": 4,
+   "notas": [
+    "En el callejero oficial casi todo el tramo es «Paseo de Extremadura»; solo 255 m llevan el nombre «Autovía A-5».",
+    "Alturas y fotos aéreas son de 2023, anteriores a las obras del soterramiento."
+   ]
+  }
+ ]
+}

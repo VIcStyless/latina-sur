@@ -1,0 +1,37 @@
+Centro comercial La Boveda: plaza, soportal, calle cubierta, galeria de dos plantas y tiendas.
+0.3 hora 12.5
+1 camara 11200 15400 6920 0 0 75
+8 foto fachada
+0 camara 11336 14678 6920 -22.0 7.2 78
+3 foto boveda_fuera
+0 camara 9724 14835 6900 -30.5 2.1 78
+3 foto soportal
+0 camara 14272 13446 6900 -15.1 4.0 82
+3 foto calle
+0 camara 16515 13137 6860 -129.7 -4.9 78
+3 foto tiendas
+0 camara 19367 12381 6840 -25.8 4.1 86
+3 foto galeria
+0 camara 21483 11175 7270 151.9 -8.4 86
+3 foto galeria_arriba
+0 camara no
+0.2 va 12959 13764 6736 -14.4 -4
+2.5 foto entrando hud
+0 hasta 13976 13502 6735 9
+0 hasta 14288 13711 6735 9
+0 hasta 16515 13137 6700 18
+0.6 foto a_pie_calle hud
+0 hasta 18985 12500 6634 20
+0 hasta 19057 12179 6634 9
+0 hasta 19396 12092 6634 9
+0.6 foto a_pie_puerta hud
+0 hasta 19701 12274 6634 9
+0 hasta 20718 12012 6634 12
+0.6 foto a_pie_galeria hud
+0 hasta 20800 11730 6634 9
+0 hasta 21700 11498 7089 14
+0 hasta 21823 11975 7089 10
+0 hasta 20632 12282 7089 12
+0.6 foto a_pie_pasarela hud
+1 mide centro 5
+5.5 apunta

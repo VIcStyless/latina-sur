@@ -1,0 +1,43 @@
+La version empaquetada: portada, creditos, calle, mercado, armas, metro, coche, moto, avioneta, paracaidas, policia y noche. Lo que falte en el paquete se nota en las fotos.
+1 pantalla inicio
+4 foto portada hud
+0.2 pantalla creditos
+1 foto creditos hud
+0.2 pantalla inicio
+0.4 elige 1
+4 foto nueva hud
+0.2 hora 12.5 0
+0.3 va -9900 55300 6750 -54 -4
+9 foto finat hud
+0.3 lleva mercado
+6 foto mercado hud
+0.2 lleva taller
+0.2 arma 2 30
+0.2 apuntando 1
+3 foto arma hud
+0.1 apuntando 0
+0.1 arma 0
+0.2 lleva metro_aluche
+0.3 tren 1 0
+6 foto metro hud
+0.3 lleva plaza_coche
+2 coche berlina 14575 18675 6664 0 carril
+0.5 ruta intercambiador 1200
+6 foto coche hud
+0.2 usa 1
+0.4 moto 14575 18675 6664 0 carril
+4 foto moto hud
+0.2 usa 1
+0.5 avion 0 -78000 131000 14000 -34 5600
+0.1 vuela 1 -34 0
+5 foto avion hud
+0.2 usa
+2.4 foto paracaidas hud
+0.3 lleva plaza
+0.3 avisa 2
+9 foto policia hud
+0.2 avisa 0
+0.3 hora 22 0
+0.3 lleva intercambiador
+8 foto noche hud
+1 cuenta

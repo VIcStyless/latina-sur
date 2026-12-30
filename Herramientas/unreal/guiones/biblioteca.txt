@@ -1,0 +1,24 @@
+Biblioteca Antonio Mingote: fachada, entrar andando, bajar los escalones y subir a la tarima.
+1 camara -31900 88900 7560 -53.6 7.0 78
+7 foto fachada
+0 camara no
+0.2 va -30608 87652 7395 -106.3 -4
+2.5 foto puerta hud
+0 hasta -30763 87124 7395 10
+0 hasta -30819 86932 7395 8
+0 hasta -30847 86836 7395 8
+0 hasta -30506 86738 7395 10
+0.5 foto recien_entrado hud
+0 hasta -29907 86149 7317 14
+0.5 foto abajo hud
+0 hasta -29995 85731 7317 10
+0 hasta -29803 85542 7395 10
+0.5 foto tarima hud
+0 camara -30577 86808 7560 -44.5 -4.4 88
+3 foto sala
+0 camara -29421 85503 7570 131.2 -4.6 84
+2.5 foto vuelta
+0 camara -30527 85917 7560 -75.0 -8.6 84
+2.5 foto mesas
+1 mide biblioteca 6
+7 apunta

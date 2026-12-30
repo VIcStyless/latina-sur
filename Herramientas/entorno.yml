@@ -1,0 +1,32 @@
+# Entorno del pipeline de mapa de Latina Sur.
+# Crear:      conda env create -f Herramientas/entorno.yml
+# Actualizar: conda env update -n latinasur -f Herramientas/entorno.yml --prune
+name: latinasur
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - gdal
+  - libgdal-arrow-parquet
+  - pdal
+  - python-pdal
+  - numpy
+  - scipy
+  - scikit-image
+  - pandas
+  - geopandas
+  - pyogrio
+  - rasterio
+  - shapely
+  - pyproj
+  - laspy
+  - lazrs-python
+  - trimesh
+  - mapbox_earcut
+  - pillow
+  - matplotlib
+  - requests
+  - pyyaml
+  - openpyxl
+  - pytest

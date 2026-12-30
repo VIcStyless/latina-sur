@@ -1,0 +1,155 @@
+# Todo lo que se descarga para el mapa. Lo lee descarga.py; las licencias estan comentadas en FUENTES.md.
+#
+#   url       direccion directa. {servpub} es el servidor abierto del Ayuntamiento y {hoja}, la cuadricula de 1 km.
+#   ckan      conjunto de datos.madrid.es; la direccion del recurso cambia con cada edicion y se consulta al bajarlo.
+#   destino   ruta dentro de Datos/brutos.
+
+licencias:
+  madrid:
+    nombre: CC BY 4.0
+    atribucion: "Origen de los datos: Ayuntamiento de Madrid"
+  catastro:
+    nombre: "Licencia de la Direccion General del Catastro v1.0 (2016): no se redistribuyen los originales"
+    atribucion: "Informacion de origen: Direccion General del Catastro"
+  osm:
+    nombre: ODbL 1.0
+    atribucion: "(c) Colaboradores de OpenStreetMap"
+  ign:
+    nombre: CC BY 4.0
+    atribucion: "PNOA cedido por (c) Instituto Geografico Nacional de Espana (scne.es)"
+  makehuman:
+    nombre: CC0 1.0
+    atribucion: "MakeHuman Community (sin obligacion de citar)"
+  polyhaven:
+    nombre: CC0 1.0
+    atribucion: "Poly Haven (sin obligacion de citar)"
+
+servpub: https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/
+barrios3d: https://servpub.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/BARRIOS/MULTIPATCH_ACTUALIZADO/
+
+# Hojas de 1 km que tocan el ambito (barrios + 300 m, y las pistas de Cuatro Vientos). El nombre es la esquina noroeste en kilometros:
+# 435-4471 cubre E 435000-436000 y N 4470000-4471000. pruebas/test_mapa.py comprueba que no sobra ni falta ninguna.
+hojas: [432-4470, 432-4471, 433-4470, 433-4471, 433-4472, 434-4470, 434-4471, 434-4472, 434-4473, 435-4470, 435-4471,
+        435-4472, 435-4473, 435-4474, 436-4470, 436-4471, 436-4472, 436-4473, 437-4471, 437-4472, 437-4473]
+
+fuentes:
+  # --- Limites ---------------------------------------------------------------------------------------------
+  - {id: barrios, licencia: madrid, url: "{servpub}LIMITES_ADMINISTRATIVOS/Barrios/Barrios.zip", destino: ayuntamiento/limites/Barrios.zip}
+  - {id: termino, licencia: madrid, url: "{servpub}LIMITES_ADMINISTRATIVOS/Termino_Municipal/Termino_municipal.zip", destino: ayuntamiento/limites/Termino_municipal.zip}
+
+  # --- Edificios en 3D y alturas ---------------------------------------------------------------------------
+  # Por barrios y no por distritos: al fichero del distrito le faltan 989 edificios de Aluche y Las Aguilas.
+  # Casa de Campo no esta por barrios; en el margen solo tiene 2 edificios y salen del distrito 09.
+  - {id: 3d-aluche, licencia: madrid, url: "{barrios3d}104_Aluche.ZIP", destino: ayuntamiento/edificios_3d/104_Aluche.zip}
+  - {id: 3d-aguilas, licencia: madrid, url: "{barrios3d}107_%C3%81guilas.ZIP", destino: ayuntamiento/edificios_3d/107_Aguilas.zip}
+  - {id: 3d-carmenes, licencia: madrid, url: "{barrios3d}101_Los%20C%C3%A1rmenes.ZIP", destino: ayuntamiento/edificios_3d/101_Los_Carmenes.zip}
+  - {id: 3d-lucero, licencia: madrid, url: "{barrios3d}103_Lucero.ZIP", destino: ayuntamiento/edificios_3d/103_Lucero.zip}
+  - {id: 3d-campamento, licencia: madrid, url: "{barrios3d}105_Campamento.ZIP", destino: ayuntamiento/edificios_3d/105_Campamento.zip}
+  - {id: 3d-cuatro-vientos, licencia: madrid, url: "{barrios3d}106_Cuatro_Vientos.ZIP", destino: ayuntamiento/edificios_3d/106_Cuatro_Vientos.zip}
+  - {id: 3d-san-isidro, licencia: madrid, url: "{barrios3d}113_San_Isidro.ZIP", destino: ayuntamiento/edificios_3d/113_San_Isidro.zip}
+  - {id: 3d-vista-alegre, licencia: madrid, url: "{barrios3d}114_Vista_Alegre.ZIP", destino: ayuntamiento/edificios_3d/114_Vista_Alegre.zip}
+  - {id: 3d-buenavista, licencia: madrid, url: "{barrios3d}116_Buenavista.ZIP", destino: ayuntamiento/edificios_3d/116_Buenavista.zip}
+  - {id: 3d-moncloa, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/3D_EDIFICACIONES_CONSTRUCCIONES/DISTRITOS/MULTIPATCH_ACTUALIZADO/09.Moncloa%20-%20Aravaca_3D.ZIP", destino: ayuntamiento/edificios_3d/09_Moncloa_distrito.zip}
+  - {id: alturas, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/ALTURAS_EDIFICIOS/ALTURAS_EDIFICIOS.ZIP", destino: ayuntamiento/edificios_3d/ALTURAS_EDIFICIOS.ZIP}
+
+  # --- Cartografia 1:1000 en 3D ----------------------------------------------------------------------------
+  - {id: carto-10, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_3D_DISTRITOS/10.Latina.ZIP", destino: ayuntamiento/cartografia/10.Latina.ZIP}
+  - {id: carto-11, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_3D_DISTRITOS/11.Carabanchel.ZIP", destino: ayuntamiento/cartografia/11.Carabanchel.ZIP}
+  - {id: carto-09, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_3D_DISTRITOS/09.Moncloa%20-%20Aravaca.ZIP", destino: ayuntamiento/cartografia/09.Moncloa.ZIP}
+  - {id: tuneles, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_TEMAS/T18_TUNELES.zip", destino: ayuntamiento/cartografia/T18_TUNELES.zip}
+  - {id: carto-500, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/CM1000_SHAPE_TEMAS/CARTOGRAFIA_PRECISION.zip", destino: ayuntamiento/cartografia/CARTOGRAFIA_PRECISION_500.zip}
+
+  # --- Terreno y superficies -------------------------------------------------------------------------------
+  # El MDT de 2023 es la base: el 93 % de los puntos acotados de la cartografia queda a menos de 25 cm, frente al 56 % del
+  # actualizado en 2026, que ademas tiene escalones entre hojas. El actualizado queda solo de contraste.
+  - {id: mdt-2023, licencia: madrid, por_hoja: true, url: "{servpub}ELEVACIONES/2023/MDT/COG/{hoja}.zip", destino: "ayuntamiento/mdt2023/{hoja}.zip"}
+  - {id: mdt, licencia: madrid, por_hoja: true, url: "{servpub}ELEVACIONES/ACTUALIZADO/MDT/COG/{hoja}.zip", destino: "ayuntamiento/mdt/{hoja}.zip"}
+  - {id: mdt-tin, licencia: madrid, por_hoja: true, url: "{servpub}ELEVACIONES/ACTUALIZADO/MDT/TIN/FLATGEOBUF/{hoja}.fgb", destino: "ayuntamiento/mdt_tin/{hoja}.fgb"}
+  - {id: mdt-ruptura, licencia: madrid, url: "{servpub}ELEVACIONES/ACTUALIZADO/LINEAS_RUPTURA/LINEAS_RUPTURA.zip", destino: ayuntamiento/mdt_tin/LINEAS_RUPTURA.zip}
+  - {id: mds, licencia: madrid, por_hoja: true, url: "{servpub}ELEVACIONES/2023/MDS/COG/{hoja}.zip", destino: "ayuntamiento/mds2023/{hoja}.zip"}
+
+  # --- Callejero oficial -----------------------------------------------------------------------------------
+  - {id: direcciones, licencia: madrid, ckan: 213605-0-callejero-oficial-madrid, recurso: 213605-4-callejero-oficial-madrid-csv, destino: ayuntamiento/callejero/direcciones_vigentes.csv}
+  - {id: viales, licencia: madrid, ckan: 213605-0-callejero-oficial-madrid, recurso: 213605-6-callejero-oficial-madrid-csv, destino: ayuntamiento/callejero/viales_vigentes.csv}
+  - {id: viales-barrios, licencia: madrid, ckan: 213605-0-callejero-oficial-madrid, recurso: 213605-3-callejero-oficial-madrid-csv, destino: ayuntamiento/callejero/viales_por_barrio.csv}
+  - {id: ejes, licencia: madrid, url: "{servpub}CALLEJERO/ROTULACION/ROTULACION_SHP.zip", destino: ayuntamiento/callejero/rotulacion.zip}
+  - {id: viales-recintos, licencia: madrid, url: "{servpub}CALLEJERO/VIALES/VIALES_SHP.zip", destino: ayuntamiento/callejero/viales.zip}
+  - {id: subviales, licencia: madrid, url: "{servpub}CALLEJERO/SUBVIALES/SUBVIALES_SHP.zip", destino: ayuntamiento/callejero/subviales.zip}
+  - {id: manzanas, licencia: madrid, url: "{servpub}CARTOGRAFIA/CARTOGRAFIA_ACTUALIZADA/MANZANERO/MANZANERO.zip", destino: ayuntamiento/callejero/manzanas.zip}
+  - {id: carriles, licencia: madrid, url: "{servpub}MOVILIDAD/CARRILES/numero_carriles_calle.zip", destino: ayuntamiento/trafico/numero_carriles.zip}
+  - {id: callejero-doc, licencia: madrid, ckan: 213605-0-callejero-oficial-madrid, recurso: 213605-5-callejero-oficial-madrid, destino: ayuntamiento/callejero/descripcion.pdf}
+
+  # --- Vegetacion, trafico y mobiliario urbano ---------------------------------------------------------------
+  - {id: arbolado, licencia: madrid, ckan: 300761-0-arbolado-especies, recurso: 300761-7-arbolado-especies, destino: ayuntamiento/arbolado/arbolado.zip}
+  - {id: arbolado-doc, licencia: madrid, ckan: 300761-0-arbolado-especies, recurso: 300761-5-arbolado-especies, destino: ayuntamiento/arbolado/estructura.pdf}
+  - {id: zonas-verdes, licencia: madrid, ckan: 300153-0-zonas-verdes-inventario, recurso: 300153-18-zonas-verdes-inventario, destino: ayuntamiento/arbolado/zonas_verdes.csv}
+  - {id: semaforos, licencia: madrid, ckan: 207240-0-trafico-cabezas-semaforos, recurso: 207240-0-trafico-cabezas-semaforos-csv, destino: ayuntamiento/trafico/semaforos.csv}
+  - {id: cruces, licencia: madrid, ckan: 300275-0-cruces-semaforizados, recurso: 300275-0-cruces-semaforizados-csv, destino: ayuntamiento/trafico/cruces_semaforizados.csv}
+  - {id: bici, licencia: madrid, url: "{servpub}OBRAS/BICI/Infraestructura_Ciclista.zip", destino: ayuntamiento/trafico/infraestructura_ciclista.zip}
+  - {id: plazas-pmr, licencia: madrid, ckan: 208083-0-estacionamiento-pmr, recurso: 208083-1-estacionamiento-pmr-csv, destino: ayuntamiento/trafico/aparcamiento_movilidad_reducida.csv}
+  - {id: farolas, licencia: madrid, ckan: 300573-0-unidades-luminosas-farolas, recurso: 300573-0-unidades-luminosas-farolas-csv, destino: ayuntamiento/mobiliario/farolas.csv}
+  - {id: bancos, licencia: madrid, ckan: 300095-0-mobiliario-bancos, recurso: 300095-0-mobiliario-bancos, destino: ayuntamiento/mobiliario/bancos.csv}
+  - {id: papeleras, licencia: madrid, ckan: 300096-0-mobiliario-papeleras, recurso: 300096-24-mobiliario-papeleras, destino: ayuntamiento/mobiliario/papeleras.csv}
+  - {id: mesas, licencia: madrid, ckan: 300217-0-mobiliario-mesas, recurso: 300217-17-mobiliario-mesas, destino: ayuntamiento/mobiliario/mesas.csv}
+  - {id: fuentes-beber, licencia: madrid, ckan: 300051-0-fuentes, recurso: 300051-26-fuentes, destino: ayuntamiento/mobiliario/fuentes_beber.csv}
+  - {id: juegos-infantiles, licencia: madrid, ckan: 300131-0-mobiliario-juegos-infantiles, recurso: 300131-0-mobiliario-juegos-infantiles, destino: ayuntamiento/mobiliario/juegos_infantiles.csv}
+  - {id: juegos-deporte, licencia: madrid, ckan: 300396-0-mobiliario-urbano-deportivos, recurso: 300396-1-mobiliario-urbano-deportivos, destino: ayuntamiento/mobiliario/juegos_deporte.csv}
+  - {id: juegos-mayores, licencia: madrid, ckan: 300395-0-mobiliario-urbano-mayores, recurso: 300395-1-mobiliario-urbano-mayores, destino: ayuntamiento/mobiliario/juegos_mayores.csv}
+  - {id: areas-infantiles, licencia: madrid, ckan: 200652-0-areas-infantiles, recurso: 200652-0-areas-infantiles, destino: ayuntamiento/mobiliario/areas_infantiles.csv}
+  - {id: mupis, licencia: madrid, ckan: 300391-0-mupi-columnas-informa, recurso: 300391-0-mupi-columnas-informa-csv, destino: ayuntamiento/mobiliario/mupis_columnas.csv}
+  - {id: mupis-pilas, licencia: madrid, ckan: 300384-0-mupi-pilas, recurso: 300384-0-mupi-pilas-csv, destino: ayuntamiento/mobiliario/mupis_pilas.csv}
+  - {id: contenedores, licencia: madrid, ckan: 300276-0-contenedor-papel-carton-todos, recurso: 300276-0-contenedor-papel-carton-todos-csv, destino: ayuntamiento/mobiliario/contenedores.csv}
+  - {id: contenedores-ropa, licencia: madrid, ckan: 204410-0-contenedores-ropa, recurso: 204410-0-contenedores-ropa-csv, destino: ayuntamiento/mobiliario/contenedores_ropa.csv}
+  - {id: aseos, licencia: madrid, ckan: 300103-0-aseos-publicos-operativos, recurso: 300103-3-aseos-publicos-operativos-csv, destino: ayuntamiento/mobiliario/aseos.csv}
+  - {id: fuentes-ornamentales, licencia: madrid, ckan: 300159-0-inventario-hidraulicas, recurso: 300159-11-inventario-hidraulicas-xlsx, destino: ayuntamiento/mobiliario/fuentes_ornamentales.xlsx}
+
+  # --- Equipamientos, para situar los hitos ------------------------------------------------------------------
+  - {id: mercados, licencia: madrid, ckan: 200967-0-mercados, recurso: 200967-4-mercados-csv, destino: ayuntamiento/equipamientos/mercados.csv}
+  - {id: centros-educativos, licencia: madrid, ckan: 300614-0-centros-educativos, recurso: 300614-1-centros-educativos-csv, destino: ayuntamiento/equipamientos/centros_educativos.csv}
+  - {id: parques, licencia: madrid, ckan: 200761-0-parques-jardines, recurso: 200761-0-parques-jardines-csv, destino: ayuntamiento/equipamientos/parques.csv}
+  - {id: monumentos, licencia: madrid, ckan: 300356-0-monumentos-ciudad-madrid, recurso: 300356-5-monumentos-ciudad-madrid-csv, destino: ayuntamiento/equipamientos/monumentos.csv}
+
+  # --- Otros organismos --------------------------------------------------------------------------------------
+  - {id: catastro, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28900-MADRID/A.ES.SDGC.BU.28900.zip", destino: catastro/A.ES.SDGC.BU.28900.zip}
+  # Los municipios que se ven al fondo: solo para horizonte.py
+  - {id: catastro-28007, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28007-ALCORCON/A.ES.SDGC.BU.28007.zip", destino: catastro/A.ES.SDGC.BU.28007.zip}
+  - {id: catastro-28022, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28022-BOADILLA%20DEL%20MONTE/A.ES.SDGC.BU.28022.zip", destino: catastro/A.ES.SDGC.BU.28022.zip}
+  - {id: catastro-28065, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28065-GETAFE/A.ES.SDGC.BU.28065.zip", destino: catastro/A.ES.SDGC.BU.28065.zip}
+  - {id: catastro-28074, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28074-LEGANES/A.ES.SDGC.BU.28074.zip", destino: catastro/A.ES.SDGC.BU.28074.zip}
+  - {id: catastro-28092, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28092-MOSTOLES/A.ES.SDGC.BU.28092.zip", destino: catastro/A.ES.SDGC.BU.28092.zip}
+  - {id: catastro-28115, licencia: catastro, url: "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28115-POZUELO%20DE%20ALARCON/A.ES.SDGC.BU.28115.zip", destino: catastro/A.ES.SDGC.BU.28115.zip}
+  - {id: osm, licencia: osm, url: "https://download.geofabrik.de/europe/spain/madrid-latest.osm.pbf", destino: osm/madrid-latest.osm.pbf}
+
+  # --- Cuerpos, ropa y pelo de los vecinos (los usa Herramientas/blender/personas.py) ----------------------------
+  - {id: mh-makehuman-system-assets, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip", destino: makehuman/makehuman_system_assets_cc0.zip}
+  - {id: mh-hair01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/hair01/hair01_cc0.zip", destino: makehuman/hair01_cc0.zip}
+  - {id: mh-shirts01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/shirts01/shirts01_cc0.zip", destino: makehuman/shirts01_cc0.zip}
+  - {id: mh-pants01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/pants01/pants01_cc0.zip", destino: makehuman/pants01_cc0.zip}
+  - {id: mh-shoes01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/shoes01/shoes01_cc0.zip", destino: makehuman/shoes01_cc0.zip}
+  - {id: mh-skirts01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/skirts01/skirts01_cc0.zip", destino: makehuman/skirts01_cc0.zip}
+  - {id: mh-dress01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/dress01/dress01_cc0.zip", destino: makehuman/dress01_cc0.zip}
+  - {id: mh-glasses01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/glasses01/glasses01_cc0.zip", destino: makehuman/glasses01_cc0.zip}
+  - {id: mh-hats01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/hats01/hats01_cc0.zip", destino: makehuman/hats01_cc0.zip}
+  - {id: mh-bodyparts05, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/bodyparts05/bodyparts05_cc0.zip", destino: makehuman/bodyparts05_cc0.zip}
+  - {id: mh-skins01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/skins01/skins01_cc0.zip", destino: makehuman/skins01_cc0.zip}
+  - {id: mh-skins02, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/skins02/skins02_cc0.zip", destino: makehuman/skins02_cc0.zip}
+  - {id: mh-suits01, licencia: makehuman, url: "https://files.makehumancommunity.org/asset_packs/suits01/suits01_cc0.zip", destino: makehuman/suits01_cc0.zip}
+
+# Ortofotos: se piden por WMS, solo el ambito, a 25 cm. Las baja ortofoto.py.
+# Fotos de superficies que se repiten sin costura (Poly Haven, CC0). De cada una se bajan color, normal, aspereza, sombra y altura a 2K
+polyhaven: https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/{textura}/{textura}_{mapa}_2k.jpg
+texturas: [asphalt_pit_lane, asphalt_04, asphalt_02, granite_tile_04, granite_tile_03, gravel_concrete, concrete_floor_worn_001, leafy_grass, grass_ground,
+           gravelly_sand, gravel_stones, bicolour_gravel, painted_plaster_wall, concrete_wall_008, red_brick, brick_wall_11, box_profile_metal_sheet, roof_09,
+           bark_platanus, pine_bark, japanese_zelkova_bark, painted_metal_shutter, withered_grass]
+
+ortofotos:
+  # Ortofoto clasica: lo que esta alto sale desplazado respecto a su base, hasta varios metros en una torre.
+  - {id: ortofoto-pnoa, licencia: ign, wms: "https://www.ign.es/wms-inspire/pnoa-ma", capa: OI.OrthoimageCoverage, vuelo: 2023-07, verdadera: false, destino: ortofoto/pnoa_2023_25cm.tif}
+  # Ortofoto verdadera: cada tejado sale sobre su planta. Es la buena para medir edificios.
+  - {id: ortofoto-madrid, licencia: madrid, wms: "https://servpub.madrid.es/georaster/ORTOFOTOS/ORTOFOTO_MADRID/ows", capa: ORTOFOTO_MADRID, vuelo: 2023-05, verdadera: true, destino: ortofoto/madrid_2023_25cm.tif}
+
+# El Madrid que se ve mas alla del mapa. Lo baja horizonte.py con la palabra "baja".
+horizonte:
+  - {id: horizonte-mdt, licencia: ign, url: "https://servicios.idee.es/wcs-inspire/mdt?COVERAGEID=Elevacion25830_25", destino: horizonte/mdt25.tif}
+  - {id: horizonte-orto-cerca, licencia: ign, url: "https://www.ign.es/wms-inspire/pnoa-ma?LAYERS=OI.OrthoimageCoverage", destino: horizonte/orto_cerca.tif}
+  - {id: horizonte-orto-lejos, licencia: ign, url: "https://www.ign.es/wms-inspire/pnoa-ma?LAYERS=OI.OrthoimageCoverage", destino: horizonte/orto_lejos.tif}
